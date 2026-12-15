@@ -1,0 +1,1814 @@
+{"key": "maudft-train-0", "gold": "All Cash", "top": "All Cash", "p_top": 0.97062}
+{"key": "maudft-train-1", "gold": "All Cash", "top": "All Cash", "p_top": 0.96695}
+{"key": "maudft-train-3", "gold": "All Cash", "top": "All Cash", "p_top": 0.96806}
+{"key": "maudft-train-4", "gold": "All Cash", "top": "All Cash", "p_top": 0.96861}
+{"key": "maudft-train-5", "gold": "All Cash", "top": "All Cash", "p_top": 0.96581}
+{"key": "maudft-train-9", "gold": "All Cash", "top": "All Cash", "p_top": 0.96745}
+{"key": "maudft-train-20", "gold": "All Cash", "top": "All Cash", "p_top": 0.96952}
+{"key": "maudft-train-23", "gold": "All Cash", "top": "All Cash", "p_top": 0.96982}
+{"key": "maudft-train-38", "gold": "All Cash", "top": "All Cash", "p_top": 0.969}
+{"key": "maudft-train-39", "gold": "All Cash", "top": "All Cash", "p_top": 0.96829}
+{"key": "maudft-train-50", "gold": "All Cash", "top": "All Cash", "p_top": 0.96934}
+{"key": "maudft-train-53", "gold": "All Cash", "top": "All Cash", "p_top": 0.96685}
+{"key": "maudft-train-54", "gold": "All Cash", "top": "All Cash", "p_top": 0.96781}
+{"key": "maudft-train-63", "gold": "All Stock", "top": "All Stock", "p_top": 0.96561}
+{"key": "maudft-train-66", "gold": "All Stock", "top": "All Stock", "p_top": 0.96816}
+{"key": "maudft-train-73", "gold": "All Stock", "top": "All Stock", "p_top": 0.96692}
+{"key": "maudft-train-74", "gold": "All Stock", "top": "All Stock", "p_top": 0.96734}
+{"key": "maudft-train-75", "gold": "All Stock", "top": "All Stock", "p_top": 0.96723}
+{"key": "maudft-train-78", "gold": "All Stock", "top": "All Stock", "p_top": 0.97017}
+{"key": "maudft-train-82", "gold": "Mixed Cash/Stock", "top": "Mixed Cash/Stock", "p_top": 0.96491}
+{"key": "maudft-train-83", "gold": "Mixed Cash/Stock", "top": "Mixed Cash/Stock", "p_top": 0.96336}
+{"key": "maudft-train-85", "gold": "Mixed Cash/Stock", "top": "Mixed Cash/Stock", "p_top": 0.96198}
+{"key": "maudft-train-93", "gold": "Mixed Cash/Stock", "top": "Mixed Cash/Stock", "p_top": 0.9643}
+{"key": "maudft-train-228", "gold": "At Closing Only", "top": "At Closing Only", "p_top": 0.97424}
+{"key": "maudft-train-511", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96664}
+{"key": "maudft-train-659", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.97248}
+{"key": "maudft-test-249", "gold": "Accurate at another materiality standard (e.g., hybrid standard)", "top": "Accurate in all respects", "p_top": 0.61374}
+{"key": "maudft-train-230", "gold": "At Closing Only", "top": "At Closing Only", "p_top": 0.9527}
+{"key": "maudft-train-660", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.96912}
+{"key": "maudft-test-269", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.94369}
+{"key": "maudft-train-232", "gold": "At Closing Only", "top": "At Closing Only", "p_top": 0.96409}
+{"key": "maudft-train-501", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96514}
+{"key": "maudft-train-746", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96061}
+{"key": "maudft-train-234", "gold": "At Closing Only", "top": "At Closing Only", "p_top": 0.94902}
+{"key": "maudft-train-492", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.9715}
+{"key": "maudft-train-670", "gold": "Accurate in all respects with below-threshold carveout", "top": "Accurate in all respects with below-threshold carveout", "p_top": 0.95538}
+{"key": "maudft-test-257", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.92576}
+{"key": "maudft-train-235", "gold": "At Closing Only", "top": "At Closing Only", "p_top": 0.9591}
+{"key": "maudft-train-923", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.96851}
+{"key": "maudft-test-135", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96023}
+{"key": "maudft-test-197", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96188}
+{"key": "maudft-train-246", "gold": "At Closing Only", "top": "At Closing Only", "p_top": 0.971}
+{"key": "maudft-train-940", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.95458}
+{"key": "maudft-train-254", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97461}
+{"key": "maudft-train-536", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.9692}
+{"key": "maudft-train-748", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96}
+{"key": "maudft-train-899", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.85587}
+{"key": "maudft-train-273", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97568}
+{"key": "maudft-train-465", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96283}
+{"key": "maudft-train-751", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96231}
+{"key": "maudft-train-945", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.96101}
+{"key": "maudft-train-281", "gold": "At Signing & At Closing", "top": "At Closing Only", "p_top": 0.97056}
+{"key": "maudft-train-717", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96396}
+{"key": "maudft-train-946", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.95905}
+{"key": "maudft-train-286", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.978}
+{"key": "maudft-train-496", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96894}
+{"key": "maudft-train-741", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.95793}
+{"key": "maudft-test-273", "gold": "Accurate in all respects", "top": "Accurate in all respects", "p_top": 0.90332}
+{"key": "maudft-train-288", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97938}
+{"key": "maudft-train-518", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.97025}
+{"key": "maudft-train-730", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.95974}
+{"key": "maudft-train-971", "gold": "Accurate in all respects", "top": "Accurate in all respects", "p_top": 0.6846}
+{"key": "maudft-train-290", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97091}
+{"key": "maudft-train-964", "gold": "Accurate in all respects", "top": "Accurate at another materiality standard (e.g., hybrid standard)", "p_top": 0.67654}
+{"key": "maudft-train-299", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.9753}
+{"key": "maudft-train-529", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.97184}
+{"key": "maudft-train-707", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96657}
+{"key": "maudft-train-901", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.96356}
+{"key": "maudft-train-300", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97691}
+{"key": "maudft-train-509", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96853}
+{"key": "maudft-test-203", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96411}
+{"key": "maudft-test-271", "gold": "Accurate in all respects", "top": "Accurate in all respects", "p_top": 0.92125}
+{"key": "maudft-train-308", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97898}
+{"key": "maudft-train-446", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.95566}
+{"key": "maudft-train-753", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96148}
+{"key": "maudft-train-897", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.96182}
+{"key": "maudft-train-310", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.972}
+{"key": "maudft-train-531", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96631}
+{"key": "maudft-train-311", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.98121}
+{"key": "maudft-train-537", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96904}
+{"key": "maudft-train-715", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96609}
+{"key": "maudft-train-950", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.92903}
+{"key": "maudft-train-316", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97965}
+{"key": "maudft-train-512", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.97273}
+{"key": "maudft-train-892", "gold": "Accurate at another materiality standard (e.g., hybrid standard)", "top": "Accurate at another materiality standard (e.g., hybrid standard)", "p_top": 0.94722}
+{"key": "maudft-test-186", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.92254}
+{"key": "maudft-train-319", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97506}
+{"key": "maudft-train-449", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.97179}
+{"key": "maudft-test-210", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96744}
+{"key": "maudft-test-252", "gold": "Accurate at another materiality standard (e.g., hybrid standard)", "top": "Accurate in all material respects", "p_top": 0.9602}
+{"key": "maudft-train-320", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97679}
+{"key": "maudft-train-710", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96117}
+{"key": "maudft-train-933", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.96072}
+{"key": "maudft-test-144", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96926}
+{"key": "maudft-train-321", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.9745}
+{"key": "maudft-train-740", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.95921}
+{"key": "maudft-train-954", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.95625}
+{"key": "maudft-train-322", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97396}
+{"key": "maudft-train-502", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.97135}
+{"key": "maudft-train-677", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.95721}
+{"key": "maudft-train-905", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.94357}
+{"key": "maudft-train-447", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96639}
+{"key": "maudft-train-947", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.96597}
+{"key": "maudft-test-76", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97649}
+{"key": "maudft-test-208", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96107}
+{"key": "maudft-train-499", "gold": "All/The R&Ws accurate at MAE standard", "top": "R&Ws accurate at another materiality standard (e.g., hybrid standard)", "p_top": 0.86948}
+{"key": "maudft-train-517", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96446}
+{"key": "maudft-train-729", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.95824}
+{"key": "maudft-train-902", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.97228}
+{"key": "maudft-train-525", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.96836}
+{"key": "maudft-train-728", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.95602}
+{"key": "maudft-train-960", "gold": "Accurate in all respects", "top": "Accurate in all respects", "p_top": 0.83484}
+{"key": "maudft-train-682", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.9521}
+{"key": "maudft-train-908", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.95798}
+{"key": "maudft-test-83", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.96667}
+{"key": "maudft-train-738", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.67209}
+{"key": "maudft-train-754", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.95693}
+{"key": "maudft-train-889", "gold": "Accurate at another materiality standard (e.g., hybrid standard)", "top": "Accurate in all respects", "p_top": 0.73323}
+{"key": "maudft-train-937", "gold": "Accurate in all material respects", "top": "Accurate in all material respects", "p_top": 0.95453}
+{"key": "maudft-test-71", "gold": "At Signing & At Closing", "top": "At Signing & At Closing", "p_top": 0.97532}
+{"key": "maudft-test-129", "gold": "All/The R&Ws accurate at MAE standard", "top": "All/The R&Ws accurate at MAE standard", "p_top": 0.97097}
+{"key": "maudft-test-213", "gold": "Accurate in all respects with de minimis exception", "top": "Accurate in all respects with de minimis exception", "p_top": 0.96289}
+{"key": "maudft-train-4995", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.9707}
+{"key": "maudft-train-4997", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.97038}
+{"key": "maudft-train-5000", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96929}
+{"key": "maudft-train-5004", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96992}
+{"key": "maudft-train-5015", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96278}
+{"key": "maudft-train-5025", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.97157}
+{"key": "maudft-train-5027", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96789}
+{"key": "maudft-train-5028", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96737}
+{"key": "maudft-train-5036", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.97064}
+{"key": "maudft-train-5038", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.9715}
+{"key": "maudft-train-5052", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96989}
+{"key": "maudft-train-5061", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.97392}
+{"key": "maudft-train-5063", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96721}
+{"key": "maudft-train-5075", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.97313}
+{"key": "maudft-train-5077", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96662}
+{"key": "maudft-train-5081", "gold": "Each Covenant", "top": "Each Covenant", "p_top": 0.96285}
+{"key": "maudft-train-5084", "gold": "Each Covenant", "top": "Each Covenant", "p_top": 0.95862}
+{"key": "maudft-train-5085", "gold": "Each Covenant", "top": "Each Covenant", "p_top": 0.9627}
+{"key": "maudft-train-5086", "gold": "Each Covenant", "top": "Each Covenant", "p_top": 0.93314}
+{"key": "maudft-train-5204", "gold": "Governmental litigation only", "top": "Governmental litigation only", "p_top": 0.97111}
+{"key": "maudft-test-1462", "gold": "Pending or threatened (without \"writing\" requirement)", "top": "Pending or threatened (without \"writing\" requirement)", "p_top": 0.87509}
+{"key": "maudft-train-5208", "gold": "Governmental litigation only", "top": "Governmental litigation only", "p_top": 0.96967}
+{"key": "maudft-train-5210", "gold": "Governmental litigation only", "top": "Governmental litigation only", "p_top": 0.97249}
+{"key": "maudft-train-5232", "gold": "Pending", "top": "Pending", "p_top": 0.97015}
+{"key": "maudft-train-5211", "gold": "Non-Governmental & governmental litigation", "top": "Non-Governmental & governmental litigation", "p_top": 0.9757}
+{"key": "maudft-train-5260", "gold": "No", "top": "Yes", "p_top": 0.94938}
+{"key": "maudft-train-6273", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.95401}
+{"key": "maudft-train-6513", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.94675}
+{"key": "maudft-train-6757", "gold": "Yes", "top": "Yes", "p_top": 0.96448}
+{"key": "maudft-train-6890", "gold": "Yes", "top": "Yes", "p_top": 0.9612}
+{"key": "maudft-train-7025", "gold": "Yes", "top": "Yes", "p_top": 0.96219}
+{"key": "maudft-train-7198", "gold": "Yes", "top": "Yes", "p_top": 0.96583}
+{"key": "maudft-train-7277", "gold": "Yes", "top": "Yes", "p_top": 0.96677}
+{"key": "maudft-train-7531", "gold": "Yes", "top": "Yes", "p_top": 0.9671}
+{"key": "maudft-train-7713", "gold": "Yes", "top": "Yes", "p_top": 0.96786}
+{"key": "maudft-train-7999", "gold": "Yes", "top": "Yes", "p_top": 0.96066}
+{"key": "maudft-train-8917", "gold": "Yes", "top": "Yes", "p_top": 0.96903}
+{"key": "maudft-train-9036", "gold": "No", "top": "No", "p_top": 0.97215}
+{"key": "maudft-train-9229", "gold": "No", "top": "No", "p_top": 0.96384}
+{"key": "maudft-train-9436", "gold": "Yes", "top": "Yes", "p_top": 0.96598}
+{"key": "maudft-train-11505", "gold": "Yes", "top": "Yes", "p_top": 0.9555}
+{"key": "maudft-train-11656", "gold": "Yes", "top": "Yes", "p_top": 0.96014}
+{"key": "maudft-train-11792", "gold": "Yes", "top": "Yes", "p_top": 0.95592}
+{"key": "maudft-train-11920", "gold": "Yes", "top": "Yes", "p_top": 0.95925}
+{"key": "maudft-train-12032", "gold": "Yes", "top": "Yes", "p_top": 0.88355}
+{"key": "maudft-train-12083", "gold": "No", "top": "No", "p_top": 0.94938}
+{"key": "maudft-train-12368", "gold": "No", "top": "Yes", "p_top": 0.88636}
+{"key": "maudft-train-13726", "gold": "No", "top": "All MAE carveouts", "p_top": 0.52276}
+{"key": "maudft-test-1507", "gold": "No", "top": "No", "p_top": 0.87816}
+{"key": "maudft-test-1557", "gold": "No", "top": "No", "p_top": 0.95414}
+{"key": "maudft-test-1568", "gold": "Yes", "top": "Yes", "p_top": 0.9643}
+{"key": "maudft-test-2129", "gold": "Yes", "top": "Yes", "p_top": 0.96776}
+{"key": "maudft-test-2426", "gold": "Yes", "top": "Yes", "p_top": 0.95656}
+{"key": "maudft-test-2985", "gold": "Yes", "top": "Yes", "p_top": 0.96353}
+{"key": "maudft-test-3248", "gold": "No", "top": "No", "p_top": 0.90495}
+{"key": "maudft-test-3283", "gold": "Yes", "top": "No", "p_top": 0.85405}
+{"key": "maudft-train-5261", "gold": "No", "top": "No", "p_top": 0.95772}
+{"key": "maudft-train-5573", "gold": "No", "top": "No", "p_top": 0.95201}
+{"key": "maudft-train-5665", "gold": "Yes", "top": "Yes", "p_top": 0.96778}
+{"key": "maudft-train-6476", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96496}
+{"key": "maudft-train-6692", "gold": "Yes", "top": "Yes", "p_top": 0.96475}
+{"key": "maudft-train-6797", "gold": "Yes", "top": "Yes", "p_top": 0.96575}
+{"key": "maudft-train-6897", "gold": "Yes", "top": "Yes", "p_top": 0.95832}
+{"key": "maudft-train-7184", "gold": "Yes", "top": "Yes", "p_top": 0.96658}
+{"key": "maudft-train-7403", "gold": "Yes", "top": "Yes", "p_top": 0.96789}
+{"key": "maudft-train-7536", "gold": "Yes", "top": "Yes", "p_top": 0.96573}
+{"key": "maudft-train-7774", "gold": "Yes", "top": "Yes", "p_top": 0.96824}
+{"key": "maudft-train-7803", "gold": "Yes", "top": "Yes", "p_top": 0.96055}
+{"key": "maudft-train-8879", "gold": "Yes", "top": "Yes", "p_top": 0.96637}
+{"key": "maudft-train-9115", "gold": "Yes", "top": "Yes", "p_top": 0.96866}
+{"key": "maudft-train-9199", "gold": "No", "top": "No", "p_top": 0.97092}
+{"key": "maudft-train-11297", "gold": "Yes", "top": "Yes", "p_top": 0.96639}
+{"key": "maudft-train-11838", "gold": "Yes", "top": "Yes", "p_top": 0.95396}
+{"key": "maudft-train-11951", "gold": "Yes", "top": "Yes", "p_top": 0.95682}
+{"key": "maudft-train-11978", "gold": "No", "top": "No", "p_top": 0.91591}
+{"key": "maudft-train-12210", "gold": "No", "top": "No", "p_top": 0.93049}
+{"key": "maudft-train-12284", "gold": "No", "top": "No", "p_top": 0.92261}
+{"key": "maudft-train-12425", "gold": "Yes", "top": "Yes", "p_top": 0.86318}
+{"key": "maudft-test-1521", "gold": "No", "top": "No", "p_top": 0.94141}
+{"key": "maudft-test-1716", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.95364}
+{"key": "maudft-test-1919", "gold": "Yes", "top": "Yes", "p_top": 0.95491}
+{"key": "maudft-test-2003", "gold": "Yes", "top": "Yes", "p_top": 0.96817}
+{"key": "maudft-test-2155", "gold": "Yes", "top": "Yes", "p_top": 0.96457}
+{"key": "maudft-test-2392", "gold": "No", "top": "No", "p_top": 0.96426}
+{"key": "maudft-test-3052", "gold": "Yes", "top": "Yes", "p_top": 0.92919}
+{"key": "maudft-test-3070", "gold": "No", "top": "Yes", "p_top": 0.95173}
+{"key": "maudft-test-3211", "gold": "No", "top": "No", "p_top": 0.95125}
+{"key": "maudft-test-3631", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.74083}
+{"key": "maudft-train-5263", "gold": "No", "top": "No", "p_top": 0.95641}
+{"key": "maudft-train-5401", "gold": "No", "top": "No", "p_top": 0.94449}
+{"key": "maudft-train-5509", "gold": "No", "top": "No", "p_top": 0.95625}
+{"key": "maudft-train-5630", "gold": "No", "top": "No", "p_top": 0.95635}
+{"key": "maudft-train-6320", "gold": "No", "top": "No", "p_top": 0.9611}
+{"key": "maudft-train-6477", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96336}
+{"key": "maudft-train-6659", "gold": "Yes", "top": "Yes", "p_top": 0.96579}
+{"key": "maudft-train-6765", "gold": "Yes", "top": "No", "p_top": 0.96284}
+{"key": "maudft-train-7066", "gold": "Yes", "top": "No", "p_top": 0.91913}
+{"key": "maudft-train-7406", "gold": "Yes", "top": "Yes", "p_top": 0.96256}
+{"key": "maudft-train-7769", "gold": "Yes", "top": "No", "p_top": 0.93272}
+{"key": "maudft-train-7779", "gold": "No", "top": "No", "p_top": 0.90743}
+{"key": "maudft-train-7996", "gold": "Yes", "top": "Yes", "p_top": 0.96324}
+{"key": "maudft-train-8873", "gold": "Yes", "top": "Yes", "p_top": 0.9662}
+{"key": "maudft-train-9021", "gold": "No", "top": "No", "p_top": 0.54317}
+{"key": "maudft-train-9064", "gold": "Yes", "top": "Yes", "p_top": 0.96265}
+{"key": "maudft-train-9205", "gold": "No", "top": "No", "p_top": 0.53918}
+{"key": "maudft-train-9421", "gold": "Yes", "top": "Yes", "p_top": 0.96754}
+{"key": "maudft-train-11378", "gold": "Yes", "top": "Yes", "p_top": 0.96323}
+{"key": "maudft-train-11512", "gold": "Yes", "top": "Yes", "p_top": 0.88696}
+{"key": "maudft-train-11853", "gold": "Yes", "top": "Yes", "p_top": 0.90683}
+{"key": "maudft-train-12044", "gold": "Yes", "top": "Yes", "p_top": 0.60301}
+{"key": "maudft-train-12164", "gold": "Yes", "top": "No", "p_top": 0.94905}
+{"key": "maudft-train-12389", "gold": "Yes", "top": "Yes", "p_top": 0.8399}
+{"key": "maudft-test-1889", "gold": "Yes", "top": "Yes", "p_top": 0.96148}
+{"key": "maudft-test-1986", "gold": "Yes", "top": "No", "p_top": 0.89374}
+{"key": "maudft-test-2977", "gold": "Yes", "top": "Yes", "p_top": 0.96547}
+{"key": "maudft-test-3257", "gold": "Yes", "top": "No", "p_top": 0.75051}
+{"key": "maudft-train-5269", "gold": "No", "top": "No", "p_top": 0.90966}
+{"key": "maudft-train-5394", "gold": "No", "top": "No", "p_top": 0.70196}
+{"key": "maudft-train-5637", "gold": "No", "top": "No", "p_top": 0.94307}
+{"key": "maudft-train-6487", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96399}
+{"key": "maudft-train-6652", "gold": "Yes", "top": "Yes", "p_top": 0.96281}
+{"key": "maudft-train-6811", "gold": "Yes", "top": "No", "p_top": 0.84355}
+{"key": "maudft-train-6964", "gold": "Yes", "top": "Yes", "p_top": 0.96143}
+{"key": "maudft-train-7037", "gold": "Yes", "top": "No", "p_top": 0.94299}
+{"key": "maudft-train-7294", "gold": "Yes", "top": "No", "p_top": 0.52396}
+{"key": "maudft-train-7426", "gold": "Yes", "top": "Yes", "p_top": 0.97082}
+{"key": "maudft-train-7537", "gold": "Yes", "top": "No", "p_top": 0.93593}
+{"key": "maudft-train-7835", "gold": "Yes", "top": "No", "p_top": 0.91945}
+{"key": "maudft-train-8037", "gold": "Yes", "top": "Yes", "p_top": 0.96162}
+{"key": "maudft-train-9095", "gold": "Yes", "top": "Yes", "p_top": 0.95728}
+{"key": "maudft-train-9359", "gold": "Yes", "top": "Yes", "p_top": 0.9669}
+{"key": "maudft-train-11309", "gold": "No", "top": "No", "p_top": 0.94741}
+{"key": "maudft-train-11676", "gold": "Yes", "top": "No", "p_top": 0.94646}
+{"key": "maudft-train-11888", "gold": "No", "top": "No", "p_top": 0.78332}
+{"key": "maudft-train-12027", "gold": "Yes", "top": "Yes", "p_top": 0.84794}
+{"key": "maudft-train-12134", "gold": "No", "top": "No", "p_top": 0.95253}
+{"key": "maudft-train-12430", "gold": "Yes", "top": "Yes", "p_top": 0.92709}
+{"key": "maudft-train-13712", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.75744}
+{"key": "maudft-test-1537", "gold": "No", "top": "No", "p_top": 0.95594}
+{"key": "maudft-test-1734", "gold": "No", "top": "No", "p_top": 0.95508}
+{"key": "maudft-test-2366", "gold": "Yes", "top": "Yes", "p_top": 0.96116}
+{"key": "maudft-test-3042", "gold": "Yes", "top": "Yes", "p_top": 0.94049}
+{"key": "maudft-test-3145", "gold": "Yes", "top": "Yes", "p_top": 0.95998}
+{"key": "maudft-train-5271", "gold": "No", "top": "No", "p_top": 0.95718}
+{"key": "maudft-train-5419", "gold": "No", "top": "No", "p_top": 0.93443}
+{"key": "maudft-train-5584", "gold": "No", "top": "No", "p_top": 0.95697}
+{"key": "maudft-train-6321", "gold": "No", "top": "No", "p_top": 0.96446}
+{"key": "maudft-train-6700", "gold": "Yes", "top": "Yes", "p_top": 0.96741}
+{"key": "maudft-train-6714", "gold": "No", "top": "Yes", "p_top": 0.96054}
+{"key": "maudft-train-7349", "gold": "Yes", "top": "Yes", "p_top": 0.95768}
+{"key": "maudft-train-7418", "gold": "Yes", "top": "Yes", "p_top": 0.96489}
+{"key": "maudft-train-7580", "gold": "Yes", "top": "Yes", "p_top": 0.96129}
+{"key": "maudft-train-7696", "gold": "Yes", "top": "Yes", "p_top": 0.96602}
+{"key": "maudft-train-7832", "gold": "Yes", "top": "Yes", "p_top": 0.96419}
+{"key": "maudft-train-7977", "gold": "Yes", "top": "Yes", "p_top": 0.96615}
+{"key": "maudft-train-8857", "gold": "Yes", "top": "Yes", "p_top": 0.96379}
+{"key": "maudft-train-9024", "gold": "No", "top": "No", "p_top": 0.94735}
+{"key": "maudft-train-9098", "gold": "Yes", "top": "Yes", "p_top": 0.96129}
+{"key": "maudft-train-9221", "gold": "No", "top": "No", "p_top": 0.85733}
+{"key": "maudft-train-9431", "gold": "Yes", "top": "Yes", "p_top": 0.96593}
+{"key": "maudft-train-11217", "gold": "Yes", "top": "Yes", "p_top": 0.96644}
+{"key": "maudft-train-11372", "gold": "Yes", "top": "Yes", "p_top": 0.96031}
+{"key": "maudft-train-11633", "gold": "Yes", "top": "Yes", "p_top": 0.91558}
+{"key": "maudft-train-11922", "gold": "Yes", "top": "Yes", "p_top": 0.96366}
+{"key": "maudft-train-12086", "gold": "No", "top": "No", "p_top": 0.95083}
+{"key": "maudft-train-12231", "gold": "No", "top": "No", "p_top": 0.92238}
+{"key": "maudft-train-12317", "gold": "Yes", "top": "Yes", "p_top": 0.95046}
+{"key": "maudft-train-13676", "gold": "All MAE carveouts", "top": "No", "p_top": 0.42894}
+{"key": "maudft-test-1780", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.95868}
+{"key": "maudft-test-1973", "gold": "Yes", "top": "Yes", "p_top": 0.96029}
+{"key": "maudft-test-3187", "gold": "Yes", "top": "Yes", "p_top": 0.66511}
+{"key": "maudft-train-5277", "gold": "No", "top": "No", "p_top": 0.93846}
+{"key": "maudft-train-5707", "gold": "Yes", "top": "Yes", "p_top": 0.96462}
+{"key": "maudft-train-6249", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.94709}
+{"key": "maudft-train-6800", "gold": "Yes", "top": "Yes", "p_top": 0.95376}
+{"key": "maudft-train-6948", "gold": "Yes", "top": "Yes", "p_top": 0.9624}
+{"key": "maudft-train-7057", "gold": "Yes", "top": "Yes", "p_top": 0.96748}
+{"key": "maudft-train-7195", "gold": "Yes", "top": "Yes", "p_top": 0.96496}
+{"key": "maudft-train-7322", "gold": "Yes", "top": "Yes", "p_top": 0.96641}
+{"key": "maudft-train-7518", "gold": "Yes", "top": "Yes", "p_top": 0.96848}
+{"key": "maudft-train-7727", "gold": "Yes", "top": "Yes", "p_top": 0.9683}
+{"key": "maudft-train-7810", "gold": "Yes", "top": "Yes", "p_top": 0.96777}
+{"key": "maudft-train-7981", "gold": "Yes", "top": "Yes", "p_top": 0.96599}
+{"key": "maudft-train-8877", "gold": "Yes", "top": "Yes", "p_top": 0.96805}
+{"key": "maudft-train-9086", "gold": "Yes", "top": "Yes", "p_top": 0.96844}
+{"key": "maudft-train-9171", "gold": "No", "top": "No", "p_top": 0.96868}
+{"key": "maudft-train-9409", "gold": "Yes", "top": "Yes", "p_top": 0.96774}
+{"key": "maudft-train-11381", "gold": "Yes", "top": "Yes", "p_top": 0.96517}
+{"key": "maudft-train-11929", "gold": "Yes", "top": "Yes", "p_top": 0.95642}
+{"key": "maudft-train-12096", "gold": "No", "top": "No", "p_top": 0.94527}
+{"key": "maudft-train-12393", "gold": "Yes", "top": "Yes", "p_top": 0.88982}
+{"key": "maudft-train-13707", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.57409}
+{"key": "maudft-test-1534", "gold": "No", "top": "No", "p_top": 0.95669}
+{"key": "maudft-test-1776", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96637}
+{"key": "maudft-test-1814", "gold": "Yes", "top": "Yes", "p_top": 0.95446}
+{"key": "maudft-test-2021", "gold": "Yes", "top": "Yes", "p_top": 0.96852}
+{"key": "maudft-test-2974", "gold": "Yes", "top": "Yes", "p_top": 0.96794}
+{"key": "maudft-test-3126", "gold": "Yes", "top": "Yes", "p_top": 0.96329}
+{"key": "maudft-test-3200", "gold": "Yes", "top": "No", "p_top": 0.63367}
+{"key": "maudft-train-5278", "gold": "No", "top": "No", "p_top": 0.93803}
+{"key": "maudft-train-5435", "gold": "No", "top": "No", "p_top": 0.92865}
+{"key": "maudft-train-5564", "gold": "No", "top": "No", "p_top": 0.95175}
+{"key": "maudft-train-5645", "gold": "Yes", "top": "Yes", "p_top": 0.95525}
+{"key": "maudft-train-6483", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.94405}
+{"key": "maudft-train-6767", "gold": "Yes", "top": "Yes", "p_top": 0.95659}
+{"key": "maudft-train-6906", "gold": "Yes", "top": "Yes", "p_top": 0.94979}
+{"key": "maudft-train-7063", "gold": "Yes", "top": "Yes", "p_top": 0.95217}
+{"key": "maudft-train-7228", "gold": "Yes", "top": "Yes", "p_top": 0.95964}
+{"key": "maudft-train-7364", "gold": "Yes", "top": "Yes", "p_top": 0.95878}
+{"key": "maudft-train-7417", "gold": "Yes", "top": "Yes", "p_top": 0.96727}
+{"key": "maudft-train-7485", "gold": "No", "top": "Yes", "p_top": 0.95103}
+{"key": "maudft-train-7743", "gold": "Yes", "top": "Yes", "p_top": 0.95969}
+{"key": "maudft-train-7872", "gold": "Yes", "top": "Yes", "p_top": 0.95811}
+{"key": "maudft-train-8033", "gold": "Yes", "top": "Yes", "p_top": 0.95976}
+{"key": "maudft-train-8910", "gold": "Yes", "top": "Yes", "p_top": 0.95196}
+{"key": "maudft-train-9019", "gold": "No", "top": "No", "p_top": 0.96149}
+{"key": "maudft-train-9200", "gold": "No", "top": "No", "p_top": 0.9416}
+{"key": "maudft-train-11213", "gold": "Yes", "top": "Yes", "p_top": 0.96424}
+{"key": "maudft-train-11393", "gold": "Yes", "top": "Yes", "p_top": 0.95843}
+{"key": "maudft-train-11524", "gold": "Yes", "top": "Yes", "p_top": 0.94773}
+{"key": "maudft-train-11617", "gold": "No", "top": "Yes", "p_top": 0.65838}
+{"key": "maudft-train-11831", "gold": "Yes", "top": "Yes", "p_top": 0.94036}
+{"key": "maudft-train-11945", "gold": "Yes", "top": "Yes", "p_top": 0.96265}
+{"key": "maudft-train-12033", "gold": "Yes", "top": "Yes", "p_top": 0.96514}
+{"key": "maudft-test-1724", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.92581}
+{"key": "maudft-test-1817", "gold": "Yes", "top": "Yes", "p_top": 0.9543}
+{"key": "maudft-test-2504", "gold": "Yes", "top": "Yes", "p_top": 0.96336}
+{"key": "maudft-test-3232", "gold": "No", "top": "No", "p_top": 0.85671}
+{"key": "maudft-train-5288", "gold": "No", "top": "No", "p_top": 0.95649}
+{"key": "maudft-train-5390", "gold": "No", "top": "No", "p_top": 0.94549}
+{"key": "maudft-train-5601", "gold": "No", "top": "No", "p_top": 0.95318}
+{"key": "maudft-train-5712", "gold": "Yes", "top": "Yes", "p_top": 0.93885}
+{"key": "maudft-train-6481", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96011}
+{"key": "maudft-train-6703", "gold": "Yes", "top": "Yes", "p_top": 0.96552}
+{"key": "maudft-train-6742", "gold": "Yes", "top": "Yes", "p_top": 0.9582}
+{"key": "maudft-train-7031", "gold": "Yes", "top": "Yes", "p_top": 0.95644}
+{"key": "maudft-train-7176", "gold": "Yes", "top": "Yes", "p_top": 0.95708}
+{"key": "maudft-train-7453", "gold": "Yes", "top": "Yes", "p_top": 0.96841}
+{"key": "maudft-train-7486", "gold": "No", "top": "No", "p_top": 0.96018}
+{"key": "maudft-train-7686", "gold": "Yes", "top": "Yes", "p_top": 0.96571}
+{"key": "maudft-train-7997", "gold": "Yes", "top": "Yes", "p_top": 0.96235}
+{"key": "maudft-train-8950", "gold": "No", "top": "No", "p_top": 0.95923}
+{"key": "maudft-train-9126", "gold": "Yes", "top": "Yes", "p_top": 0.96072}
+{"key": "maudft-train-9190", "gold": "No", "top": "No", "p_top": 0.96299}
+{"key": "maudft-train-9351", "gold": "Yes", "top": "Yes", "p_top": 0.96962}
+{"key": "maudft-train-11418", "gold": "Yes", "top": "Yes", "p_top": 0.96466}
+{"key": "maudft-train-11841", "gold": "Yes", "top": "Yes", "p_top": 0.95866}
+{"key": "maudft-train-11870", "gold": "No", "top": "No", "p_top": 0.94684}
+{"key": "maudft-train-11980", "gold": "No", "top": "No", "p_top": 0.92763}
+{"key": "maudft-train-12310", "gold": "No", "top": "No", "p_top": 0.94194}
+{"key": "maudft-test-2107", "gold": "No", "top": "No", "p_top": 0.95647}
+{"key": "maudft-test-3072", "gold": "No", "top": "Yes", "p_top": 0.88319}
+{"key": "maudft-test-3644", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.75849}
+{"key": "maudft-train-5290", "gold": "Yes", "top": "Yes", "p_top": 0.95862}
+{"key": "maudft-train-5430", "gold": "No", "top": "No", "p_top": 0.96757}
+{"key": "maudft-train-5570", "gold": "No", "top": "No", "p_top": 0.94908}
+{"key": "maudft-train-5719", "gold": "Yes", "top": "Yes", "p_top": 0.9626}
+{"key": "maudft-train-6266", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.94788}
+{"key": "maudft-train-6645", "gold": "Yes", "top": "Yes", "p_top": 0.96136}
+{"key": "maudft-train-6796", "gold": "Yes", "top": "Yes", "p_top": 0.96422}
+{"key": "maudft-train-6917", "gold": "Yes", "top": "Yes", "p_top": 0.95345}
+{"key": "maudft-train-7188", "gold": "Yes", "top": "Yes", "p_top": 0.96494}
+{"key": "maudft-train-7347", "gold": "Yes", "top": "Yes", "p_top": 0.96719}
+{"key": "maudft-train-7465", "gold": "Yes", "top": "Yes", "p_top": 0.96885}
+{"key": "maudft-train-7504", "gold": "Yes", "top": "Yes", "p_top": 0.96675}
+{"key": "maudft-train-7871", "gold": "Yes", "top": "Yes", "p_top": 0.9602}
+{"key": "maudft-train-8926", "gold": "Yes", "top": "Yes", "p_top": 0.96971}
+{"key": "maudft-train-9197", "gold": "No", "top": "No", "p_top": 0.94868}
+{"key": "maudft-train-11266", "gold": "Yes", "top": "Yes", "p_top": 0.96612}
+{"key": "maudft-train-11383", "gold": "Yes", "top": "Yes", "p_top": 0.96422}
+{"key": "maudft-train-11638", "gold": "Yes", "top": "Yes", "p_top": 0.96187}
+{"key": "maudft-train-12006", "gold": "No", "top": "No", "p_top": 0.79584}
+{"key": "maudft-train-12155", "gold": "Yes", "top": "Yes", "p_top": 0.96698}
+{"key": "maudft-train-12193", "gold": "No", "top": "No", "p_top": 0.92962}
+{"key": "maudft-train-12455", "gold": "Yes", "top": "Yes", "p_top": 0.90056}
+{"key": "maudft-test-1756", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.9647}
+{"key": "maudft-test-1925", "gold": "Yes", "top": "Yes", "p_top": 0.96063}
+{"key": "maudft-test-2098", "gold": "Yes", "top": "Yes", "p_top": 0.96035}
+{"key": "maudft-test-2506", "gold": "Yes", "top": "Yes", "p_top": 0.9668}
+{"key": "maudft-test-3165", "gold": "Yes", "top": "Yes", "p_top": 0.94717}
+{"key": "maudft-test-3285", "gold": "Yes", "top": "No", "p_top": 0.85634}
+{"key": "maudft-train-5294", "gold": "Yes", "top": "Yes", "p_top": 0.95915}
+{"key": "maudft-train-5533", "gold": "No", "top": "No", "p_top": 0.95337}
+{"key": "maudft-train-5663", "gold": "Yes", "top": "Yes", "p_top": 0.95627}
+{"key": "maudft-train-6493", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96388}
+{"key": "maudft-train-6776", "gold": "Yes", "top": "Yes", "p_top": 0.958}
+{"key": "maudft-train-6933", "gold": "Yes", "top": "Yes", "p_top": 0.9588}
+{"key": "maudft-train-7022", "gold": "Yes", "top": "Yes", "p_top": 0.95309}
+{"key": "maudft-train-7212", "gold": "Yes", "top": "Yes", "p_top": 0.9585}
+{"key": "maudft-train-7280", "gold": "Yes", "top": "Yes", "p_top": 0.95441}
+{"key": "maudft-train-7422", "gold": "Yes", "top": "Yes", "p_top": 0.94837}
+{"key": "maudft-train-7552", "gold": "Yes", "top": "Yes", "p_top": 0.95536}
+{"key": "maudft-train-7781", "gold": "No", "top": "No", "p_top": 0.90226}
+{"key": "maudft-train-8069", "gold": "Yes", "top": "Yes", "p_top": 0.95472}
+{"key": "maudft-train-8938", "gold": "Yes", "top": "Yes", "p_top": 0.94804}
+{"key": "maudft-train-9118", "gold": "Yes", "top": "Yes", "p_top": 0.94784}
+{"key": "maudft-train-9183", "gold": "No", "top": "No", "p_top": 0.96546}
+{"key": "maudft-train-11294", "gold": "Yes", "top": "Yes", "p_top": 0.95832}
+{"key": "maudft-train-11415", "gold": "Yes", "top": "Yes", "p_top": 0.95807}
+{"key": "maudft-train-11666", "gold": "Yes", "top": "Yes", "p_top": 0.75359}
+{"key": "maudft-train-11773", "gold": "No", "top": "Yes", "p_top": 0.79922}
+{"key": "maudft-train-11877", "gold": "No", "top": "No", "p_top": 0.94101}
+{"key": "maudft-train-11981", "gold": "No", "top": "No", "p_top": 0.93555}
+{"key": "maudft-train-12072", "gold": "No", "top": "No", "p_top": 0.94273}
+{"key": "maudft-train-12169", "gold": "No", "top": "No", "p_top": 0.9283}
+{"key": "maudft-test-1500", "gold": "No", "top": "Yes", "p_top": 0.61911}
+{"key": "maudft-test-2495", "gold": "Yes", "top": "Yes", "p_top": 0.95459}
+{"key": "maudft-test-3049", "gold": "Yes", "top": "Yes", "p_top": 0.93936}
+{"key": "maudft-test-3308", "gold": "Yes", "top": "Yes", "p_top": 0.73545}
+{"key": "maudft-train-5312", "gold": "Yes", "top": "Yes", "p_top": 0.95895}
+{"key": "maudft-train-5384", "gold": "No", "top": "No", "p_top": 0.95034}
+{"key": "maudft-train-5605", "gold": "Yes", "top": "Yes", "p_top": 0.95838}
+{"key": "maudft-train-6300", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.94875}
+{"key": "maudft-train-6696", "gold": "Yes", "top": "Yes", "p_top": 0.96038}
+{"key": "maudft-train-6731", "gold": "Yes", "top": "Yes", "p_top": 0.96029}
+{"key": "maudft-train-6930", "gold": "Yes", "top": "Yes", "p_top": 0.95794}
+{"key": "maudft-train-7448", "gold": "Yes", "top": "Yes", "p_top": 0.9638}
+{"key": "maudft-train-7694", "gold": "Yes", "top": "Yes", "p_top": 0.96661}
+{"key": "maudft-train-7860", "gold": "Yes", "top": "Yes", "p_top": 0.96497}
+{"key": "maudft-train-8038", "gold": "Yes", "top": "Yes", "p_top": 0.96202}
+{"key": "maudft-train-8992", "gold": "No", "top": "No", "p_top": 0.96692}
+{"key": "maudft-train-9131", "gold": "Yes", "top": "Yes", "p_top": 0.95924}
+{"key": "maudft-train-9224", "gold": "No", "top": "No", "p_top": 0.96697}
+{"key": "maudft-train-11235", "gold": "Yes", "top": "Yes", "p_top": 0.96605}
+{"key": "maudft-train-11382", "gold": "Yes", "top": "Yes", "p_top": 0.96177}
+{"key": "maudft-train-11546", "gold": "Yes", "top": "Yes", "p_top": 0.73659}
+{"key": "maudft-train-11828", "gold": "Yes", "top": "Yes", "p_top": 0.94993}
+{"key": "maudft-train-11940", "gold": "Yes", "top": "Yes", "p_top": 0.94799}
+{"key": "maudft-train-12016", "gold": "Yes", "top": "Yes", "p_top": 0.96059}
+{"key": "maudft-train-12152", "gold": "No", "top": "No", "p_top": 0.94538}
+{"key": "maudft-train-12417", "gold": "Yes", "top": "Yes", "p_top": 0.74779}
+{"key": "maudft-test-1572", "gold": "Yes", "top": "Yes", "p_top": 0.95603}
+{"key": "maudft-test-1758", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96403}
+{"key": "maudft-test-1929", "gold": "Yes", "top": "Yes", "p_top": 0.95294}
+{"key": "maudft-test-2055", "gold": "Yes", "top": "Yes", "p_top": 0.97006}
+{"key": "maudft-test-2496", "gold": "Yes", "top": "Yes", "p_top": 0.96474}
+{"key": "maudft-test-3090", "gold": "Yes", "top": "Yes", "p_top": 0.96164}
+{"key": "maudft-train-5314", "gold": "Yes", "top": "Yes", "p_top": 0.95645}
+{"key": "maudft-train-5411", "gold": "No", "top": "No", "p_top": 0.95521}
+{"key": "maudft-train-5673", "gold": "Yes", "top": "Yes", "p_top": 0.96566}
+{"key": "maudft-train-6280", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.94598}
+{"key": "maudft-train-6530", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96101}
+{"key": "maudft-train-6699", "gold": "Yes", "top": "Yes", "p_top": 0.96144}
+{"key": "maudft-train-6921", "gold": "Yes", "top": "Yes", "p_top": 0.95925}
+{"key": "maudft-train-7193", "gold": "Yes", "top": "Yes", "p_top": 0.96051}
+{"key": "maudft-train-7308", "gold": "Yes", "top": "Yes", "p_top": 0.95142}
+{"key": "maudft-train-7445", "gold": "Yes", "top": "Yes", "p_top": 0.96631}
+{"key": "maudft-train-7802", "gold": "Yes", "top": "Yes", "p_top": 0.96298}
+{"key": "maudft-train-8058", "gold": "Yes", "top": "Yes", "p_top": 0.96419}
+{"key": "maudft-train-8899", "gold": "Yes", "top": "Yes", "p_top": 0.96232}
+{"key": "maudft-train-8965", "gold": "No", "top": "No", "p_top": 0.9629}
+{"key": "maudft-train-9085", "gold": "Yes", "top": "Yes", "p_top": 0.96398}
+{"key": "maudft-train-9189", "gold": "No", "top": "No", "p_top": 0.9588}
+{"key": "maudft-train-9353", "gold": "Yes", "top": "Yes", "p_top": 0.96815}
+{"key": "maudft-train-11223", "gold": "Yes", "top": "Yes", "p_top": 0.96276}
+{"key": "maudft-train-11422", "gold": "Yes", "top": "Yes", "p_top": 0.96232}
+{"key": "maudft-train-11684", "gold": "Yes", "top": "Yes", "p_top": 0.96063}
+{"key": "maudft-train-11782", "gold": "Yes", "top": "Yes", "p_top": 0.96377}
+{"key": "maudft-train-11909", "gold": "Yes", "top": "Yes", "p_top": 0.95564}
+{"key": "maudft-train-12238", "gold": "No", "top": "No", "p_top": 0.87961}
+{"key": "maudft-train-12277", "gold": "No", "top": "No", "p_top": 0.81289}
+{"key": "maudft-train-12454", "gold": "Yes", "top": "Yes", "p_top": 0.84354}
+{"key": "maudft-test-2058", "gold": "Yes", "top": "Yes", "p_top": 0.9654}
+{"key": "maudft-test-3041", "gold": "Yes", "top": "Yes", "p_top": 0.95036}
+{"key": "maudft-test-3191", "gold": "Yes", "top": "Yes", "p_top": 0.96409}
+{"key": "maudft-test-3630", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.61822}
+{"key": "maudft-train-5325", "gold": "Yes", "top": "Yes", "p_top": 0.95914}
+{"key": "maudft-train-6236", "gold": "\"Would\"", "top": "\"Would\"", "p_top": 0.94145}
+{"key": "maudft-train-7484", "gold": "No", "top": "No", "p_top": 0.84955}
+{"key": "maudft-train-7785", "gold": "No", "top": "No", "p_top": 0.57472}
+{"key": "maudft-train-8927", "gold": "Yes", "top": "Yes", "p_top": 0.95985}
+{"key": "maudft-train-8955", "gold": "No", "top": "No", "p_top": 0.92872}
+{"key": "maudft-train-9136", "gold": "Yes", "top": "Yes", "p_top": 0.95842}
+{"key": "maudft-train-9191", "gold": "No", "top": "No", "p_top": 0.95707}
+{"key": "maudft-train-9394", "gold": "Yes", "top": "Yes", "p_top": 0.96828}
+{"key": "maudft-train-11369", "gold": "Yes", "top": "Yes", "p_top": 0.96422}
+{"key": "maudft-train-11477", "gold": "No", "top": "Yes", "p_top": 0.87636}
+{"key": "maudft-train-11620", "gold": "No", "top": "Yes", "p_top": 0.87756}
+{"key": "maudft-train-11824", "gold": "Yes", "top": "Yes", "p_top": 0.95358}
+{"key": "maudft-train-12188", "gold": "No", "top": "No", "p_top": 0.9225}
+{"key": "maudft-train-12276", "gold": "No", "top": "No", "p_top": 0.92453}
+{"key": "maudft-train-12384", "gold": "Yes", "top": "Yes", "p_top": 0.75113}
+{"key": "maudft-train-13674", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.65302}
+{"key": "maudft-test-1512", "gold": "No", "top": "No", "p_top": 0.96792}
+{"key": "maudft-test-1539", "gold": "No", "top": "No", "p_top": 0.95693}
+{"key": "maudft-test-1569", "gold": "Yes", "top": "Yes", "p_top": 0.89309}
+{"key": "maudft-test-1770", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96545}
+{"key": "maudft-test-1855", "gold": "Yes", "top": "Yes", "p_top": 0.9556}
+{"key": "maudft-test-1881", "gold": "Yes", "top": "Yes", "p_top": 0.95946}
+{"key": "maudft-test-1916", "gold": "Yes", "top": "Yes", "p_top": 0.95975}
+{"key": "maudft-test-1995", "gold": "Yes", "top": "Yes", "p_top": 0.94276}
+{"key": "maudft-test-2016", "gold": "Yes", "top": "Yes", "p_top": 0.97013}
+{"key": "maudft-test-2094", "gold": "Yes", "top": "Yes", "p_top": 0.967}
+{"key": "maudft-test-2174", "gold": "Yes", "top": "Yes", "p_top": 0.96399}
+{"key": "maudft-test-3151", "gold": "No", "top": "No", "p_top": 0.68906}
+{"key": "maudft-test-3186", "gold": "No", "top": "No", "p_top": 0.92759}
+{"key": "maudft-test-3212", "gold": "No", "top": "No", "p_top": 0.95126}
+{"key": "maudft-train-5336", "gold": "Yes", "top": "Yes", "p_top": 0.95679}
+{"key": "maudft-train-5412", "gold": "No", "top": "No", "p_top": 0.95567}
+{"key": "maudft-train-5599", "gold": "No", "top": "No", "p_top": 0.94196}
+{"key": "maudft-train-5646", "gold": "Yes", "top": "Yes", "p_top": 0.95583}
+{"key": "maudft-train-6446", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96276}
+{"key": "maudft-train-6803", "gold": "Yes", "top": "Yes", "p_top": 0.95577}
+{"key": "maudft-train-7034", "gold": "Yes", "top": "Yes", "p_top": 0.95183}
+{"key": "maudft-train-7197", "gold": "Yes", "top": "Yes", "p_top": 0.96204}
+{"key": "maudft-train-7340", "gold": "Yes", "top": "Yes", "p_top": 0.95845}
+{"key": "maudft-train-7416", "gold": "Yes", "top": "Yes", "p_top": 0.96271}
+{"key": "maudft-train-7568", "gold": "Yes", "top": "Yes", "p_top": 0.93235}
+{"key": "maudft-train-7859", "gold": "Yes", "top": "Yes", "p_top": 0.85939}
+{"key": "maudft-train-8888", "gold": "Yes", "top": "Yes", "p_top": 0.93303}
+{"key": "maudft-train-9130", "gold": "Yes", "top": "Yes", "p_top": 0.89063}
+{"key": "maudft-train-11283", "gold": "Yes", "top": "Yes", "p_top": 0.96028}
+{"key": "maudft-train-11427", "gold": "Yes", "top": "Yes", "p_top": 0.95717}
+{"key": "maudft-train-11481", "gold": "Yes", "top": "Yes", "p_top": 0.95136}
+{"key": "maudft-train-11832", "gold": "Yes", "top": "Yes", "p_top": 0.92348}
+{"key": "maudft-train-11950", "gold": "Yes", "top": "Yes", "p_top": 0.95545}
+{"key": "maudft-train-12241", "gold": "No", "top": "No", "p_top": 0.9369}
+{"key": "maudft-train-12311", "gold": "No", "top": "No", "p_top": 0.89847}
+{"key": "maudft-train-13708", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.6601}
+{"key": "maudft-test-1818", "gold": "Yes", "top": "Yes", "p_top": 0.9601}
+{"key": "maudft-test-2410", "gold": "No", "top": "No", "p_top": 0.95738}
+{"key": "maudft-test-2456", "gold": "No", "top": "No", "p_top": 0.96062}
+{"key": "maudft-test-2509", "gold": "Yes", "top": "Yes", "p_top": 0.96864}
+{"key": "maudft-test-3175", "gold": "No", "top": "No", "p_top": 0.89595}
+{"key": "maudft-test-3300", "gold": "Yes", "top": "Yes", "p_top": 0.84605}
+{"key": "maudft-train-5337", "gold": "Yes", "top": "Yes", "p_top": 0.95545}
+{"key": "maudft-train-5566", "gold": "No", "top": "No", "p_top": 0.96054}
+{"key": "maudft-train-6492", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.95857}
+{"key": "maudft-train-6805", "gold": "Yes", "top": "No", "p_top": 0.94103}
+{"key": "maudft-train-7012", "gold": "Yes", "top": "Yes", "p_top": 0.95617}
+{"key": "maudft-train-7189", "gold": "Yes", "top": "Yes", "p_top": 0.95937}
+{"key": "maudft-train-7341", "gold": "Yes", "top": "Yes", "p_top": 0.94873}
+{"key": "maudft-train-7559", "gold": "Yes", "top": "Yes", "p_top": 0.96481}
+{"key": "maudft-train-7767", "gold": "Yes", "top": "Yes", "p_top": 0.96903}
+{"key": "maudft-train-7796", "gold": "Yes", "top": "Yes", "p_top": 0.9635}
+{"key": "maudft-train-8039", "gold": "Yes", "top": "Yes", "p_top": 0.96106}
+{"key": "maudft-train-9367", "gold": "Yes", "top": "Yes", "p_top": 0.97231}
+{"key": "maudft-train-11220", "gold": "Yes", "top": "Yes", "p_top": 0.96527}
+{"key": "maudft-train-11495", "gold": "Yes", "top": "Yes", "p_top": 0.95398}
+{"key": "maudft-train-11658", "gold": "Yes", "top": "Yes", "p_top": 0.96161}
+{"key": "maudft-train-11863", "gold": "Yes", "top": "Yes", "p_top": 0.94756}
+{"key": "maudft-train-11957", "gold": "Yes", "top": "Yes", "p_top": 0.94966}
+{"key": "maudft-train-12054", "gold": "Yes", "top": "Yes", "p_top": 0.96455}
+{"key": "maudft-train-12214", "gold": "No", "top": "No", "p_top": 0.93885}
+{"key": "maudft-train-12319", "gold": "Yes", "top": "Yes", "p_top": 0.92459}
+{"key": "maudft-train-12452", "gold": "Yes", "top": "Yes", "p_top": 0.67372}
+{"key": "maudft-test-1585", "gold": "Yes", "top": "Yes", "p_top": 0.95943}
+{"key": "maudft-test-1825", "gold": "Yes", "top": "No", "p_top": 0.8661}
+{"key": "maudft-test-2032", "gold": "Yes", "top": "Yes", "p_top": 0.96676}
+{"key": "maudft-test-2411", "gold": "No", "top": "No", "p_top": 0.95709}
+{"key": "maudft-train-5342", "gold": "Yes", "top": "Yes", "p_top": 0.95811}
+{"key": "maudft-train-6323", "gold": "No", "top": "No", "p_top": 0.96583}
+{"key": "maudft-train-6655", "gold": "Yes", "top": "Yes", "p_top": 0.96966}
+{"key": "maudft-train-7059", "gold": "Yes", "top": "Yes", "p_top": 0.96179}
+{"key": "maudft-train-7244", "gold": "Yes", "top": "Yes", "p_top": 0.96967}
+{"key": "maudft-train-7351", "gold": "Yes", "top": "Yes", "p_top": 0.96648}
+{"key": "maudft-train-7783", "gold": "No", "top": "No", "p_top": 0.96566}
+{"key": "maudft-train-8991", "gold": "No", "top": "No", "p_top": 0.96605}
+{"key": "maudft-train-9090", "gold": "Yes", "top": "Yes", "p_top": 0.93518}
+{"key": "maudft-train-9154", "gold": "No", "top": "No", "p_top": 0.97173}
+{"key": "maudft-train-11439", "gold": "Yes", "top": "Yes", "p_top": 0.96826}
+{"key": "maudft-train-11484", "gold": "Yes", "top": "Yes", "p_top": 0.95268}
+{"key": "maudft-train-11790", "gold": "Yes", "top": "Yes", "p_top": 0.95449}
+{"key": "maudft-train-11930", "gold": "Yes", "top": "Yes", "p_top": 0.95536}
+{"key": "maudft-train-12184", "gold": "No", "top": "No", "p_top": 0.90564}
+{"key": "maudft-train-12447", "gold": "Yes", "top": "Yes", "p_top": 0.93896}
+{"key": "maudft-train-13683", "gold": "All MAE carveouts", "top": "Some MAE carveouts", "p_top": 0.72032}
+{"key": "maudft-test-1857", "gold": "Yes", "top": "Yes", "p_top": 0.96721}
+{"key": "maudft-test-1890", "gold": "Yes", "top": "Yes", "p_top": 0.96284}
+{"key": "maudft-test-2497", "gold": "Yes", "top": "Yes", "p_top": 0.971}
+{"key": "maudft-test-2979", "gold": "Yes", "top": "Yes", "p_top": 0.9636}
+{"key": "maudft-test-3081", "gold": "Yes", "top": "Yes", "p_top": 0.97202}
+{"key": "maudft-test-3197", "gold": "Yes", "top": "Yes", "p_top": 0.91522}
+{"key": "maudft-test-3219", "gold": "No", "top": "No", "p_top": 0.95027}
+{"key": "maudft-test-3284", "gold": "Yes", "top": "No", "p_top": 0.63682}
+{"key": "maudft-train-5344", "gold": "Yes", "top": "Yes", "p_top": 0.95729}
+{"key": "maudft-train-5416", "gold": "No", "top": "No", "p_top": 0.96329}
+{"key": "maudft-train-5594", "gold": "No", "top": "No", "p_top": 0.94958}
+{"key": "maudft-train-5671", "gold": "Yes", "top": "Yes", "p_top": 0.95565}
+{"key": "maudft-train-6278", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.94766}
+{"key": "maudft-train-6730", "gold": "Yes", "top": "Yes", "p_top": 0.96003}
+{"key": "maudft-train-7062", "gold": "Yes", "top": "Yes", "p_top": 0.95821}
+{"key": "maudft-train-7247", "gold": "Yes", "top": "Yes", "p_top": 0.96216}
+{"key": "maudft-train-7287", "gold": "Yes", "top": "Yes", "p_top": 0.96016}
+{"key": "maudft-train-7435", "gold": "Yes", "top": "Yes", "p_top": 0.96346}
+{"key": "maudft-train-7837", "gold": "Yes", "top": "Yes", "p_top": 0.9583}
+{"key": "maudft-train-7983", "gold": "Yes", "top": "Yes", "p_top": 0.96267}
+{"key": "maudft-train-8913", "gold": "Yes", "top": "Yes", "p_top": 0.96165}
+{"key": "maudft-train-8970", "gold": "No", "top": "No", "p_top": 0.96597}
+{"key": "maudft-train-9121", "gold": "Yes", "top": "Yes", "p_top": 0.96096}
+{"key": "maudft-train-9166", "gold": "No", "top": "No", "p_top": 0.95979}
+{"key": "maudft-train-11647", "gold": "Yes", "top": "Yes", "p_top": 0.95925}
+{"key": "maudft-train-11874", "gold": "No", "top": "No", "p_top": 0.94546}
+{"key": "maudft-train-12043", "gold": "Yes", "top": "Yes", "p_top": 0.83928}
+{"key": "maudft-train-12116", "gold": "No", "top": "No", "p_top": 0.94992}
+{"key": "maudft-train-12348", "gold": "Yes", "top": "Yes", "p_top": 0.95569}
+{"key": "maudft-train-12390", "gold": "Yes", "top": "Yes", "p_top": 0.7668}
+{"key": "maudft-test-1823", "gold": "Yes", "top": "Yes", "p_top": 0.96083}
+{"key": "maudft-test-1901", "gold": "Yes", "top": "Yes", "p_top": 0.95851}
+{"key": "maudft-test-2973", "gold": "Yes", "top": "Yes", "p_top": 0.96426}
+{"key": "maudft-test-3048", "gold": "Yes", "top": "Yes", "p_top": 0.94533}
+{"key": "maudft-test-3132", "gold": "Yes", "top": "Yes", "p_top": 0.91313}
+{"key": "maudft-train-5353", "gold": "Yes", "top": "Yes", "p_top": 0.95874}
+{"key": "maudft-train-5362", "gold": "No", "top": "No", "p_top": 0.96245}
+{"key": "maudft-train-5657", "gold": "Yes", "top": "Yes", "p_top": 0.95774}
+{"key": "maudft-train-6282", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.95226}
+{"key": "maudft-train-6701", "gold": "Yes", "top": "Yes", "p_top": 0.96571}
+{"key": "maudft-train-6732", "gold": "Yes", "top": "Yes", "p_top": 0.60836}
+{"key": "maudft-train-7002", "gold": "Yes", "top": "Yes", "p_top": 0.96201}
+{"key": "maudft-train-7255", "gold": "Yes", "top": "Yes", "p_top": 0.96323}
+{"key": "maudft-train-7290", "gold": "Yes", "top": "Yes", "p_top": 0.95615}
+{"key": "maudft-train-7457", "gold": "Yes", "top": "Yes", "p_top": 0.96687}
+{"key": "maudft-train-7490", "gold": "No", "top": "No", "p_top": 0.96391}
+{"key": "maudft-train-8890", "gold": "Yes", "top": "Yes", "p_top": 0.96587}
+{"key": "maudft-train-11237", "gold": "Yes", "top": "Yes", "p_top": 0.96302}
+{"key": "maudft-train-11474", "gold": "No", "top": "No", "p_top": 0.94784}
+{"key": "maudft-train-11662", "gold": "Yes", "top": "Yes", "p_top": 0.9423}
+{"key": "maudft-train-11860", "gold": "Yes", "top": "Yes", "p_top": 0.94725}
+{"key": "maudft-train-11927", "gold": "Yes", "top": "Yes", "p_top": 0.89802}
+{"key": "maudft-train-11986", "gold": "No", "top": "No", "p_top": 0.91613}
+{"key": "maudft-train-12076", "gold": "No", "top": "No", "p_top": 0.95467}
+{"key": "maudft-train-12321", "gold": "Yes", "top": "Yes", "p_top": 0.69387}
+{"key": "maudft-train-12394", "gold": "Yes", "top": "Yes", "p_top": 0.89789}
+{"key": "maudft-train-13722", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.7551}
+{"key": "maudft-test-1543", "gold": "No", "top": "No", "p_top": 0.95556}
+{"key": "maudft-test-2084", "gold": "Yes", "top": "Yes", "p_top": 0.96468}
+{"key": "maudft-test-2431", "gold": "Yes", "top": "Yes", "p_top": 0.9593}
+{"key": "maudft-test-2511", "gold": "Yes", "top": "Yes", "p_top": 0.96453}
+{"key": "maudft-test-3011", "gold": "Yes", "top": "Yes", "p_top": 0.96103}
+{"key": "maudft-test-3252", "gold": "No", "top": "No", "p_top": 0.92087}
+{"key": "maudft-train-5354", "gold": "Yes", "top": "Yes", "p_top": 0.96426}
+{"key": "maudft-train-5363", "gold": "No", "top": "No", "p_top": 0.97009}
+{"key": "maudft-train-6290", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.95301}
+{"key": "maudft-train-6497", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.9552}
+{"key": "maudft-train-6880", "gold": "No", "top": "Yes", "p_top": 0.54453}
+{"key": "maudft-train-6979", "gold": "No", "top": "Yes", "p_top": 0.79313}
+{"key": "maudft-train-7316", "gold": "Yes", "top": "Yes", "p_top": 0.90977}
+{"key": "maudft-train-7424", "gold": "Yes", "top": "Yes", "p_top": 0.9639}
+{"key": "maudft-train-7731", "gold": "Yes", "top": "Yes", "p_top": 0.96422}
+{"key": "maudft-train-7987", "gold": "Yes", "top": "Yes", "p_top": 0.96245}
+{"key": "maudft-train-8922", "gold": "Yes", "top": "Yes", "p_top": 0.96415}
+{"key": "maudft-train-9232", "gold": "No", "top": "No", "p_top": 0.96915}
+{"key": "maudft-train-11501", "gold": "Yes", "top": "Yes", "p_top": 0.94627}
+{"key": "maudft-train-11679", "gold": "Yes", "top": "Yes", "p_top": 0.96304}
+{"key": "maudft-train-11835", "gold": "Yes", "top": "Yes", "p_top": 0.96125}
+{"key": "maudft-train-11996", "gold": "No", "top": "No", "p_top": 0.94247}
+{"key": "maudft-train-12082", "gold": "No", "top": "No", "p_top": 0.95152}
+{"key": "maudft-train-12304", "gold": "No", "top": "No", "p_top": 0.94602}
+{"key": "maudft-train-12403", "gold": "Yes", "top": "Yes", "p_top": 0.86694}
+{"key": "maudft-test-1581", "gold": "Yes", "top": "Yes", "p_top": 0.96359}
+{"key": "maudft-test-1820", "gold": "Yes", "top": "Yes", "p_top": 0.94882}
+{"key": "maudft-test-1845", "gold": "Yes", "top": "Yes", "p_top": 0.95722}
+{"key": "maudft-test-2109", "gold": "Yes", "top": "Yes", "p_top": 0.96196}
+{"key": "maudft-test-2412", "gold": "No", "top": "No", "p_top": 0.96885}
+{"key": "maudft-test-2441", "gold": "Yes", "top": "Yes", "p_top": 0.95002}
+{"key": "maudft-test-2505", "gold": "Yes", "top": "Yes", "p_top": 0.95881}
+{"key": "maudft-test-2981", "gold": "Yes", "top": "Yes", "p_top": 0.96231}
+{"key": "maudft-test-3024", "gold": "Yes", "top": "Yes", "p_top": 0.93524}
+{"key": "maudft-test-3244", "gold": "No", "top": "No", "p_top": 0.88985}
+{"key": "maudft-test-3654", "gold": "Some MAE carveouts", "top": "All MAE carveouts", "p_top": 0.69267}
+{"key": "maudft-train-5356", "gold": "Yes", "top": "Yes", "p_top": 0.9608}
+{"key": "maudft-train-5372", "gold": "No", "top": "No", "p_top": 0.66985}
+{"key": "maudft-train-6340", "gold": "Other forward-looking standard", "top": "Other forward-looking standard", "p_top": 0.88673}
+{"key": "maudft-train-6447", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.84129}
+{"key": "maudft-train-6664", "gold": "Yes", "top": "Yes", "p_top": 0.95948}
+{"key": "maudft-train-6911", "gold": "Yes", "top": "Yes", "p_top": 0.9525}
+{"key": "maudft-train-7014", "gold": "Yes", "top": "Yes", "p_top": 0.95749}
+{"key": "maudft-train-7256", "gold": "Yes", "top": "Yes", "p_top": 0.96405}
+{"key": "maudft-train-7567", "gold": "Yes", "top": "Yes", "p_top": 0.96502}
+{"key": "maudft-train-7742", "gold": "Yes", "top": "Yes", "p_top": 0.95656}
+{"key": "maudft-train-7976", "gold": "Yes", "top": "Yes", "p_top": 0.95925}
+{"key": "maudft-train-8931", "gold": "Yes", "top": "Yes", "p_top": 0.96281}
+{"key": "maudft-train-8958", "gold": "No", "top": "No", "p_top": 0.96795}
+{"key": "maudft-train-9083", "gold": "Yes", "top": "Yes", "p_top": 0.96477}
+{"key": "maudft-train-9180", "gold": "No", "top": "No", "p_top": 0.97214}
+{"key": "maudft-train-9411", "gold": "Yes", "top": "Yes", "p_top": 0.95981}
+{"key": "maudft-train-11777", "gold": "No", "top": "Yes", "p_top": 0.93526}
+{"key": "maudft-train-11884", "gold": "No", "top": "Yes", "p_top": 0.6046}
+{"key": "maudft-train-12132", "gold": "No", "top": "No", "p_top": 0.86964}
+{"key": "maudft-train-12172", "gold": "No", "top": "No", "p_top": 0.68941}
+{"key": "maudft-train-12331", "gold": "Yes", "top": "Yes", "p_top": 0.9401}
+{"key": "maudft-train-12392", "gold": "Yes", "top": "Yes", "p_top": 0.88413}
+{"key": "maudft-test-1547", "gold": "No", "top": "No", "p_top": 0.94904}
+{"key": "maudft-test-1587", "gold": "Yes", "top": "Yes", "p_top": 0.96451}
+{"key": "maudft-test-1836", "gold": "Yes", "top": "Yes", "p_top": 0.95888}
+{"key": "maudft-test-1985", "gold": "Yes", "top": "Yes", "p_top": 0.95912}
+{"key": "maudft-test-2996", "gold": "Yes", "top": "Yes", "p_top": 0.96313}
+{"key": "maudft-test-3023", "gold": "Yes", "top": "Yes", "p_top": 0.96034}
+{"key": "maudft-test-3030", "gold": "No", "top": "Yes", "p_top": 0.58053}
+{"key": "maudft-test-3095", "gold": "Yes", "top": "Yes", "p_top": 0.95949}
+{"key": "maudft-test-3176", "gold": "No", "top": "No", "p_top": 0.9226}
+{"key": "maudft-test-3640", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.67501}
+{"key": "maudft-train-5365", "gold": "No", "top": "No", "p_top": 0.96567}
+{"key": "maudft-train-5569", "gold": "No", "top": "No", "p_top": 0.95615}
+{"key": "maudft-train-5694", "gold": "Yes", "top": "Yes", "p_top": 0.92119}
+{"key": "maudft-train-6246", "gold": "\"Would\"", "top": "\"Would\"", "p_top": 0.94901}
+{"key": "maudft-train-6504", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.95781}
+{"key": "maudft-train-6644", "gold": "Yes", "top": "Yes", "p_top": 0.96207}
+{"key": "maudft-train-6990", "gold": "Yes", "top": "Yes", "p_top": 0.96125}
+{"key": "maudft-train-7388", "gold": "Yes", "top": "Yes", "p_top": 0.96925}
+{"key": "maudft-train-7487", "gold": "No", "top": "No", "p_top": 0.93412}
+{"key": "maudft-train-7697", "gold": "Yes", "top": "Yes", "p_top": 0.96731}
+{"key": "maudft-train-7787", "gold": "No", "top": "No", "p_top": 0.92348}
+{"key": "maudft-train-7993", "gold": "Yes", "top": "Yes", "p_top": 0.96205}
+{"key": "maudft-train-8942", "gold": "No", "top": "No", "p_top": 0.95932}
+{"key": "maudft-train-9148", "gold": "Yes", "top": "Yes", "p_top": 0.96534}
+{"key": "maudft-train-9196", "gold": "No", "top": "No", "p_top": 0.96681}
+{"key": "maudft-train-9383", "gold": "Yes", "top": "Yes", "p_top": 0.96512}
+{"key": "maudft-train-11380", "gold": "Yes", "top": "Yes", "p_top": 0.96118}
+{"key": "maudft-train-11463", "gold": "No", "top": "Yes", "p_top": 0.83072}
+{"key": "maudft-train-12007", "gold": "No", "top": "No", "p_top": 0.92494}
+{"key": "maudft-train-12275", "gold": "No", "top": "No", "p_top": 0.82485}
+{"key": "maudft-train-12416", "gold": "Yes", "top": "Yes", "p_top": 0.89939}
+{"key": "maudft-train-13669", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.70893}
+{"key": "maudft-test-1838", "gold": "Yes", "top": "Yes", "p_top": 0.9536}
+{"key": "maudft-test-1951", "gold": "Yes", "top": "Yes", "p_top": 0.93652}
+{"key": "maudft-test-2984", "gold": "Yes", "top": "Yes", "p_top": 0.95915}
+{"key": "maudft-test-3147", "gold": "No", "top": "No", "p_top": 0.50222}
+{"key": "maudft-test-3209", "gold": "No", "top": "No", "p_top": 0.95335}
+{"key": "maudft-train-5373", "gold": "No", "top": "No", "p_top": 0.95442}
+{"key": "maudft-train-5658", "gold": "Yes", "top": "Yes", "p_top": 0.95372}
+{"key": "maudft-train-6963", "gold": "Yes", "top": "Yes", "p_top": 0.96278}
+{"key": "maudft-train-6996", "gold": "Yes", "top": "Yes", "p_top": 0.95686}
+{"key": "maudft-train-7395", "gold": "Yes", "top": "Yes", "p_top": 0.9655}
+{"key": "maudft-train-7500", "gold": "Yes", "top": "Yes", "p_top": 0.96455}
+{"key": "maudft-train-7873", "gold": "Yes", "top": "Yes", "p_top": 0.9576}
+{"key": "maudft-train-7951", "gold": "No", "top": "Yes", "p_top": 0.96218}
+{"key": "maudft-train-8916", "gold": "Yes", "top": "Yes", "p_top": 0.96565}
+{"key": "maudft-train-8987", "gold": "No", "top": "No", "p_top": 0.96328}
+{"key": "maudft-train-9174", "gold": "No", "top": "No", "p_top": 0.94435}
+{"key": "maudft-train-9433", "gold": "Yes", "top": "Yes", "p_top": 0.97257}
+{"key": "maudft-train-11368", "gold": "Yes", "top": "Yes", "p_top": 0.96265}
+{"key": "maudft-train-11533", "gold": "Yes", "top": "Yes", "p_top": 0.9648}
+{"key": "maudft-train-11910", "gold": "Yes", "top": "Yes", "p_top": 0.91713}
+{"key": "maudft-train-12014", "gold": "Yes", "top": "Yes", "p_top": 0.95992}
+{"key": "maudft-train-12109", "gold": "No", "top": "No", "p_top": 0.94426}
+{"key": "maudft-train-12326", "gold": "Yes", "top": "Yes", "p_top": 0.96668}
+{"key": "maudft-train-13696", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.67195}
+{"key": "maudft-test-1488", "gold": "Yes", "top": "Yes", "p_top": 0.95165}
+{"key": "maudft-test-1549", "gold": "No", "top": "No", "p_top": 0.95698}
+{"key": "maudft-test-1837", "gold": "Yes", "top": "Yes", "p_top": 0.96081}
+{"key": "maudft-test-1987", "gold": "Yes", "top": "Yes", "p_top": 0.95571}
+{"key": "maudft-test-3089", "gold": "Yes", "top": "Yes", "p_top": 0.96082}
+{"key": "maudft-train-5395", "gold": "No", "top": "No", "p_top": 0.96696}
+{"key": "maudft-train-5515", "gold": "No", "top": "No", "p_top": 0.95675}
+{"key": "maudft-train-6456", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.95887}
+{"key": "maudft-train-6724", "gold": "Yes", "top": "Yes", "p_top": 0.94178}
+{"key": "maudft-train-7191", "gold": "Yes", "top": "Yes", "p_top": 0.93224}
+{"key": "maudft-train-7362", "gold": "Yes", "top": "Yes", "p_top": 0.91271}
+{"key": "maudft-train-7570", "gold": "Yes", "top": "Yes", "p_top": 0.96236}
+{"key": "maudft-train-7729", "gold": "Yes", "top": "Yes", "p_top": 0.96334}
+{"key": "maudft-train-8961", "gold": "No", "top": "No", "p_top": 0.96538}
+{"key": "maudft-train-9108", "gold": "Yes", "top": "Yes", "p_top": 0.93983}
+{"key": "maudft-train-9360", "gold": "Yes", "top": "Yes", "p_top": 0.96334}
+{"key": "maudft-train-11244", "gold": "Yes", "top": "Yes", "p_top": 0.96327}
+{"key": "maudft-train-11362", "gold": "Yes", "top": "Yes", "p_top": 0.94367}
+{"key": "maudft-train-11648", "gold": "Yes", "top": "Yes", "p_top": 0.9552}
+{"key": "maudft-train-11791", "gold": "Yes", "top": "Yes", "p_top": 0.95877}
+{"key": "maudft-train-11962", "gold": "Yes", "top": "Yes", "p_top": 0.95513}
+{"key": "maudft-train-11983", "gold": "No", "top": "No", "p_top": 0.93755}
+{"key": "maudft-train-12104", "gold": "No", "top": "No", "p_top": 0.94582}
+{"key": "maudft-train-12198", "gold": "No", "top": "No", "p_top": 0.90959}
+{"key": "maudft-train-12294", "gold": "No", "top": "No", "p_top": 0.93889}
+{"key": "maudft-train-13743", "gold": "Some MAE carveouts", "top": "All MAE carveouts", "p_top": 0.56017}
+{"key": "maudft-test-1485", "gold": "Yes", "top": "Yes", "p_top": 0.96401}
+{"key": "maudft-test-1733", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.9588}
+{"key": "maudft-test-1822", "gold": "Yes", "top": "Yes", "p_top": 0.94492}
+{"key": "maudft-test-1905", "gold": "No", "top": "No", "p_top": 0.86812}
+{"key": "maudft-test-2026", "gold": "Yes", "top": "Yes", "p_top": 0.96291}
+{"key": "maudft-test-2120", "gold": "Yes", "top": "Yes", "p_top": 0.93775}
+{"key": "maudft-test-2166", "gold": "Yes", "top": "Yes", "p_top": 0.96169}
+{"key": "maudft-test-2451", "gold": "No", "top": "No", "p_top": 0.96135}
+{"key": "maudft-test-3296", "gold": "Yes", "top": "Yes", "p_top": 0.84482}
+{"key": "maudft-train-5431", "gold": "No", "top": "No", "p_top": 0.96485}
+{"key": "maudft-train-6459", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.95818}
+{"key": "maudft-train-6669", "gold": "Yes", "top": "Yes", "p_top": 0.96879}
+{"key": "maudft-train-6726", "gold": "Yes", "top": "Yes", "p_top": 0.9693}
+{"key": "maudft-train-6892", "gold": "Yes", "top": "Yes", "p_top": 0.96392}
+{"key": "maudft-train-7218", "gold": "Yes", "top": "Yes", "p_top": 0.96506}
+{"key": "maudft-train-7325", "gold": "Yes", "top": "Yes", "p_top": 0.96787}
+{"key": "maudft-train-7763", "gold": "Yes", "top": "Yes", "p_top": 0.9653}
+{"key": "maudft-train-8057", "gold": "Yes", "top": "Yes", "p_top": 0.96407}
+{"key": "maudft-train-9238", "gold": "No", "top": "No", "p_top": 0.96439}
+{"key": "maudft-train-9446", "gold": "Yes", "top": "Yes", "p_top": 0.96747}
+{"key": "maudft-train-11450", "gold": "No", "top": "No", "p_top": 0.93765}
+{"key": "maudft-train-11628", "gold": "No", "top": "No", "p_top": 0.96689}
+{"key": "maudft-train-12111", "gold": "No", "top": "No", "p_top": 0.93105}
+{"key": "maudft-train-12202", "gold": "No", "top": "Yes", "p_top": 0.76205}
+{"key": "maudft-train-12332", "gold": "Yes", "top": "Yes", "p_top": 0.95694}
+{"key": "maudft-train-12372", "gold": "Yes", "top": "Yes", "p_top": 0.90987}
+{"key": "maudft-train-13672", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.5574}
+{"key": "maudft-test-1576", "gold": "Yes", "top": "Yes", "p_top": 0.96325}
+{"key": "maudft-test-1726", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.95078}
+{"key": "maudft-test-2112", "gold": "Yes", "top": "Yes", "p_top": 0.96681}
+{"key": "maudft-test-2400", "gold": "No", "top": "No", "p_top": 0.9644}
+{"key": "maudft-test-2983", "gold": "Yes", "top": "Yes", "p_top": 0.96191}
+{"key": "maudft-test-3146", "gold": "Yes", "top": "Yes", "p_top": 0.94341}
+{"key": "maudft-train-5441", "gold": "No", "top": "No", "p_top": 0.96485}
+{"key": "maudft-train-5675", "gold": "Yes", "top": "Yes", "p_top": 0.95134}
+{"key": "maudft-train-6495", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.95743}
+{"key": "maudft-train-6640", "gold": "Yes", "top": "Yes", "p_top": 0.97094}
+{"key": "maudft-train-6743", "gold": "Yes", "top": "Yes", "p_top": 0.95442}
+{"key": "maudft-train-6898", "gold": "Yes", "top": "Yes", "p_top": 0.95528}
+{"key": "maudft-train-7425", "gold": "Yes", "top": "Yes", "p_top": 0.96937}
+{"key": "maudft-train-8940", "gold": "Yes", "top": "Yes", "p_top": 0.96732}
+{"key": "maudft-train-9099", "gold": "Yes", "top": "Yes", "p_top": 0.95978}
+{"key": "maudft-train-9370", "gold": "Yes", "top": "Yes", "p_top": 0.9619}
+{"key": "maudft-train-11240", "gold": "Yes", "top": "Yes", "p_top": 0.96457}
+{"key": "maudft-train-11469", "gold": "No", "top": "No", "p_top": 0.9466}
+{"key": "maudft-train-11802", "gold": "Yes", "top": "Yes", "p_top": 0.95922}
+{"key": "maudft-train-12047", "gold": "Yes", "top": "Yes", "p_top": 0.78937}
+{"key": "maudft-train-13732", "gold": "No", "top": "All MAE carveouts", "p_top": 0.66988}
+{"key": "maudft-test-1481", "gold": "Yes", "top": "Yes", "p_top": 0.9585}
+{"key": "maudft-test-1551", "gold": "No", "top": "No", "p_top": 0.95569}
+{"key": "maudft-test-1950", "gold": "Yes", "top": "Yes", "p_top": 0.96094}
+{"key": "maudft-test-1979", "gold": "Yes", "top": "Yes", "p_top": 0.95891}
+{"key": "maudft-test-2090", "gold": "Yes", "top": "Yes", "p_top": 0.96859}
+{"key": "maudft-test-2115", "gold": "Yes", "top": "Yes", "p_top": 0.95916}
+{"key": "maudft-test-2169", "gold": "Yes", "top": "Yes", "p_top": 0.96475}
+{"key": "maudft-test-2464", "gold": "No", "top": "No", "p_top": 0.96349}
+{"key": "maudft-test-3083", "gold": "Yes", "top": "Yes", "p_top": 0.88262}
+{"key": "maudft-test-3148", "gold": "No", "top": "Yes", "p_top": 0.94264}
+{"key": "maudft-train-5442", "gold": "No", "top": "No", "p_top": 0.97033}
+{"key": "maudft-train-5548", "gold": "No", "top": "No", "p_top": 0.95442}
+{"key": "maudft-train-6270", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.94506}
+{"key": "maudft-train-6718", "gold": "No", "top": "No", "p_top": 0.92724}
+{"key": "maudft-train-6920", "gold": "Yes", "top": "Yes", "p_top": 0.9605}
+{"key": "maudft-train-7182", "gold": "Yes", "top": "Yes", "p_top": 0.96043}
+{"key": "maudft-train-7317", "gold": "Yes", "top": "Yes", "p_top": 0.95228}
+{"key": "maudft-train-7473", "gold": "Yes", "top": "Yes", "p_top": 0.96894}
+{"key": "maudft-train-7524", "gold": "Yes", "top": "Yes", "p_top": 0.96871}
+{"key": "maudft-train-7813", "gold": "Yes", "top": "Yes", "p_top": 0.96421}
+{"key": "maudft-train-8871", "gold": "Yes", "top": "Yes", "p_top": 0.96761}
+{"key": "maudft-train-9127", "gold": "Yes", "top": "Yes", "p_top": 0.96246}
+{"key": "maudft-train-9194", "gold": "No", "top": "No", "p_top": 0.96599}
+{"key": "maudft-train-11262", "gold": "Yes", "top": "Yes", "p_top": 0.96403}
+{"key": "maudft-train-11478", "gold": "No", "top": "No", "p_top": 0.93872}
+{"key": "maudft-train-11705", "gold": "Yes", "top": "Yes", "p_top": 0.96621}
+{"key": "maudft-train-11781", "gold": "Yes", "top": "Yes", "p_top": 0.79118}
+{"key": "maudft-train-12157", "gold": "Yes", "top": "Yes", "p_top": 0.96468}
+{"key": "maudft-train-12252", "gold": "Yes", "top": "Yes", "p_top": 0.60062}
+{"key": "maudft-train-12358", "gold": "Yes", "top": "Yes", "p_top": 0.95175}
+{"key": "maudft-train-12451", "gold": "Yes", "top": "Yes", "p_top": 0.83817}
+{"key": "maudft-train-13678", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.51069}
+{"key": "maudft-test-1574", "gold": "Yes", "top": "Yes", "p_top": 0.96699}
+{"key": "maudft-test-1801", "gold": "No", "top": "No", "p_top": 0.86609}
+{"key": "maudft-test-1927", "gold": "Yes", "top": "Yes", "p_top": 0.95992}
+{"key": "maudft-test-2080", "gold": "Yes", "top": "Yes", "p_top": 0.96734}
+{"key": "maudft-test-2398", "gold": "No", "top": "No", "p_top": 0.96952}
+{"key": "maudft-test-2487", "gold": "Yes", "top": "Yes", "p_top": 0.96463}
+{"key": "maudft-test-3008", "gold": "Yes", "top": "Yes", "p_top": 0.95961}
+{"key": "maudft-train-5444", "gold": "No", "top": "No", "p_top": 0.96181}
+{"key": "maudft-train-5576", "gold": "No", "top": "No", "p_top": 0.9529}
+{"key": "maudft-train-5698", "gold": "Yes", "top": "Yes", "p_top": 0.94896}
+{"key": "maudft-train-6470", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96031}
+{"key": "maudft-train-6651", "gold": "Yes", "top": "Yes", "p_top": 0.96543}
+{"key": "maudft-train-6784", "gold": "Yes", "top": "Yes", "p_top": 0.95767}
+{"key": "maudft-train-6912", "gold": "Yes", "top": "Yes", "p_top": 0.9581}
+{"key": "maudft-train-6984", "gold": "Yes", "top": "Yes", "p_top": 0.96047}
+{"key": "maudft-train-7167", "gold": "Yes", "top": "Yes", "p_top": 0.96011}
+{"key": "maudft-train-7846", "gold": "Yes", "top": "Yes", "p_top": 0.9645}
+{"key": "maudft-train-8881", "gold": "Yes", "top": "Yes", "p_top": 0.96755}
+{"key": "maudft-train-9072", "gold": "Yes", "top": "Yes", "p_top": 0.95856}
+{"key": "maudft-train-9220", "gold": "No", "top": "No", "p_top": 0.96729}
+{"key": "maudft-train-9419", "gold": "Yes", "top": "Yes", "p_top": 0.96848}
+{"key": "maudft-train-11214", "gold": "Yes", "top": "Yes", "p_top": 0.96787}
+{"key": "maudft-train-11651", "gold": "Yes", "top": "Yes", "p_top": 0.9593}
+{"key": "maudft-train-11868", "gold": "Yes", "top": "Yes", "p_top": 0.9576}
+{"key": "maudft-train-12123", "gold": "No", "top": "No", "p_top": 0.9384}
+{"key": "maudft-train-12267", "gold": "No", "top": "No", "p_top": 0.92326}
+{"key": "maudft-train-13679", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.44495}
+{"key": "maudft-test-1486", "gold": "Yes", "top": "Yes", "p_top": 0.95935}
+{"key": "maudft-test-2009", "gold": "Yes", "top": "Yes", "p_top": 0.95806}
+{"key": "maudft-test-2408", "gold": "No", "top": "No", "p_top": 0.96278}
+{"key": "maudft-test-3027", "gold": "No", "top": "No", "p_top": 0.88504}
+{"key": "maudft-test-3149", "gold": "No", "top": "No", "p_top": 0.91761}
+{"key": "maudft-test-3178", "gold": "No", "top": "No", "p_top": 0.92334}
+{"key": "maudft-test-3292", "gold": "Yes", "top": "Yes", "p_top": 0.73449}
+{"key": "maudft-train-5446", "gold": "Yes", "top": "Yes", "p_top": 0.6122}
+{"key": "maudft-train-5565", "gold": "No", "top": "No", "p_top": 0.95174}
+{"key": "maudft-train-5680", "gold": "Yes", "top": "Yes", "p_top": 0.95794}
+{"key": "maudft-train-6255", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.95912}
+{"key": "maudft-train-6657", "gold": "Yes", "top": "Yes", "p_top": 0.96553}
+{"key": "maudft-train-6786", "gold": "Yes", "top": "Yes", "p_top": 0.96314}
+{"key": "maudft-train-7051", "gold": "Yes", "top": "Yes", "p_top": 0.95739}
+{"key": "maudft-train-7254", "gold": "Yes", "top": "Yes", "p_top": 0.96349}
+{"key": "maudft-train-7368", "gold": "Yes", "top": "Yes", "p_top": 0.96094}
+{"key": "maudft-train-7492", "gold": "No", "top": "No", "p_top": 0.96621}
+{"key": "maudft-train-7762", "gold": "Yes", "top": "Yes", "p_top": 0.96661}
+{"key": "maudft-train-8921", "gold": "Yes", "top": "Yes", "p_top": 0.96845}
+{"key": "maudft-train-9037", "gold": "No", "top": "No", "p_top": 0.96887}
+{"key": "maudft-train-9134", "gold": "Yes", "top": "Yes", "p_top": 0.96723}
+{"key": "maudft-train-9432", "gold": "Yes", "top": "Yes", "p_top": 0.96743}
+{"key": "maudft-train-11239", "gold": "Yes", "top": "Yes", "p_top": 0.9666}
+{"key": "maudft-train-11400", "gold": "Yes", "top": "Yes", "p_top": 0.96143}
+{"key": "maudft-train-11509", "gold": "Yes", "top": "Yes", "p_top": 0.96261}
+{"key": "maudft-train-11949", "gold": "Yes", "top": "Yes", "p_top": 0.84432}
+{"key": "maudft-train-12029", "gold": "Yes", "top": "Yes", "p_top": 0.96479}
+{"key": "maudft-train-12127", "gold": "No", "top": "No", "p_top": 0.95329}
+{"key": "maudft-train-12187", "gold": "No", "top": "No", "p_top": 0.94491}
+{"key": "maudft-train-12264", "gold": "No", "top": "No", "p_top": 0.53588}
+{"key": "maudft-train-13693", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.7085}
+{"key": "maudft-test-1490", "gold": "Yes", "top": "Yes", "p_top": 0.95837}
+{"key": "maudft-test-1894", "gold": "Yes", "top": "Yes", "p_top": 0.96099}
+{"key": "maudft-test-2025", "gold": "Yes", "top": "Yes", "p_top": 0.96447}
+{"key": "maudft-test-2108", "gold": "No", "top": "No", "p_top": 0.9637}
+{"key": "maudft-test-3094", "gold": "Yes", "top": "Yes", "p_top": 0.96079}
+{"key": "maudft-train-5455", "gold": "Yes", "top": "Yes", "p_top": 0.94384}
+{"key": "maudft-train-5545", "gold": "No", "top": "No", "p_top": 0.95773}
+{"key": "maudft-train-6734", "gold": "Yes", "top": "Yes", "p_top": 0.96638}
+{"key": "maudft-train-6939", "gold": "Yes", "top": "Yes", "p_top": 0.95964}
+{"key": "maudft-train-7033", "gold": "Yes", "top": "Yes", "p_top": 0.96314}
+{"key": "maudft-train-7220", "gold": "Yes", "top": "No", "p_top": 0.7556}
+{"key": "maudft-train-7311", "gold": "Yes", "top": "No", "p_top": 0.83192}
+{"key": "maudft-train-7477", "gold": "Yes", "top": "Yes", "p_top": 0.96951}
+{"key": "maudft-train-7705", "gold": "Yes", "top": "Yes", "p_top": 0.97097}
+{"key": "maudft-train-8967", "gold": "No", "top": "No", "p_top": 0.93481}
+{"key": "maudft-train-9058", "gold": "No", "top": "Yes", "p_top": 0.75124}
+{"key": "maudft-train-9430", "gold": "Yes", "top": "Yes", "p_top": 0.86907}
+{"key": "maudft-train-11269", "gold": "Yes", "top": "Yes", "p_top": 0.95656}
+{"key": "maudft-train-11440", "gold": "Yes", "top": "Yes", "p_top": 0.96016}
+{"key": "maudft-train-11503", "gold": "Yes", "top": "Yes", "p_top": 0.95873}
+{"key": "maudft-train-11680", "gold": "Yes", "top": "Yes", "p_top": 0.96498}
+{"key": "maudft-train-11840", "gold": "Yes", "top": "Yes", "p_top": 0.95244}
+{"key": "maudft-train-11995", "gold": "No", "top": "No", "p_top": 0.93663}
+{"key": "maudft-train-12080", "gold": "No", "top": "No", "p_top": 0.95606}
+{"key": "maudft-train-12244", "gold": "No", "top": "No", "p_top": 0.90324}
+{"key": "maudft-train-12295", "gold": "No", "top": "No", "p_top": 0.92285}
+{"key": "maudft-train-12436", "gold": "Yes", "top": "Yes", "p_top": 0.80535}
+{"key": "maudft-train-13685", "gold": "All MAE carveouts", "top": "All MAE carveouts", "p_top": 0.65404}
+{"key": "maudft-test-1489", "gold": "Yes", "top": "Yes", "p_top": 0.95798}
+{"key": "maudft-test-1564", "gold": "No", "top": "No", "p_top": 0.96338}
+{"key": "maudft-test-1737", "gold": "No", "top": "No", "p_top": 0.96386}
+{"key": "maudft-test-1760", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.9689}
+{"key": "maudft-test-2054", "gold": "Yes", "top": "Yes", "p_top": 0.96901}
+{"key": "maudft-test-2119", "gold": "Yes", "top": "Yes", "p_top": 0.96913}
+{"key": "maudft-test-2150", "gold": "No", "top": "No", "p_top": 0.83788}
+{"key": "maudft-test-2359", "gold": "No", "top": "No", "p_top": 0.93935}
+{"key": "maudft-test-3168", "gold": "Yes", "top": "Yes", "p_top": 0.95943}
+{"key": "maudft-train-5535", "gold": "No", "top": "No", "p_top": 0.95887}
+{"key": "maudft-train-5682", "gold": "Yes", "top": "Yes", "p_top": 0.97021}
+{"key": "maudft-train-6291", "gold": "\"Would\" (reasonably) be expected to", "top": "\"Would\" (reasonably) be expected to", "p_top": 0.95969}
+{"key": "maudft-train-6501", "gold": "Applies to Target and subsidiaries \"taken as a whole\"", "top": "Applies to Target and subsidiaries \"taken as a whole\"", "p_top": 0.96206}
+{"key": "maudft-train-6761", "gold": "Yes", "top": "Yes", "p_top": 0.96158}
+{"key": "maudft-train-6970", "gold": "Yes", "top": "Yes", "p_top": 0.95843}
+{"key": "maudft-train-6999", "gold": "Yes", "top": "Yes", "p_top": 0.9616}
+{"key": "maudft-train-7354", "gold": "Yes", "top": "Yes", "p_top": 0.96248}
+{"key": "maudft-train-7431", "gold": "Yes", "top": "Yes", "p_top": 0.96785}
+{"key": "maudft-train-7532", "gold": "Yes", "top": "Yes", "p_top": 0.96514}
+{"key": "maudft-train-7712", "gold": "Yes", "top": "Yes", "p_top": 0.96084}
+{"key": "maudft-train-7853", "gold": "Yes", "top": "Yes", "p_top": 0.95938}
+{"key": "maudft-train-8010", "gold": "Yes", "top": "Yes", "p_top": 0.96558}
+{"key": "maudft-train-9034", "gold": "No", "top": "No", "p_top": 0.96586}
+{"key": "maudft-train-9206", "gold": "No", "top": "No", "p_top": 0.96649}
+{"key": "maudft-train-9386", "gold": "Yes", "top": "Yes", "p_top": 0.96375}
+{"key": "maudft-train-11442", "gold": "Yes", "top": "Yes", "p_top": 0.96061}
+{"key": "maudft-train-11644", "gold": "Yes", "top": "Yes", "p_top": 0.96427}
+{"key": "maudft-train-11905", "gold": "Yes", "top": "Yes", "p_top": 0.95321}
+{"key": "maudft-train-12013", "gold": "Yes", "top": "No", "p_top": 0.81098}
+{"key": "maudft-train-12138", "gold": "No", "top": "No", "p_top": 0.95144}
+{"key": "maudft-train-13738", "gold": "Some MAE carveouts", "top": "All MAE carveouts", "p_top": 0.76742}
+{"key": "maudft-test-1479", "gold": "Yes", "top": "Yes", "p_top": 0.95797}
+{"key": "maudft-test-1520", "gold": "No", "top": "No", "p_top": 0.96538}
+{"key": "maudft-test-1807", "gold": "Yes", "top": "Yes", "p_top": 0.96004}
+{"key": "maudft-test-2375", "gold": "Yes", "top": "Yes", "p_top": 0.96792}
+{"key": "maudft-test-2435", "gold": "Yes", "top": "Yes", "p_top": 0.96601}
+{"key": "maudft-test-2989", "gold": "Yes", "top": "Yes", "p_top": 0.96301}
+{"key": "maudft-test-3047", "gold": "Yes", "top": "Yes", "p_top": 0.70758}
+{"key": "maudft-test-3140", "gold": "Yes", "top": "Yes", "p_top": 0.96021}
+{"key": "maudft-train-13807", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.96979}
+{"key": "maudft-train-13808", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.97317}
+{"key": "maudft-train-14246", "gold": "Yes", "top": "Yes", "p_top": 0.96142}
+{"key": "maudft-train-13810", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.9711}
+{"key": "maudft-test-3781", "gold": "Yes", "top": "Yes", "p_top": 0.96787}
+{"key": "maudft-train-13811", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.97266}
+{"key": "maudft-train-14210", "gold": "Yes", "top": "Yes", "p_top": 0.96841}
+{"key": "maudft-train-13816", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.97331}
+{"key": "maudft-train-14223", "gold": "Yes", "top": "Yes", "p_top": 0.97272}
+{"key": "maudft-train-13822", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.9665}
+{"key": "maudft-train-14236", "gold": "Yes", "top": "Yes", "p_top": 0.96319}
+{"key": "maudft-train-13825", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.96994}
+{"key": "maudft-train-13832", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.97195}
+{"key": "maudft-test-3786", "gold": "Yes", "top": "Yes", "p_top": 0.96415}
+{"key": "maudft-train-13838", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.97067}
+{"key": "maudft-train-14221", "gold": "Yes", "top": "Yes", "p_top": 0.95662}
+{"key": "maudft-train-13840", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.9722}
+{"key": "maudft-train-14168", "gold": "Yes", "top": "Yes", "p_top": 0.97086}
+{"key": "maudft-train-13841", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.97111}
+{"key": "maudft-train-14178", "gold": "Yes", "top": "Yes", "p_top": 0.96954}
+{"key": "maudft-train-13846", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.96765}
+{"key": "maudft-train-13847", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.97341}
+{"key": "maudft-train-14200", "gold": "Yes", "top": "Yes", "p_top": 0.96975}
+{"key": "maudft-train-13849", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.96792}
+{"key": "maudft-train-14180", "gold": "Yes", "top": "Yes", "p_top": 0.94129}
+{"key": "maudft-train-13854", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.96691}
+{"key": "maudft-train-14232", "gold": "Yes", "top": "Yes", "p_top": 0.96913}
+{"key": "maudft-train-13860", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.96906}
+{"key": "maudft-train-14175", "gold": "Yes", "top": "Yes", "p_top": 0.96904}
+{"key": "maudft-train-13861", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.9699}
+{"key": "maudft-test-3750", "gold": "Based on investigation or inquiry", "top": "Based on investigation or inquiry", "p_top": 0.97063}
+{"key": "maudft-train-13869", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.96565}
+{"key": "maudft-train-14028", "gold": "Based on investigation or inquiry", "top": "Based on investigation or inquiry", "p_top": 0.97138}
+{"key": "maudft-train-14166", "gold": "Yes", "top": "Yes", "p_top": 0.9708}
+{"key": "maudft-train-13884", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.96673}
+{"key": "maudft-train-14061", "gold": "Based on investigation or inquiry", "top": "Based on investigation or inquiry", "p_top": 0.96818}
+{"key": "maudft-train-14202", "gold": "Yes", "top": "Yes", "p_top": 0.97135}
+{"key": "maudft-train-13897", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.97092}
+{"key": "maudft-train-14066", "gold": "Based on investigation or inquiry", "top": "Based on investigation or inquiry", "p_top": 0.97092}
+{"key": "maudft-train-14218", "gold": "Yes", "top": "Yes", "p_top": 0.96811}
+{"key": "maudft-train-13900", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.97256}
+{"key": "maudft-train-14195", "gold": "Yes", "top": "Yes", "p_top": 0.96847}
+{"key": "maudft-test-3743", "gold": "Based on investigation or inquiry", "top": "Based on investigation or inquiry", "p_top": 0.97164}
+{"key": "maudft-train-13901", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.96823}
+{"key": "maudft-train-14188", "gold": "Yes", "top": "Yes", "p_top": 0.96525}
+{"key": "maudft-train-14029", "gold": "Based on investigation or inquiry", "top": "Based on investigation or inquiry", "p_top": 0.97403}
+{"key": "maudft-test-3702", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.97095}
+{"key": "maudft-test-3771", "gold": "No", "top": "No", "p_top": 0.83821}
+{"key": "maudft-train-14042", "gold": "Based on investigation or inquiry", "top": "Based on investigation or inquiry", "p_top": 0.9676}
+{"key": "maudft-train-14241", "gold": "Yes", "top": "Yes", "p_top": 0.96894}
+{"key": "maudft-test-3705", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.96448}
+{"key": "maudft-train-14053", "gold": "Based on investigation or inquiry", "top": "Based on investigation or inquiry", "p_top": 0.9653}
+{"key": "maudft-train-14245", "gold": "Yes", "top": "Yes", "p_top": 0.97003}
+{"key": "maudft-test-3704", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.96548}
+{"key": "maudft-train-14162", "gold": "Yes", "top": "Yes", "p_top": 0.9468}
+{"key": "maudft-train-14204", "gold": "Yes", "top": "Yes", "p_top": 0.9616}
+{"key": "maudft-train-14255", "gold": "No", "top": "Yes", "p_top": 0.51348}
+{"key": "maudft-train-14256", "gold": "No", "top": "No", "p_top": 0.67401}
+{"key": "maudft-train-14263", "gold": "Yes", "top": "Yes", "p_top": 0.95823}
+{"key": "maudft-train-14272", "gold": "Yes", "top": "Yes", "p_top": 0.9657}
+{"key": "maudft-train-14434", "gold": "Strict liability", "top": "Reasonable standard", "p_top": 0.6868}
+{"key": "maudft-train-14274", "gold": "Yes", "top": "Yes", "p_top": 0.97007}
+{"key": "maudft-train-14430", "gold": "Strict liability", "top": "Strict liability", "p_top": 0.96525}
+{"key": "maudft-train-14276", "gold": "Yes", "top": "Yes", "p_top": 0.96895}
+{"key": "maudft-train-14413", "gold": "Strict liability", "top": "Strict liability", "p_top": 0.93299}
+{"key": "maudft-train-14279", "gold": "Yes", "top": "Yes", "p_top": 0.96511}
+{"key": "maudft-test-3849", "gold": "Strict liability", "top": "Strict liability", "p_top": 0.93945}
+{"key": "maudft-train-14290", "gold": "Yes", "top": "Yes", "p_top": 0.96711}
+{"key": "maudft-train-14426", "gold": "Strict liability", "top": "Reasonable standard", "p_top": 0.71079}
+{"key": "maudft-train-14291", "gold": "Yes", "top": "Yes", "p_top": 0.96776}
+{"key": "maudft-test-3832", "gold": "Reasonable standard", "top": "Reasonable standard", "p_top": 0.93051}
+{"key": "maudft-train-14294", "gold": "Yes", "top": "Yes", "p_top": 0.96955}
+{"key": "maudft-train-14429", "gold": "Strict liability", "top": "Strict liability", "p_top": 0.96446}
+{"key": "maudft-train-14302", "gold": "Yes", "top": "Yes", "p_top": 0.97426}
+{"key": "maudft-train-14386", "gold": "Strict liability", "top": "Strict liability", "p_top": 0.76051}
+{"key": "maudft-train-14320", "gold": "Yes", "top": "Yes", "p_top": 0.92703}
+{"key": "maudft-train-14322", "gold": "Yes", "top": "Yes", "p_top": 0.96663}
+{"key": "maudft-train-14404", "gold": "Strict liability", "top": "Strict liability", "p_top": 0.96573}
+{"key": "maudft-train-14332", "gold": "Yes", "top": "Yes", "p_top": 0.96767}
+{"key": "maudft-train-14377", "gold": "Reasonable standard", "top": "Strict liability", "p_top": 0.94043}
+{"key": "maudft-train-14336", "gold": "Yes", "top": "Yes", "p_top": 0.97026}
+{"key": "maudft-train-14383", "gold": "Reasonable standard", "top": "Reasonable standard", "p_top": 0.96638}
+{"key": "maudft-train-14337", "gold": "Yes", "top": "Yes", "p_top": 0.9621}
+{"key": "maudft-train-14424", "gold": "Strict liability", "top": "Strict liability", "p_top": 0.85602}
+{"key": "maudft-train-14341", "gold": "Yes", "top": "No", "p_top": 0.73645}
+{"key": "maudft-train-14347", "gold": "Reasonable standard", "top": "Strict liability", "p_top": 0.82218}
+{"key": "maudft-train-14348", "gold": "Reasonable standard", "top": "Strict liability", "p_top": 0.97083}
+{"key": "maudft-train-14350", "gold": "Reasonable standard", "top": "Strict liability", "p_top": 0.91805}
+{"key": "maudft-test-3808", "gold": "Yes", "top": "Yes", "p_top": 0.96212}
+{"key": "maudft-train-14352", "gold": "Reasonable standard", "top": "Reasonable standard", "p_top": 0.59689}
+{"key": "maudft-train-14364", "gold": "Reasonable standard", "top": "Strict liability", "p_top": 0.94958}
+{"key": "maudft-test-3820", "gold": "Yes", "top": "Yes", "p_top": 0.96632}
+{"key": "maudft-train-14370", "gold": "Reasonable standard", "top": "Strict liability", "p_top": 0.96509}
+{"key": "maudft-test-3821", "gold": "Yes", "top": "Yes", "p_top": 0.97257}
+{"key": "maudft-train-14375", "gold": "Reasonable standard", "top": "Strict liability", "p_top": 0.5299}
+{"key": "maudft-test-3801", "gold": "Yes", "top": "Yes", "p_top": 0.96582}
+{"key": "maudft-train-14382", "gold": "Reasonable standard", "top": "Reasonable standard", "p_top": 0.8803}
+{"key": "maudft-train-14411", "gold": "Strict liability", "top": "Strict liability", "p_top": 0.96575}
+{"key": "maudft-test-3805", "gold": "Yes", "top": "Yes", "p_top": 0.9633}
+{"key": "maudft-train-14428", "gold": "Strict liability", "top": "Strict liability", "p_top": 0.93855}
+{"key": "maudft-train-14580", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96942}
+{"key": "maudft-train-14951", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97278}
+{"key": "maudft-train-14586", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.97021}
+{"key": "maudft-train-14999", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97202}
+{"key": "maudft-train-14596", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96842}
+{"key": "maudft-train-15000", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97521}
+{"key": "maudft-train-14597", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.97131}
+{"key": "maudft-test-3959", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.9685}
+{"key": "maudft-train-14634", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96644}
+{"key": "maudft-test-3978", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.96491}
+{"key": "maudft-train-14635", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96737}
+{"key": "maudft-test-3970", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.96982}
+{"key": "maudft-train-14639", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.9651}
+{"key": "maudft-train-14980", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.9715}
+{"key": "maudft-train-14645", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.968}
+{"key": "maudft-test-3974", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97178}
+{"key": "maudft-train-14648", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96772}
+{"key": "maudft-test-3976", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.96923}
+{"key": "maudft-train-14672", "gold": "\"Reasonably likely/expected violation\" of fiduciary duties", "top": "\"Reasonably likely/expected violation\" of fiduciary duties", "p_top": 0.96828}
+{"key": "maudft-train-14992", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97206}
+{"key": "maudft-train-14792", "gold": "Other specified standard", "top": "Other specified standard", "p_top": 0.96656}
+{"key": "maudft-train-14919", "gold": "Acquisition Proposal only", "top": "Acquisition Proposal only", "p_top": 0.96478}
+{"key": "maudft-train-14950", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.96593}
+{"key": "maudft-train-14954", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.96942}
+{"key": "maudft-train-14961", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97189}
+{"key": "maudft-test-3894", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96946}
+{"key": "maudft-train-14994", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.9726}
+{"key": "maudft-train-15004", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97266}
+{"key": "maudft-train-15005", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97332}
+{"key": "maudft-train-15006", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97263}
+{"key": "maudft-train-15009", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.96708}
+{"key": "maudft-train-15019", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97244}
+{"key": "maudft-train-15020", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97123}
+{"key": "maudft-train-15021", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97188}
+{"key": "maudft-test-3890", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96878}
+{"key": "maudft-train-15023", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97233}
+{"key": "maudft-train-15028", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.96509}
+{"key": "maudft-train-15166", "gold": "No", "top": "No", "p_top": 0.97227}
+{"key": "maudft-train-15555", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96735}
+{"key": "maudft-train-15758", "gold": "Yes", "top": "Yes", "p_top": 0.97083}
+{"key": "maudft-train-16046", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96683}
+{"key": "maudft-train-15169", "gold": "No", "top": "No", "p_top": 0.96883}
+{"key": "maudft-train-15448", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96734}
+{"key": "maudft-train-15788", "gold": "Yes", "top": "Yes", "p_top": 0.9732}
+{"key": "maudft-train-15973", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96539}
+{"key": "maudft-train-15173", "gold": "No", "top": "No", "p_top": 0.9734}
+{"key": "maudft-train-15446", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96589}
+{"key": "maudft-train-15838", "gold": "Yes", "top": "Yes", "p_top": 0.97194}
+{"key": "maudft-train-15980", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.9658}
+{"key": "maudft-train-16392", "gold": "4 business days", "top": "4 business days", "p_top": 0.9676}
+{"key": "maudft-train-19808", "gold": "4 business days", "top": "4 business days", "p_top": 0.96954}
+{"key": "maudft-test-4300", "gold": "3 business days", "top": "3 business days", "p_top": 0.97416}
+{"key": "maudft-test-5142", "gold": "3 business days", "top": "3 business days", "p_top": 0.97148}
+{"key": "maudft-train-15186", "gold": "No", "top": "No", "p_top": 0.96673}
+{"key": "maudft-train-15981", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96233}
+{"key": "maudft-test-4139", "gold": "Yes", "top": "Yes", "p_top": 0.96773}
+{"key": "maudft-train-15194", "gold": "No", "top": "No", "p_top": 0.96913}
+{"key": "maudft-train-15479", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.97044}
+{"key": "maudft-train-15792", "gold": "Yes", "top": "Yes", "p_top": 0.97561}
+{"key": "maudft-train-15972", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96782}
+{"key": "maudft-train-15198", "gold": "No", "top": "No", "p_top": 0.96237}
+{"key": "maudft-train-15472", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96002}
+{"key": "maudft-train-15755", "gold": "No", "top": "No", "p_top": 0.9632}
+{"key": "maudft-train-15200", "gold": "No", "top": "No", "p_top": 0.96597}
+{"key": "maudft-train-15846", "gold": "Yes", "top": "Yes", "p_top": 0.97665}
+{"key": "maudft-train-16095", "gold": "\"Reasonably likely/expected violation\" of fiduciary duties", "top": "\"Reasonably likely/expected violation\" of fiduciary duties", "p_top": 0.97039}
+{"key": "maudft-test-4083", "gold": "\"Reasonably likely/expected violation\" of fiduciary duties", "top": "\"Reasonably likely/expected violation\" of fiduciary duties", "p_top": 0.97065}
+{"key": "maudft-train-15202", "gold": "No", "top": "No", "p_top": 0.96536}
+{"key": "maudft-test-4137", "gold": "Yes", "top": "Yes", "p_top": 0.96365}
+{"key": "maudft-train-15204", "gold": "No", "top": "No", "p_top": 0.96253}
+{"key": "maudft-train-15827", "gold": "Yes", "top": "Yes", "p_top": 0.97007}
+{"key": "maudft-train-16065", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96736}
+{"key": "maudft-train-15212", "gold": "No", "top": "No", "p_top": 0.96782}
+{"key": "maudft-train-15546", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.9641}
+{"key": "maudft-train-16049", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96403}
+{"key": "maudft-test-4121", "gold": "Yes", "top": "Yes", "p_top": 0.97107}
+{"key": "maudft-train-15214", "gold": "No", "top": "No", "p_top": 0.97305}
+{"key": "maudft-train-15543", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96482}
+{"key": "maudft-train-15221", "gold": "No", "top": "No", "p_top": 0.96549}
+{"key": "maudft-train-15825", "gold": "Yes", "top": "Yes", "p_top": 0.96462}
+{"key": "maudft-train-15222", "gold": "No", "top": "No", "p_top": 0.96915}
+{"key": "maudft-train-15750", "gold": "No", "top": "No", "p_top": 0.94049}
+{"key": "maudft-train-15224", "gold": "No", "top": "No", "p_top": 0.95709}
+{"key": "maudft-train-15481", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96496}
+{"key": "maudft-test-4142", "gold": "Yes", "top": "Yes", "p_top": 0.9671}
+{"key": "maudft-train-15226", "gold": "No", "top": "No", "p_top": 0.96862}
+{"key": "maudft-train-15558", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96136}
+{"key": "maudft-train-15989", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96843}
+{"key": "maudft-test-4134", "gold": "Yes", "top": "Yes", "p_top": 0.9712}
+{"key": "maudft-train-15235", "gold": "No", "top": "No", "p_top": 0.5234}
+{"key": "maudft-test-4173", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96796}
+{"key": "maudft-train-15242", "gold": "No", "top": "No", "p_top": 0.96774}
+{"key": "maudft-train-15961", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96922}
+{"key": "maudft-test-4144", "gold": "Yes", "top": "Yes", "p_top": 0.97367}
+{"key": "maudft-train-15243", "gold": "No", "top": "No", "p_top": 0.97228}
+{"key": "maudft-train-15764", "gold": "Yes", "top": "Yes", "p_top": 0.97518}
+{"key": "maudft-train-16034", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96356}
+{"key": "maudft-train-15249", "gold": "No", "top": "No", "p_top": 0.96651}
+{"key": "maudft-train-15540", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96424}
+{"key": "maudft-train-15781", "gold": "Yes", "top": "Yes", "p_top": 0.97224}
+{"key": "maudft-test-4182", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.95797}
+{"key": "maudft-train-15250", "gold": "No", "top": "No", "p_top": 0.97269}
+{"key": "maudft-train-15442", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96911}
+{"key": "maudft-train-15772", "gold": "Yes", "top": "Yes", "p_top": 0.97532}
+{"key": "maudft-train-15966", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96665}
+{"key": "maudft-train-15251", "gold": "No", "top": "No", "p_top": 0.95936}
+{"key": "maudft-train-15832", "gold": "Yes", "top": "Yes", "p_top": 0.97494}
+{"key": "maudft-train-16063", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96728}
+{"key": "maudft-train-15253", "gold": "Yes", "top": "No", "p_top": 0.93928}
+{"key": "maudft-train-15634", "gold": "More likely than not violate fiduciary duties", "top": "More likely than not violate fiduciary duties", "p_top": 0.94888}
+{"key": "maudft-train-15778", "gold": "Yes", "top": "No", "p_top": 0.8058}
+{"key": "maudft-train-16176", "gold": "More likely than not violate fiduciary duties", "top": "More likely than not violate fiduciary duties", "p_top": 0.93956}
+{"key": "maudft-train-15261", "gold": "Yes", "top": "No", "p_top": 0.95823}
+{"key": "maudft-train-15813", "gold": "Yes", "top": "Yes", "p_top": 0.97109}
+{"key": "maudft-train-16202", "gold": "Other specified standard", "top": "More likely than not violate fiduciary duties", "p_top": 0.94674}
+{"key": "maudft-train-15469", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96736}
+{"key": "maudft-train-15953", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96986}
+{"key": "maudft-train-16396", "gold": "4 business days", "top": "4 business days", "p_top": 0.96862}
+{"key": "maudft-test-4021", "gold": "No", "top": "No", "p_top": 0.97224}
+{"key": "maudft-train-15480", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96459}
+{"key": "maudft-train-15833", "gold": "Yes", "top": "Yes", "p_top": 0.96241}
+{"key": "maudft-train-15967", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96368}
+{"key": "maudft-test-4027", "gold": "No", "top": "No", "p_top": 0.96425}
+{"key": "maudft-train-15544", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.49827}
+{"key": "maudft-train-15840", "gold": "Yes", "top": "Yes", "p_top": 0.96073}
+{"key": "maudft-train-15559", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.97022}
+{"key": "maudft-train-15807", "gold": "Yes", "top": "Yes", "p_top": 0.96973}
+{"key": "maudft-train-16040", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96405}
+{"key": "maudft-test-4004", "gold": "No", "top": "No", "p_top": 0.96924}
+{"key": "maudft-train-15836", "gold": "Yes", "top": "Yes", "p_top": 0.97348}
+{"key": "maudft-test-4015", "gold": "No", "top": "No", "p_top": 0.96585}
+{"key": "maudft-train-15977", "gold": "\"Inconsistent\" with fiduciary duties", "top": "\"Inconsistent\" with fiduciary duties", "p_top": 0.96839}
+{"key": "maudft-train-16051", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.97049}
+{"key": "maudft-test-4135", "gold": "Yes", "top": "Yes", "p_top": 0.97121}
+{"key": "maudft-train-16323", "gold": "3 business days", "top": "3 business days", "p_top": 0.97213}
+{"key": "maudft-train-16600", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97068}
+{"key": "maudft-train-16324", "gold": "3 business days", "top": "3 business days", "p_top": 0.97013}
+{"key": "maudft-train-16325", "gold": "3 business days", "top": "3 business days", "p_top": 0.96958}
+{"key": "maudft-train-16629", "gold": "3 business days", "top": "3 business days", "p_top": 0.97044}
+{"key": "maudft-train-16329", "gold": "3 business days", "top": "3 business days", "p_top": 0.97231}
+{"key": "maudft-train-16625", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.57422}
+{"key": "maudft-train-16330", "gold": "3 business days", "top": "3 business days", "p_top": 0.97364}
+{"key": "maudft-train-16653", "gold": "3 business days", "top": "3 business days", "p_top": 0.9667}
+{"key": "maudft-train-16332", "gold": "3 business days", "top": "3 business days", "p_top": 0.96985}
+{"key": "maudft-train-16334", "gold": "3 business days", "top": "3 business days", "p_top": 0.97388}
+{"key": "maudft-train-16580", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96971}
+{"key": "maudft-train-16335", "gold": "3 business days", "top": "3 business days", "p_top": 0.97169}
+{"key": "maudft-train-16620", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96873}
+{"key": "maudft-train-19758", "gold": "3 business days", "top": "3 business days", "p_top": 0.97633}
+{"key": "maudft-train-19946", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96943}
+{"key": "maudft-train-16361", "gold": "4 business days", "top": "4 business days", "p_top": 0.96718}
+{"key": "maudft-test-4286", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96888}
+{"key": "maudft-train-16362", "gold": "4 business days", "top": "4 business days", "p_top": 0.96321}
+{"key": "maudft-train-16679", "gold": "4 business days", "top": "4 business days", "p_top": 0.95462}
+{"key": "maudft-train-16364", "gold": "4 business days", "top": "4 business days", "p_top": 0.96832}
+{"key": "maudft-train-16642", "gold": "3 business days", "top": "3 business days", "p_top": 0.65785}
+{"key": "maudft-train-16367", "gold": "4 business days", "top": "4 business days", "p_top": 0.9695}
+{"key": "maudft-test-4298", "gold": "3 business days", "top": "3 business days", "p_top": 0.96458}
+{"key": "maudft-train-16384", "gold": "4 business days", "top": "4 business days", "p_top": 0.96778}
+{"key": "maudft-train-16583", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97005}
+{"key": "maudft-train-16402", "gold": "4 business days", "top": "4 business days", "p_top": 0.96886}
+{"key": "maudft-train-16611", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96755}
+{"key": "maudft-train-16420", "gold": "4 calendar days", "top": "4 calendar days", "p_top": 0.97024}
+{"key": "maudft-train-16586", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96872}
+{"key": "maudft-train-16445", "gold": "5 business days", "top": "5 business days", "p_top": 0.97114}
+{"key": "maudft-train-16636", "gold": "3 business days", "top": "3 business days", "p_top": 0.9693}
+{"key": "maudft-train-16456", "gold": "5 business days", "top": "5 business days", "p_top": 0.97348}
+{"key": "maudft-train-16464", "gold": "5 business days", "top": "5 business days", "p_top": 0.97271}
+{"key": "maudft-train-16613", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96912}
+{"key": "maudft-train-16597", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97365}
+{"key": "maudft-train-19753", "gold": "3 business days", "top": "3 business days", "p_top": 0.97641}
+{"key": "maudft-train-19968", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97303}
+{"key": "maudft-test-4217", "gold": "3 business days", "top": "3 business days", "p_top": 0.97604}
+{"key": "maudft-train-16598", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97505}
+{"key": "maudft-train-19797", "gold": "4 business days", "top": "4 business days", "p_top": 0.97105}
+{"key": "maudft-train-19934", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97423}
+{"key": "maudft-test-4224", "gold": "4 business days", "top": "4 business days", "p_top": 0.97131}
+{"key": "maudft-train-16601", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96957}
+{"key": "maudft-test-4221", "gold": "4 business days", "top": "4 business days", "p_top": 0.96266}
+{"key": "maudft-train-16606", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96643}
+{"key": "maudft-train-16619", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97188}
+{"key": "maudft-test-4218", "gold": "3 calendar days", "top": "3 calendar days", "p_top": 0.96602}
+{"key": "maudft-train-16646", "gold": "3 business days", "top": "3 business days", "p_top": 0.97058}
+{"key": "maudft-test-4213", "gold": "3 business days", "top": "3 business days", "p_top": 0.96845}
+{"key": "maudft-train-17148", "gold": "\"All or substantially all\"", "top": "\"All or substantially all\"", "p_top": 0.9656}
+{"key": "maudft-train-17159", "gold": "\"All or substantially all\"", "top": "\"All or substantially all\"", "p_top": 0.969}
+{"key": "maudft-train-17370", "gold": "\"All or substantially all\"", "top": "\"All or substantially all\"", "p_top": 0.96695}
+{"key": "maudft-train-17630", "gold": "No", "top": "No", "p_top": 0.95003}
+{"key": "maudft-train-17175", "gold": "50%", "top": "50%", "p_top": 0.97011}
+{"key": "maudft-train-17383", "gold": "50%", "top": "50%", "p_top": 0.96743}
+{"key": "maudft-train-17636", "gold": "No", "top": "No", "p_top": 0.96235}
+{"key": "maudft-train-17179", "gold": "50%", "top": "50%", "p_top": 0.96008}
+{"key": "maudft-train-17393", "gold": "50%", "top": "50%", "p_top": 0.95149}
+{"key": "maudft-train-17646", "gold": "Yes", "top": "Yes", "p_top": 0.91616}
+{"key": "maudft-train-17204", "gold": "50%", "top": "50%", "p_top": 0.96571}
+{"key": "maudft-train-17387", "gold": "50%", "top": "50%", "p_top": 0.96079}
+{"key": "maudft-train-17618", "gold": "No", "top": "No", "p_top": 0.88418}
+{"key": "maudft-train-17211", "gold": "50%", "top": "50%", "p_top": 0.97026}
+{"key": "maudft-train-17409", "gold": "50%", "top": "50%", "p_top": 0.96515}
+{"key": "maudft-train-17629", "gold": "No", "top": "No", "p_top": 0.95464}
+{"key": "maudft-train-17212", "gold": "50%", "top": "50%", "p_top": 0.95861}
+{"key": "maudft-train-17583", "gold": "No", "top": "No", "p_top": 0.95667}
+{"key": "maudft-train-17215", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.96851}
+{"key": "maudft-train-17382", "gold": "50%", "top": "50%", "p_top": 0.9728}
+{"key": "maudft-test-4515", "gold": "No", "top": "No", "p_top": 0.95583}
+{"key": "maudft-train-17219", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.96584}
+{"key": "maudft-train-17605", "gold": "No", "top": "No", "p_top": 0.86003}
+{"key": "maudft-train-17221", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.9675}
+{"key": "maudft-test-4472", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.95823}
+{"key": "maudft-train-17228", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.97267}
+{"key": "maudft-train-17451", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.97469}
+{"key": "maudft-train-17639", "gold": "No", "top": "No", "p_top": 0.95549}
+{"key": "maudft-train-17232", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.9684}
+{"key": "maudft-train-17576", "gold": "No", "top": "No", "p_top": 0.95977}
+{"key": "maudft-train-17236", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.97209}
+{"key": "maudft-train-17371", "gold": "\"All or substantially all\"", "top": "\"All or substantially all\"", "p_top": 0.97153}
+{"key": "maudft-train-17254", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.97285}
+{"key": "maudft-train-17443", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.97404}
+{"key": "maudft-train-17633", "gold": "No", "top": "Yes", "p_top": 0.61524}
+{"key": "maudft-train-17257", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.96932}
+{"key": "maudft-train-17440", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.96971}
+{"key": "maudft-train-17607", "gold": "No", "top": "No", "p_top": 0.95988}
+{"key": "maudft-train-17258", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.96775}
+{"key": "maudft-train-17431", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.97047}
+{"key": "maudft-train-17366", "gold": "\"All or substantially all\"", "top": "\"All or substantially all\"", "p_top": 0.96152}
+{"key": "maudft-train-17596", "gold": "No", "top": "No", "p_top": 0.9388}
+{"key": "maudft-test-4403", "gold": "\"All or substantially all\"", "top": "\"All or substantially all\"", "p_top": 0.96311}
+{"key": "maudft-train-17396", "gold": "50%", "top": "50%", "p_top": 0.96105}
+{"key": "maudft-train-17590", "gold": "No", "top": "No", "p_top": 0.93779}
+{"key": "maudft-train-17400", "gold": "50%", "top": "50%", "p_top": 0.86894}
+{"key": "maudft-test-4412", "gold": "50%", "top": "50%", "p_top": 0.93867}
+{"key": "maudft-train-17404", "gold": "50%", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.96878}
+{"key": "maudft-test-4413", "gold": "50%", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.97071}
+{"key": "maudft-train-17414", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.95513}
+{"key": "maudft-train-17601", "gold": "No", "top": "No", "p_top": 0.92222}
+{"key": "maudft-test-4420", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.92647}
+{"key": "maudft-train-17432", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.96945}
+{"key": "maudft-train-17612", "gold": "No", "top": "No", "p_top": 0.871}
+{"key": "maudft-test-4415", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "Greater than 50% but not \"all or substantially all\"", "p_top": 0.97029}
+{"key": "maudft-train-17581", "gold": "No", "top": "No", "p_top": 0.95731}
+{"key": "maudft-test-4478", "gold": "Less than 50%", "top": "Less than 50%", "p_top": 0.94677}
+{"key": "maudft-train-17604", "gold": "No", "top": "No", "p_top": 0.74274}
+{"key": "maudft-test-4414", "gold": "50%", "top": "50%", "p_top": 0.91058}
+{"key": "maudft-test-4458", "gold": "50%", "top": "50%", "p_top": 0.75547}
+{"key": "maudft-train-17642", "gold": "No", "top": "No", "p_top": 0.95654}
+{"key": "maudft-test-4410", "gold": "50%", "top": "50%", "p_top": 0.93182}
+{"key": "maudft-test-4456", "gold": "50%", "top": "50%", "p_top": 0.89978}
+{"key": "maudft-train-17739", "gold": "Known, but consequences unknown or not reasonably foreseeable, at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.96205}
+{"key": "maudft-train-17929", "gold": "No", "top": "No", "p_top": 0.96395}
+{"key": "maudft-test-4653", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96128}
+{"key": "maudft-train-17744", "gold": "Known, but consequences unknown or not reasonably foreseeable, at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.94911}
+{"key": "maudft-test-4613", "gold": "No", "top": "No", "p_top": 0.96563}
+{"key": "maudft-test-4648", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96244}
+{"key": "maudft-test-4693", "gold": "Yes", "top": "Yes", "p_top": 0.93873}
+{"key": "maudft-train-17745", "gold": "Known, but consequences unknown or not reasonably foreseeable, at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.95018}
+{"key": "maudft-train-17969", "gold": "No", "top": "No", "p_top": 0.96422}
+{"key": "maudft-train-18194", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96476}
+{"key": "maudft-train-17746", "gold": "Known, but consequences unknown or not reasonably foreseeable, at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.93615}
+{"key": "maudft-train-18264", "gold": "Must occur or arise after signing", "top": "Must occur or arise after signing", "p_top": 0.95133}
+{"key": "maudft-train-18442", "gold": "Yes", "top": "Yes", "p_top": 0.94125}
+{"key": "maudft-test-4608", "gold": "No", "top": "No", "p_top": 0.96848}
+{"key": "maudft-train-17753", "gold": "Known, but consequences unknown or not reasonably foreseeable, at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.94133}
+{"key": "maudft-train-18271", "gold": "Must occur or arise after signing", "top": "Must occur or arise after signing", "p_top": 0.95628}
+{"key": "maudft-train-18431", "gold": "Yes", "top": "Yes", "p_top": 0.92461}
+{"key": "maudft-test-4605", "gold": "No", "top": "No", "p_top": 0.96843}
+{"key": "maudft-train-17775", "gold": "Known, but consequences unknown or not reasonably foreseeable, at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.9456}
+{"key": "maudft-train-17967", "gold": "No", "top": "No", "p_top": 0.96629}
+{"key": "maudft-train-18202", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96367}
+{"key": "maudft-train-17782", "gold": "Known, but consequences unknown, at signing", "top": "Known, but consequences unknown, at signing", "p_top": 0.96568}
+{"key": "maudft-train-17934", "gold": "No", "top": "No", "p_top": 0.96616}
+{"key": "maudft-train-18377", "gold": "No", "top": "No", "p_top": 0.95085}
+{"key": "maudft-test-4650", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96563}
+{"key": "maudft-train-17785", "gold": "Not known and not reasonably foreseeable at signing", "top": "Not known and not reasonably foreseeable at signing", "p_top": 0.96154}
+{"key": "maudft-train-17912", "gold": "No", "top": "No", "p_top": 0.96077}
+{"key": "maudft-train-18191", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96438}
+{"key": "maudft-train-17796", "gold": "Not known and not reasonably foreseeable at signing", "top": "Not known and not reasonably foreseeable at signing", "p_top": 0.96088}
+{"key": "maudft-train-17915", "gold": "No", "top": "No", "p_top": 0.9657}
+{"key": "maudft-train-17802", "gold": "Not known and not reasonably foreseeable at signing", "top": "Not known and not reasonably foreseeable at signing", "p_top": 0.96004}
+{"key": "maudft-train-17917", "gold": "No", "top": "No", "p_top": 0.96699}
+{"key": "maudft-train-18258", "gold": "Must occur or arise after signing", "top": "Must occur or arise after signing", "p_top": 0.96254}
+{"key": "maudft-train-18436", "gold": "Yes", "top": "Yes", "p_top": 0.93922}
+{"key": "maudft-train-17803", "gold": "Not known and not reasonably foreseeable at signing", "top": "Not known and not reasonably foreseeable at signing", "p_top": 0.95811}
+{"key": "maudft-train-17919", "gold": "No", "top": "No", "p_top": 0.96833}
+{"key": "maudft-train-18260", "gold": "Must occur or arise after signing", "top": "Must occur or arise after signing", "p_top": 0.96321}
+{"key": "maudft-train-18444", "gold": "Yes", "top": "Yes", "p_top": 0.9352}
+{"key": "maudft-train-17804", "gold": "Not known and not reasonably foreseeable at signing", "top": "Not known and not reasonably foreseeable at signing", "p_top": 0.93626}
+{"key": "maudft-train-17902", "gold": "No", "top": "No", "p_top": 0.96218}
+{"key": "maudft-train-18207", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96326}
+{"key": "maudft-train-18420", "gold": "Yes", "top": "Yes", "p_top": 0.9235}
+{"key": "maudft-train-17807", "gold": "Not known and not reasonably foreseeable at signing", "top": "Not known and not reasonably foreseeable at signing", "p_top": 0.95902}
+{"key": "maudft-train-18024", "gold": "Yes", "top": "No", "p_top": 0.52724}
+{"key": "maudft-train-18425", "gold": "Yes", "top": "Yes", "p_top": 0.93703}
+{"key": "maudft-test-4641", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96445}
+{"key": "maudft-train-17810", "gold": "Not known and not reasonably foreseeable at signing", "top": "Not known and not reasonably foreseeable at signing", "p_top": 0.95767}
+{"key": "maudft-train-17940", "gold": "No", "top": "No", "p_top": 0.95653}
+{"key": "maudft-train-18384", "gold": "Yes", "top": "Yes", "p_top": 0.94133}
+{"key": "maudft-train-17910", "gold": "No", "top": "No", "p_top": 0.96608}
+{"key": "maudft-train-18235", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96486}
+{"key": "maudft-train-18407", "gold": "Yes", "top": "Yes", "p_top": 0.9367}
+{"key": "maudft-train-17923", "gold": "No", "top": "No", "p_top": 0.96908}
+{"key": "maudft-train-18435", "gold": "Yes", "top": "Yes", "p_top": 0.95004}
+{"key": "maudft-test-4554", "gold": "Known, but consequences unknown, at signing", "top": "Known, but consequences unknown, at signing", "p_top": 0.48503}
+{"key": "maudft-test-4652", "gold": "May occur or arise prior to signing", "top": "Must occur or arise after signing", "p_top": 0.95601}
+{"key": "maudft-train-17930", "gold": "No", "top": "No", "p_top": 0.96754}
+{"key": "maudft-test-4709", "gold": "Yes", "top": "Yes", "p_top": 0.93581}
+{"key": "maudft-train-17948", "gold": "No", "top": "No", "p_top": 0.96412}
+{"key": "maudft-train-18221", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96488}
+{"key": "maudft-train-18365", "gold": "No", "top": "No", "p_top": 0.94783}
+{"key": "maudft-train-17951", "gold": "No", "top": "No", "p_top": 0.96541}
+{"key": "maudft-train-18189", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96786}
+{"key": "maudft-test-4556", "gold": "Not known and not reasonably foreseeable at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.89155}
+{"key": "maudft-test-4707", "gold": "Yes", "top": "Yes", "p_top": 0.94437}
+{"key": "maudft-train-17953", "gold": "No", "top": "No", "p_top": 0.96424}
+{"key": "maudft-train-18268", "gold": "Must occur or arise after signing", "top": "Must occur or arise after signing", "p_top": 0.84249}
+{"key": "maudft-test-4561", "gold": "Not known and not reasonably foreseeable at signing", "top": "Not known and not reasonably foreseeable at signing", "p_top": 0.95351}
+{"key": "maudft-test-4706", "gold": "Yes", "top": "Yes", "p_top": 0.94246}
+{"key": "maudft-train-17954", "gold": "No", "top": "No", "p_top": 0.96795}
+{"key": "maudft-train-18261", "gold": "Must occur or arise after signing", "top": "Must occur or arise after signing", "p_top": 0.96369}
+{"key": "maudft-test-4547", "gold": "Known, but consequences unknown or not reasonably foreseeable, at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.95845}
+{"key": "maudft-test-4708", "gold": "Yes", "top": "Yes", "p_top": 0.94555}
+{"key": "maudft-train-17961", "gold": "No", "top": "No", "p_top": 0.96734}
+{"key": "maudft-train-18238", "gold": "May occur or arise prior to signing", "top": "May occur or arise prior to signing", "p_top": 0.96711}
+{"key": "maudft-train-18388", "gold": "Yes", "top": "Yes", "p_top": 0.94664}
+{"key": "maudft-test-4552", "gold": "Known, but consequences unknown or not reasonably foreseeable, at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.9518}
+{"key": "maudft-train-18252", "gold": "Must occur or arise after signing", "top": "Must occur or arise after signing", "p_top": 0.96286}
+{"key": "maudft-train-18392", "gold": "Yes", "top": "Yes", "p_top": 0.93135}
+{"key": "maudft-test-4657", "gold": "Must occur or arise after signing", "top": "Must occur or arise after signing", "p_top": 0.96003}
+{"key": "maudft-train-18427", "gold": "Yes", "top": "Yes", "p_top": 0.94128}
+{"key": "maudft-test-4548", "gold": "Known, but consequences unknown or not reasonably foreseeable, at signing", "top": "Known, but consequences unknown or not reasonably foreseeable, at signing", "p_top": 0.95999}
+{"key": "maudft-test-4600", "gold": "No", "top": "No", "p_top": 0.96813}
+{"key": "maudft-test-4656", "gold": "Must occur or arise after signing", "top": "Must occur or arise after signing", "p_top": 0.94607}
+{"key": "maudft-train-18449", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97327}
+{"key": "maudft-train-18454", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97407}
+{"key": "maudft-train-18463", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97509}
+{"key": "maudft-train-18469", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97422}
+{"key": "maudft-train-18471", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97409}
+{"key": "maudft-train-18473", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.96983}
+{"key": "maudft-train-18481", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.9723}
+{"key": "maudft-train-18495", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97352}
+{"key": "maudft-train-18497", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97311}
+{"key": "maudft-train-18498", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97523}
+{"key": "maudft-train-18509", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.9694}
+{"key": "maudft-train-18515", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97378}
+{"key": "maudft-train-18525", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97216}
+{"key": "maudft-train-19751", "gold": "3 business days", "top": "3 business days", "p_top": 0.97114}
+{"key": "maudft-train-19755", "gold": "3 business days", "top": "3 business days", "p_top": 0.97271}
+{"key": "maudft-test-5129", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96885}
+{"key": "maudft-train-19775", "gold": "4 business days", "top": "4 business days", "p_top": 0.96707}
+{"key": "maudft-test-5147", "gold": "4 business days", "top": "4 business days", "p_top": 0.96248}
+{"key": "maudft-train-19776", "gold": "4 business days", "top": "4 business days", "p_top": 0.96639}
+{"key": "maudft-train-19780", "gold": "4 business days", "top": "4 business days", "p_top": 0.97268}
+{"key": "maudft-train-19999", "gold": "3 business days", "top": "3 business days", "p_top": 0.97078}
+{"key": "maudft-train-19784", "gold": "4 business days", "top": "4 business days", "p_top": 0.96858}
+{"key": "maudft-train-20000", "gold": "3 business days", "top": "3 business days", "p_top": 0.97057}
+{"key": "maudft-train-19800", "gold": "4 business days", "top": "4 business days", "p_top": 0.96922}
+{"key": "maudft-train-19940", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.972}
+{"key": "maudft-train-19802", "gold": "4 business days", "top": "4 business days", "p_top": 0.9699}
+{"key": "maudft-train-19985", "gold": "3 business days", "top": "3 business days", "p_top": 0.97187}
+{"key": "maudft-train-19828", "gold": "5 business days", "top": "5 business days", "p_top": 0.96851}
+{"key": "maudft-train-19830", "gold": "5 business days", "top": "5 business days", "p_top": 0.97273}
+{"key": "maudft-train-19936", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96861}
+{"key": "maudft-train-19943", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96937}
+{"key": "maudft-test-5075", "gold": "4 business days", "top": "4 business days", "p_top": 0.96778}
+{"key": "maudft-train-19944", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97216}
+{"key": "maudft-test-5072", "gold": "4 business days", "top": "4 business days", "p_top": 0.96835}
+{"key": "maudft-train-19948", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97442}
+{"key": "maudft-test-5063", "gold": "3 business days", "top": "3 business days", "p_top": 0.97351}
+{"key": "maudft-train-19964", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97216}
+{"key": "maudft-test-5067", "gold": "3 calendar days", "top": "3 calendar days", "p_top": 0.96962}
+{"key": "maudft-train-19970", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.97}
+{"key": "maudft-train-19988", "gold": "3 business days", "top": "3 business days", "p_top": 0.96587}
+{"key": "maudft-train-22367", "gold": "No", "top": "No", "p_top": 0.90492}
+{"key": "maudft-train-23168", "gold": "No", "top": "Yes", "p_top": 0.83466}
+{"key": "maudft-train-23494", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96183}
+{"key": "maudft-train-22368", "gold": "No", "top": "No", "p_top": 0.90727}
+{"key": "maudft-train-23229", "gold": "Yes", "top": "Yes", "p_top": 0.68572}
+{"key": "maudft-test-6069", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96402}
+{"key": "maudft-train-22384", "gold": "No", "top": "Yes", "p_top": 0.90095}
+{"key": "maudft-train-23449", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96567}
+{"key": "maudft-test-6028", "gold": "No", "top": "No", "p_top": 0.68601}
+{"key": "maudft-train-22388", "gold": "No", "top": "Yes", "p_top": 0.8149}
+{"key": "maudft-train-23151", "gold": "No", "top": "No", "p_top": 0.7107}
+{"key": "maudft-train-22389", "gold": "No", "top": "Yes", "p_top": 0.64929}
+{"key": "maudft-test-6078", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96384}
+{"key": "maudft-train-22391", "gold": "No", "top": "No", "p_top": 0.96408}
+{"key": "maudft-test-6066", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96267}
+{"key": "maudft-train-22398", "gold": "No", "top": "No", "p_top": 0.96024}
+{"key": "maudft-test-6053", "gold": "Yes", "top": "Yes", "p_top": 0.96009}
+{"key": "maudft-train-22409", "gold": "Yes", "top": "No", "p_top": 0.93095}
+{"key": "maudft-train-23720", "gold": "within 9 months", "top": "within 9 months", "p_top": 0.96126}
+{"key": "maudft-test-6043", "gold": "Yes", "top": "Yes", "p_top": 0.94428}
+{"key": "maudft-train-22412", "gold": "Yes", "top": "No", "p_top": 0.83989}
+{"key": "maudft-train-23185", "gold": "Yes", "top": "Yes", "p_top": 0.88253}
+{"key": "maudft-train-22423", "gold": "Yes", "top": "Yes", "p_top": 0.5157}
+{"key": "maudft-train-23220", "gold": "Yes", "top": "Yes", "p_top": 0.75408}
+{"key": "maudft-train-23468", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96466}
+{"key": "maudft-train-22428", "gold": "Yes", "top": "Yes", "p_top": 0.85794}
+{"key": "maudft-train-23186", "gold": "Yes", "top": "Yes", "p_top": 0.74642}
+{"key": "maudft-train-23467", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96589}
+{"key": "maudft-train-22431", "gold": "Yes", "top": "Yes", "p_top": 0.7673}
+{"key": "maudft-train-23174", "gold": "Yes", "top": "Yes", "p_top": 0.7087}
+{"key": "maudft-train-22434", "gold": "Yes", "top": "No", "p_top": 0.89465}
+{"key": "maudft-train-23222", "gold": "Yes", "top": "Yes", "p_top": 0.94822}
+{"key": "maudft-train-23489", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96307}
+{"key": "maudft-train-22438", "gold": "Yes", "top": "Yes", "p_top": 0.95581}
+{"key": "maudft-train-23170", "gold": "Yes", "top": "Yes", "p_top": 0.95814}
+{"key": "maudft-train-22439", "gold": "Yes", "top": "No", "p_top": 0.71393}
+{"key": "maudft-train-23677", "gold": "within 9 months", "top": "within 9 months", "p_top": 0.96777}
+{"key": "maudft-test-6042", "gold": "Yes", "top": "Yes", "p_top": 0.88238}
+{"key": "maudft-train-22448", "gold": "Yes", "top": "Yes", "p_top": 0.86086}
+{"key": "maudft-train-23188", "gold": "Yes", "top": "Yes", "p_top": 0.57659}
+{"key": "maudft-train-23486", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.9623}
+{"key": "maudft-train-22452", "gold": "Yes", "top": "No", "p_top": 0.91535}
+{"key": "maudft-train-23241", "gold": "Yes", "top": "Yes", "p_top": 0.94445}
+{"key": "maudft-train-23513", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96325}
+{"key": "maudft-train-22455", "gold": "Yes", "top": "Yes", "p_top": 0.87782}
+{"key": "maudft-train-23169", "gold": "Yes", "top": "Yes", "p_top": 0.96424}
+{"key": "maudft-train-23707", "gold": "within 9 months", "top": "within 9 months", "p_top": 0.95557}
+{"key": "maudft-train-23146", "gold": "No", "top": "Yes", "p_top": 0.61755}
+{"key": "maudft-train-23490", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96658}
+{"key": "maudft-test-5814", "gold": "No", "top": "Yes", "p_top": 0.59227}
+{"key": "maudft-train-23147", "gold": "No", "top": "Yes", "p_top": 0.94079}
+{"key": "maudft-test-6073", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96265}
+{"key": "maudft-train-23171", "gold": "Yes", "top": "Yes", "p_top": 0.83855}
+{"key": "maudft-train-23480", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96728}
+{"key": "maudft-train-23173", "gold": "Yes", "top": "Yes", "p_top": 0.96247}
+{"key": "maudft-test-5816", "gold": "No", "top": "No", "p_top": 0.80763}
+{"key": "maudft-test-6062", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96034}
+{"key": "maudft-train-23193", "gold": "Yes", "top": "Yes", "p_top": 0.9675}
+{"key": "maudft-train-23444", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96478}
+{"key": "maudft-test-5824", "gold": "Yes", "top": "Yes", "p_top": 0.91381}
+{"key": "maudft-train-23203", "gold": "Yes", "top": "Yes", "p_top": 0.56082}
+{"key": "maudft-test-6083", "gold": "within 6 months", "top": "within 6 months", "p_top": 0.96678}
+{"key": "maudft-train-23477", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96811}
+{"key": "maudft-train-23485", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96484}
+{"key": "maudft-test-5829", "gold": "Yes", "top": "Yes", "p_top": 0.94263}
+{"key": "maudft-train-23500", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96525}
+{"key": "maudft-test-5825", "gold": "Yes", "top": "Yes", "p_top": 0.80243}
+{"key": "maudft-train-23501", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96931}
+{"key": "maudft-train-23514", "gold": "within 12 months", "top": "within 12 months", "p_top": 0.96028}
+{"key": "maudft-test-5826", "gold": "Yes", "top": "Yes", "p_top": 0.7951}
+{"key": "maudft-train-23872", "gold": "Yes", "top": "Yes", "p_top": 0.97012}
+{"key": "maudft-train-23876", "gold": "Yes", "top": "Yes", "p_top": 0.97049}
+{"key": "maudft-train-23878", "gold": "Yes", "top": "Yes", "p_top": 0.97088}
+{"key": "maudft-train-23880", "gold": "Yes", "top": "Yes", "p_top": 0.97657}
+{"key": "maudft-train-23881", "gold": "Yes", "top": "Yes", "p_top": 0.9684}
+{"key": "maudft-train-23888", "gold": "Yes", "top": "Yes", "p_top": 0.97148}
+{"key": "maudft-train-23894", "gold": "Yes", "top": "Yes", "p_top": 0.97318}
+{"key": "maudft-train-23895", "gold": "Yes", "top": "Yes", "p_top": 0.9656}
+{"key": "maudft-train-23901", "gold": "Yes", "top": "No", "p_top": 0.94663}
+{"key": "maudft-train-23906", "gold": "Yes", "top": "Yes", "p_top": 0.96844}
+{"key": "maudft-train-23908", "gold": "Yes", "top": "Yes", "p_top": 0.96828}
+{"key": "maudft-train-24006", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96792}
+{"key": "maudft-train-24539", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96317}
+{"key": "maudft-train-24707", "gold": "Yes", "top": "Yes", "p_top": 0.94839}
+{"key": "maudft-train-24009", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96952}
+{"key": "maudft-train-24286", "gold": "Yes", "top": "Yes", "p_top": 0.96286}
+{"key": "maudft-train-24537", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96392}
+{"key": "maudft-train-24690", "gold": "Yes", "top": "Yes", "p_top": 0.95137}
+{"key": "maudft-train-24027", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.9669}
+{"key": "maudft-train-24242", "gold": "No", "top": "No", "p_top": 0.95356}
+{"key": "maudft-train-24523", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96614}
+{"key": "maudft-train-24684", "gold": "Yes", "top": "Yes", "p_top": 0.95508}
+{"key": "maudft-train-24028", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97241}
+{"key": "maudft-train-24504", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96349}
+{"key": "maudft-train-24745", "gold": "Yes", "top": "Yes", "p_top": 0.9228}
+{"key": "maudft-test-6228", "gold": "No", "top": "No", "p_top": 0.95153}
+{"key": "maudft-train-24030", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96743}
+{"key": "maudft-train-24299", "gold": "Yes", "top": "Yes", "p_top": 0.96134}
+{"key": "maudft-test-6285", "gold": "Commercially reasonable efforts", "top": "Commercially reasonable efforts", "p_top": 0.96613}
+{"key": "maudft-train-24035", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96535}
+{"key": "maudft-train-24318", "gold": "Yes", "top": "Yes", "p_top": 0.96058}
+{"key": "maudft-train-24519", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96377}
+{"key": "maudft-train-24045", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97222}
+{"key": "maudft-train-24292", "gold": "Yes", "top": "Yes", "p_top": 0.96636}
+{"key": "maudft-train-24472", "gold": "Commercially reasonable efforts", "top": "Commercially reasonable efforts", "p_top": 0.96546}
+{"key": "maudft-train-24055", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96828}
+{"key": "maudft-test-6240", "gold": "Yes", "top": "Yes", "p_top": 0.95413}
+{"key": "maudft-test-6370", "gold": "Yes", "top": "No", "p_top": 0.93257}
+{"key": "maudft-train-24062", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97223}
+{"key": "maudft-train-24499", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96752}
+{"key": "maudft-train-24679", "gold": "No", "top": "No", "p_top": 0.9296}
+{"key": "maudft-test-6236", "gold": "Yes", "top": "Yes", "p_top": 0.95952}
+{"key": "maudft-train-24066", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97025}
+{"key": "maudft-train-24314", "gold": "Yes", "top": "Yes", "p_top": 0.95114}
+{"key": "maudft-test-6297", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96174}
+{"key": "maudft-test-6349", "gold": "No", "top": "Yes", "p_top": 0.92214}
+{"key": "maudft-train-24067", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97009}
+{"key": "maudft-train-24302", "gold": "Yes", "top": "Yes", "p_top": 0.96242}
+{"key": "maudft-test-6289", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96516}
+{"key": "maudft-test-6358", "gold": "Yes", "top": "Yes", "p_top": 0.94808}
+{"key": "maudft-train-24071", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.9701}
+{"key": "maudft-train-24529", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96079}
+{"key": "maudft-test-6229", "gold": "No", "top": "No", "p_top": 0.93537}
+{"key": "maudft-train-24074", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96618}
+{"key": "maudft-train-24540", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96404}
+{"key": "maudft-train-24705", "gold": "Yes", "top": "Yes", "p_top": 0.94187}
+{"key": "maudft-train-24078", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96609}
+{"key": "maudft-train-24316", "gold": "Yes", "top": "No", "p_top": 0.94374}
+{"key": "maudft-train-24714", "gold": "Yes", "top": "Yes", "p_top": 0.9535}
+{"key": "maudft-test-6291", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.95927}
+{"key": "maudft-train-24081", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96933}
+{"key": "maudft-train-24267", "gold": "Yes", "top": "Yes", "p_top": 0.95948}
+{"key": "maudft-train-24516", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96649}
+{"key": "maudft-train-24682", "gold": "No", "top": "No", "p_top": 0.9136}
+{"key": "maudft-train-24085", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.9685}
+{"key": "maudft-train-24488", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96516}
+{"key": "maudft-train-24750", "gold": "Yes", "top": "No", "p_top": 0.90651}
+{"key": "maudft-train-24094", "gold": "Flat consent", "top": "Flat consent", "p_top": 0.97152}
+{"key": "maudft-train-24272", "gold": "Yes", "top": "No", "p_top": 0.94076}
+{"key": "maudft-train-24716", "gold": "Yes", "top": "Yes", "p_top": 0.95242}
+{"key": "maudft-train-24099", "gold": "Flat consent", "top": "Flat consent", "p_top": 0.9694}
+{"key": "maudft-train-24300", "gold": "Yes", "top": "Yes", "p_top": 0.96374}
+{"key": "maudft-train-24485", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96631}
+{"key": "maudft-train-24726", "gold": "Yes", "top": "Yes", "p_top": 0.94754}
+{"key": "maudft-train-24240", "gold": "No", "top": "No", "p_top": 0.94582}
+{"key": "maudft-train-24667", "gold": "No", "top": "No", "p_top": 0.92404}
+{"key": "maudft-train-24243", "gold": "No", "top": "No", "p_top": 0.95307}
+{"key": "maudft-train-24729", "gold": "Yes", "top": "Yes", "p_top": 0.94717}
+{"key": "maudft-test-6279", "gold": "Commercially reasonable efforts", "top": "Commercially reasonable efforts", "p_top": 0.96369}
+{"key": "maudft-train-24249", "gold": "No", "top": "No", "p_top": 0.94587}
+{"key": "maudft-train-24454", "gold": "Commercially reasonable efforts", "top": "Commercially reasonable efforts", "p_top": 0.96398}
+{"key": "maudft-train-24746", "gold": "Yes", "top": "Yes", "p_top": 0.95423}
+{"key": "maudft-train-24253", "gold": "No", "top": "No", "p_top": 0.94707}
+{"key": "maudft-train-24449", "gold": "Commercially reasonable efforts", "top": "Commercially reasonable efforts", "p_top": 0.96448}
+{"key": "maudft-train-24688", "gold": "Yes", "top": "Yes", "p_top": 0.95311}
+{"key": "maudft-test-6180", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96824}
+{"key": "maudft-train-24261", "gold": "Yes", "top": "Yes", "p_top": 0.96773}
+{"key": "maudft-train-24463", "gold": "Commercially reasonable efforts", "top": "Commercially reasonable efforts", "p_top": 0.96382}
+{"key": "maudft-train-24687", "gold": "Yes", "top": "Yes", "p_top": 0.95188}
+{"key": "maudft-train-24262", "gold": "Yes", "top": "Yes", "p_top": 0.96354}
+{"key": "maudft-train-24752", "gold": "Yes", "top": "Yes", "p_top": 0.94312}
+{"key": "maudft-test-6165", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96531}
+{"key": "maudft-test-6294", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96374}
+{"key": "maudft-train-24270", "gold": "Yes", "top": "Yes", "p_top": 0.96004}
+{"key": "maudft-train-24522", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96784}
+{"key": "maudft-test-6172", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96885}
+{"key": "maudft-test-6348", "gold": "No", "top": "No", "p_top": 0.91858}
+{"key": "maudft-train-24295", "gold": "Yes", "top": "Yes", "p_top": 0.95417}
+{"key": "maudft-train-24492", "gold": "Flat covenant (no efforts standard)", "top": "Flat covenant (no efforts standard)", "p_top": 0.96006}
+{"key": "maudft-train-24458", "gold": "Commercially reasonable efforts", "top": "Commercially reasonable efforts", "p_top": 0.95984}
+{"key": "maudft-train-24713", "gold": "Yes", "top": "No", "p_top": 0.91252}
+{"key": "maudft-test-6244", "gold": "Yes", "top": "Yes", "p_top": 0.95922}
+{"key": "maudft-train-24475", "gold": "Commercially reasonable efforts", "top": "Commercially reasonable efforts", "p_top": 0.96631}
+{"key": "maudft-train-24749", "gold": "Yes", "top": "Yes", "p_top": 0.95127}
+{"key": "maudft-train-24711", "gold": "Yes", "top": "Yes", "p_top": 0.94994}
+{"key": "maudft-test-6182", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96601}
+{"key": "maudft-train-24761", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96968}
+{"key": "maudft-train-25043", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97162}
+{"key": "maudft-train-25306", "gold": "Yes", "top": "Yes", "p_top": 0.94561}
+{"key": "maudft-train-24770", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97107}
+{"key": "maudft-train-25288", "gold": "Yes", "top": "No", "p_top": 0.89781}
+{"key": "maudft-train-24771", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96982}
+{"key": "maudft-train-25026", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96911}
+{"key": "maudft-test-6514", "gold": "Yes", "top": "Yes", "p_top": 0.92113}
+{"key": "maudft-train-24776", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96768}
+{"key": "maudft-train-25080", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97551}
+{"key": "maudft-train-25277", "gold": "Yes", "top": "No", "p_top": 0.91989}
+{"key": "maudft-train-24777", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96954}
+{"key": "maudft-test-6454", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97435}
+{"key": "maudft-test-6500", "gold": "No", "top": "No", "p_top": 0.91978}
+{"key": "maudft-train-24778", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.9722}
+{"key": "maudft-train-25239", "gold": "No", "top": "No", "p_top": 0.93574}
+{"key": "maudft-train-24783", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96631}
+{"key": "maudft-test-6430", "gold": "Applies only to specified negative covenants", "top": "Applies only to specified negative covenants", "p_top": 0.96533}
+{"key": "maudft-train-24784", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96852}
+{"key": "maudft-train-25058", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97376}
+{"key": "maudft-train-25266", "gold": "No", "top": "No", "p_top": 0.92149}
+{"key": "maudft-train-24786", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96827}
+{"key": "maudft-train-25279", "gold": "Yes", "top": "Yes", "p_top": 0.95054}
+{"key": "maudft-train-24800", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97064}
+{"key": "maudft-train-25045", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97216}
+{"key": "maudft-train-25225", "gold": "No", "top": "No", "p_top": 0.91959}
+{"key": "maudft-train-24802", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96532}
+{"key": "maudft-train-25253", "gold": "No", "top": "No", "p_top": 0.91935}
+{"key": "maudft-test-6435", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96575}
+{"key": "maudft-train-24803", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.9709}
+{"key": "maudft-test-6496", "gold": "No", "top": "No", "p_top": 0.94538}
+{"key": "maudft-train-24804", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96716}
+{"key": "maudft-train-25290", "gold": "Yes", "top": "Yes", "p_top": 0.95288}
+{"key": "maudft-test-6453", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96946}
+{"key": "maudft-train-24806", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96856}
+{"key": "maudft-train-25218", "gold": "No", "top": "No", "p_top": 0.9219}
+{"key": "maudft-test-6442", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97027}
+{"key": "maudft-train-24815", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96921}
+{"key": "maudft-test-6505", "gold": "No", "top": "No", "p_top": 0.92785}
+{"key": "maudft-train-24824", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.9425}
+{"key": "maudft-train-25254", "gold": "No", "top": "No", "p_top": 0.94076}
+{"key": "maudft-train-24827", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96786}
+{"key": "maudft-train-25066", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97242}
+{"key": "maudft-test-6512", "gold": "Yes", "top": "Yes", "p_top": 0.94149}
+{"key": "maudft-train-24828", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97061}
+{"key": "maudft-train-25217", "gold": "No", "top": "No", "p_top": 0.92975}
+{"key": "maudft-train-24840", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96549}
+{"key": "maudft-train-25028", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97306}
+{"key": "maudft-test-6520", "gold": "Yes", "top": "Yes", "p_top": 0.91072}
+{"key": "maudft-train-24841", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96791}
+{"key": "maudft-train-25278", "gold": "Yes", "top": "Yes", "p_top": 0.95065}
+{"key": "maudft-test-6451", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96974}
+{"key": "maudft-train-24853", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96905}
+{"key": "maudft-train-25054", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96847}
+{"key": "maudft-test-6503", "gold": "No", "top": "No", "p_top": 0.93002}
+{"key": "maudft-train-25020", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97534}
+{"key": "maudft-test-6391", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97109}
+{"key": "maudft-test-6511", "gold": "No", "top": "No", "p_top": 0.9394}
+{"key": "maudft-train-25031", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96671}
+{"key": "maudft-train-25307", "gold": "Yes", "top": "Yes", "p_top": 0.9482}
+{"key": "maudft-train-25051", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.97241}
+{"key": "maudft-train-25248", "gold": "No", "top": "Yes", "p_top": 0.89858}
+{"key": "maudft-test-6392", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96387}
+{"key": "maudft-train-25072", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96943}
+{"key": "maudft-train-25270", "gold": "Yes", "top": "Yes", "p_top": 0.93941}
+{"key": "maudft-train-25090", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96928}
+{"key": "maudft-train-25261", "gold": "No", "top": "No", "p_top": 0.93031}
+{"key": "maudft-test-6375", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96576}
+{"key": "maudft-train-25094", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.90677}
+{"key": "maudft-test-6378", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97227}
+{"key": "maudft-test-6521", "gold": "Yes", "top": "Yes", "p_top": 0.95056}
+{"key": "maudft-train-25096", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.9665}
+{"key": "maudft-train-25221", "gold": "No", "top": "No", "p_top": 0.9315}
+{"key": "maudft-train-25104", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96944}
+{"key": "maudft-train-25280", "gold": "Yes", "top": "Yes", "p_top": 0.93907}
+{"key": "maudft-train-25263", "gold": "No", "top": "No", "p_top": 0.92774}
+{"key": "maudft-test-6388", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.96575}
+{"key": "maudft-test-6439", "gold": "Applies to all negative covenants", "top": "Applies to all negative covenants", "p_top": 0.96967}
+{"key": "maudft-train-25433", "gold": "Flat standard", "top": "Flat standard", "p_top": 0.70483}
+{"key": "maudft-train-25434", "gold": "Flat standard", "top": "Flat standard", "p_top": 0.67462}
+{"key": "maudft-train-25439", "gold": "Flat standard", "top": "Flat standard", "p_top": 0.96973}
+{"key": "maudft-train-25445", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.97043}
+{"key": "maudft-train-25448", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96993}
+{"key": "maudft-train-25449", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.97073}
+{"key": "maudft-train-25456", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.972}
+{"key": "maudft-train-25457", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96919}
+{"key": "maudft-train-25458", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96645}
+{"key": "maudft-train-25461", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.97271}
+{"key": "maudft-train-25465", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.97255}
+{"key": "maudft-train-25472", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96515}
+{"key": "maudft-train-25474", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96547}
+{"key": "maudft-train-25478", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96377}
+{"key": "maudft-train-25490", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96938}
+{"key": "maudft-train-25522", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96964}
+{"key": "maudft-train-25523", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96773}
+{"key": "maudft-train-25617", "gold": "\"entitled to seek\" specific performance", "top": "\"entitled to seek\" specific performance", "p_top": 0.97443}
+{"key": "maudft-train-25630", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97216}
+{"key": "maudft-train-25632", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97002}
+{"key": "maudft-train-25634", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.96799}
+{"key": "maudft-train-25638", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97207}
+{"key": "maudft-train-25639", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97258}
+{"key": "maudft-train-25646", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97143}
+{"key": "maudft-train-25652", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.9715}
+{"key": "maudft-train-25655", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97154}
+{"key": "maudft-train-25657", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.96807}
+{"key": "maudft-train-25661", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97261}
+{"key": "maudft-train-25665", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.9701}
+{"key": "maudft-train-25666", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.96904}
+{"key": "maudft-train-25671", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.96865}
+{"key": "maudft-train-25673", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97016}
+{"key": "maudft-train-25678", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97268}
+{"key": "maudft-train-25688", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97425}
+{"key": "maudft-train-25696", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97193}
+{"key": "maudft-train-25699", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97303}
+{"key": "maudft-train-25707", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.96894}
+{"key": "maudft-test-16", "gold": "All Cash", "top": "All Cash", "p_top": 0.96607}
+{"key": "maudft-test-22", "gold": "All Stock", "top": "All Stock", "p_top": 0.96977}
+{"key": "maudft-test-26", "gold": "Mixed Cash/Stock", "top": "Mixed Cash/Stock", "p_top": 0.96278}
+{"key": "maudft-test-1400", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96828}
+{"key": "maudft-test-1401", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96726}
+{"key": "maudft-test-1403", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96733}
+{"key": "maudft-test-1405", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.96962}
+{"key": "maudft-test-1409", "gold": "All Covenants", "top": "All Covenants", "p_top": 0.97291}
+{"key": "maudft-test-1419", "gold": "Each Covenant", "top": "Each Covenant", "p_top": 0.95687}
+{"key": "maudft-test-3685", "gold": "Actual knowledge", "top": "Actual knowledge", "p_top": 0.97365}
+{"key": "maudft-test-3774", "gold": "Yes", "top": "Yes", "p_top": 0.96509}
+{"key": "maudft-test-3694", "gold": "Constructive knowledge", "top": "Constructive knowledge", "p_top": 0.9682}
+{"key": "maudft-test-3745", "gold": "Based on investigation or inquiry", "top": "Based on investigation or inquiry", "p_top": 0.96964}
+{"key": "maudft-test-3775", "gold": "Yes", "top": "Yes", "p_top": 0.96645}
+{"key": "maudft-test-3822", "gold": "Yes", "top": "Yes", "p_top": 0.9637}
+{"key": "maudft-test-3829", "gold": "Reasonable standard", "top": "Reasonable standard", "p_top": 0.64439}
+{"key": "maudft-test-3830", "gold": "Reasonable standard", "top": "Reasonable standard", "p_top": 0.94387}
+{"key": "maudft-test-3900", "gold": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "top": "\"Reasonably likely/expected to be inconsistent\" with fiduciary duties", "p_top": 0.96985}
+{"key": "maudft-test-3975", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97198}
+{"key": "maudft-test-3915", "gold": "Other specified standard", "top": "Other specified standard", "p_top": 0.96478}
+{"key": "maudft-test-3952", "gold": "Acquisition Proposal only", "top": "Acquisition Proposal only", "p_top": 0.97027}
+{"key": "maudft-test-3958", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97383}
+{"key": "maudft-test-3967", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97023}
+{"key": "maudft-test-3969", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97224}
+{"key": "maudft-test-3973", "gold": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "top": "Superior Offer, or Acquisition Proposal reasonably likely/expected to result in a Superior Offer", "p_top": 0.97373}
+{"key": "maudft-test-4223", "gold": "4 business days", "top": "4 business days", "p_top": 0.96907}
+{"key": "maudft-test-4290", "gold": "2 business days or less", "top": "2 business days or less", "p_top": 0.96984}
+{"key": "maudft-test-4230", "gold": "4 business days", "top": "4 business days", "p_top": 0.96102}
+{"key": "maudft-test-4303", "gold": "3 business days", "top": "3 business days", "p_top": 0.96589}
+{"key": "maudft-test-4417", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "50%", "p_top": 0.81929}
+{"key": "maudft-test-4469", "gold": "Greater than 50% but not \"all or substantially all\"", "top": "50%", "p_top": 0.90278}
+{"key": "maudft-test-4520", "gold": "No", "top": "No", "p_top": 0.95521}
+{"key": "maudft-test-4461", "gold": "50%", "top": "50%", "p_top": 0.92159}
+{"key": "maudft-test-4518", "gold": "No", "top": "No", "p_top": 0.96249}
+{"key": "maudft-test-4714", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97212}
+{"key": "maudft-test-4721", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97045}
+{"key": "maudft-test-4732", "gold": "Superior Offer", "top": "Superior Offer", "p_top": 0.97245}
+{"key": "maudft-test-5081", "gold": "4 calendar days", "top": "4 calendar days", "p_top": 0.96212}
+{"key": "maudft-test-5088", "gold": "5 calendar days", "top": "5 calendar days", "p_top": 0.96533}
+{"key": "maudft-test-6151", "gold": "Yes", "top": "Yes", "p_top": 0.96892}
+{"key": "maudft-test-6152", "gold": "Yes", "top": "Yes", "p_top": 0.97116}
+{"key": "maudft-test-6160", "gold": "Consent may not be unreasonably withheld, conditioned or delayed", "top": "Consent may not be unreasonably withheld, conditioned or delayed", "p_top": 0.97029}
+{"key": "maudft-test-6225", "gold": "No", "top": "No", "p_top": 0.95353}
+{"key": "maudft-test-6282", "gold": "Commercially reasonable efforts", "top": "Commercially reasonable efforts", "p_top": 0.96264}
+{"key": "maudft-test-6345", "gold": "No", "top": "No", "p_top": 0.92256}
+{"key": "maudft-test-6528", "gold": "Flat standard", "top": "Flat standard", "p_top": 0.96457}
+{"key": "maudft-test-6533", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.97195}
+{"key": "maudft-test-6536", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96682}
+{"key": "maudft-test-6539", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.80452}
+{"key": "maudft-test-6541", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96922}
+{"key": "maudft-test-6543", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.94374}
+{"key": "maudft-test-6544", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.96888}
+{"key": "maudft-test-6546", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.97016}
+{"key": "maudft-test-6550", "gold": "Reasonable best efforts", "top": "Reasonable best efforts", "p_top": 0.9717}
+{"key": "maudft-test-6589", "gold": "\"entitled to seek\" specific performance", "top": "\"entitled to seek\" specific performance", "p_top": 0.968}
+{"key": "maudft-test-6592", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.9722}
+{"key": "maudft-test-6595", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.9724}
+{"key": "maudft-test-6596", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.96997}
+{"key": "maudft-test-6601", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97244}
+{"key": "maudft-test-6604", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.96533}
+{"key": "maudft-test-6609", "gold": "\"entitled to\" specific performance", "top": "\"entitled to\" specific performance", "p_top": 0.97013}

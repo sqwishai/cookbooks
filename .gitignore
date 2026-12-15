@@ -1,0 +1,15 @@
+# what the examples write when they run
+**/results.jsonl
+**/results-*.jsonl
+**/rows/
+**/promptshield-test.json
+**/tsbench/
+**/torchsight/
+**/nvd/
+**/esci/
+**/cfpb/
+**/fomc/
+**/multifin/
+__pycache__/
+.env
+.DS_Store
