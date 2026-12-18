@@ -92,7 +92,7 @@ def upload(client):
             if gone.status not in (404, 410):   # anything but "no such dataset" or "this dataset was deleted"
                 raise
             # the dataset is gone, so upload the rows again
-    # OneHot trains on ft-train.jsonl, then scores the new model on ft-check.jsonl against kettei chub. It keeps
+    # OneHot fine-tunes on ft-train.jsonl, then scores the new model on ft-check.jsonl against kettei chub. It keeps
     # the new model only if it does better: the job's outcome is then `joined`.
     dataset = client.datasets.create("TS-Bench tool-call guard", training=HERE / "ft-train.jsonl", evaluation=HERE / "ft-check.jsonl")
     saved.write_text(dataset["id"])

@@ -6,7 +6,7 @@ rows only, in MultiFin's own train, validation and test splits.
     python data.py     # downloads 0.6 MB once into multifin/, writes rows/{train,val,test}.jsonl
 
 Six topics. A headline that has two topics is left out. A headline that is in more than one split is kept in the first
-of test, validation and train, so no test headline is trained on. 1,345 training rows, 381 validation rows, 508 test
+of test, validation and train, so no test headline is a training row. 1,345 training rows, 381 validation rows, 508 test
 rows.
 """
 import collections
