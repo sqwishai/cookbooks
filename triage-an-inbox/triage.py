@@ -13,9 +13,9 @@ from data import TEAMS
 # What we wrote first: the question and the team names.
 FIRST = {"id": "team", "kind": "single", "question": "Which team should handle this complaint?", "outcomes": list(TEAMS)}
 
-# What we ended with, after reading the mistakes on 306 validation complaints: a line for each team from the CFPB's own
-# product categories, aimed at the boundaries the model got wrong (a payment app is money transfer; a debt on a credit
-# report is credit reporting only when the complaint is about the report).
+# What we ended with, after reading the mistakes on 306 validation complaints: a description of each team from the
+# CFPB's own product categories, aimed at the boundaries the model got wrong (a payment app is money transfer; a debt
+# on a credit report is credit reporting only when the complaint is about the report).
 ROUTE = {"id": "team", "kind": "single", "question": "Which team should handle this complaint?", "outcomes": {
     "credit_reporting": "What a credit report shows, or how a credit bureau or credit repair company handles it: wrong or unknown accounts, identity theft on the report, disputes the bureau didn't fix.",
     "debt_collection": "A debt collector or a company collecting a debt: calls, letters, threats, demands for payment, or a debt the consumer says they don't owe.",

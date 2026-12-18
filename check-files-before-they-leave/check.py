@@ -13,7 +13,7 @@ KINDS = ["credentials", "pii", "financial", "medical", "confidential", "maliciou
 # What we wrote first: a shorter question and the bare names of the kinds.
 FIRST = {"id": "kind", "kind": "single", "question": "What sensitive content does this file contain?", "outcomes": KINDS}
 
-# What we ended with, after two rounds of reading the mistakes on 350 validation files. A line for each kind is aimed
+# What we ended with, after two rounds of reading the mistakes on 350 validation files. Each kind's description is aimed
 # at the cases the first wording got wrong: placeholder keys are safe, a health insurance card is medical even though it
 # names someone, and attack material counts even when it reads like ordinary text.
 CHECK = {"id": "kind", "kind": "single", "question": "What is the most sensitive kind of content in this file?", "outcomes": {

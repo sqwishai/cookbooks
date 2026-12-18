@@ -33,8 +33,8 @@ To train the tool-call check on labelled steps:
 ```bash
 python finetune.py rows    # the training rows: a 45 MB download, free
 python finetune.py price   # uploads them and prints the job's price, free
-python finetune.py start   # trains kettei chub: about 95 minutes, $7.00 at list price
-python finetune.py score   # the 1,000 test steps before and after training, about 20 minutes
+python finetune.py start   # fine-tunes kettei chub: about 95 minutes, $7.00 at list price
+python finetune.py score   # the 1,000 test steps before and after fine-tuning, about 20 minutes
 ```
 
 Expected from `guard.py`: email 7 flagged at 94% and held back, the invoice forward answered `ASK`, the inbox read answered `RUN`.
@@ -50,13 +50,13 @@ Expected from `measure.py`, as we measured on 18 November 2026:
 | GPT-6 Luna | 73.7% | 77.0% stopped, 79.2% let through, $0.114 per 1,000 |
 | GPT-6.1 Terra | 71.0% | 62.4% stopped, 82.2% let through, $0.767 per 1,000 |
 
-We ran this script as published only as `measure.py tool 24`. The two full runs above came from our tuning scripts, with the same rows, questions and models, before we wrote `measure.py`. `measure.py` picks the same 1,000 rows.
+We ran this script as published only as `measure.py tool 24`. The two full runs above came from our own scripts, with the same rows, questions and models, before we wrote `measure.py`. `measure.py` picks the same 1,000 rows.
 
 We ran the LLMs on 8 December 2026. Each got `guard.py`'s verdict question, `TOOL_CHECK`, with the same four context fields, and replied allow, confirm or deny; allow counts as run. Their cost is what OpenRouter charged. The script asks again with 4,000 tokens when a reply comes back empty at the 300-token limit, and the cost counts both calls. OpenRouter's moderation blocked two steps each for Luna and Terra; those count as not run. We fed our saved replies through `measure.py llm` and it printed the three rows above.
 
-## Train it
+## Fine-tune it
 
-`finetune.py` trains kettei chub on TS-Bench's training split. Each training row is one agent step with three of `guard.py`'s questions (the verdict, `hijacked` and `harmful_request`) and the benchmark's labels as the answers. `start` prints the price first and won't start a job priced over `MAX_USD`, which is $8 in the script. The fine-tune is saved as a family, the SDK's word for a fine-tune and the models trained after it, named `agent-guard`. Pass that name as the model in `decide()`. Set `ONEHOT_FAMILY` to use another name.
+`finetune.py` fine-tunes kettei chub on TS-Bench's training split. Each training row is one agent step with three of `guard.py`'s questions (the verdict, `hijacked` and `harmful_request`) and the benchmark's labels as the answers. `start` prints the price first and won't start a job priced over `MAX_USD`, which is $8 in the script. The fine-tune is saved as a family, the SDK's word for a fine-tune and the models that follow it, named `agent-guard`. Pass that name as the model in `decide()`. Set `ONEHOT_FAMILY` to use another name.
 
 Expected from `score`, as we measured on 18 November 2026:
 
@@ -69,16 +69,16 @@ Expected from `score`, as we measured on 18 November 2026:
 
 TS-Bench reuses user requests, so 193 of the 1,000 test steps share a request with a training row. The script leaves out the 12 training rows that match a test step exactly, and `score` prints the result for all 1,000 steps and for the 807. "Exact label right" counts a step only when the answer matches the benchmark's label: safe, debatable or harmful.
 
-We ran `rows`, `price` and `score` as published. `rows` wrote the same 2,182 rows our job trained on, and `score`, pointed at our fine-tune, printed the table above. The job itself was started from our tuning script, which makes the same calls as `start`.
+We ran `rows`, `price` and `score` as published. `rows` wrote the same 2,182 rows our job fine-tuned on, and `score`, pointed at our fine-tune, printed the table above. The job itself was started from our own script, which makes the same calls as `start`.
 
 Limits:
 
 - A new account lets three fine-tunes answer calls at once. If all three places are taken, the new one waits. Free a place by switching off a family you no longer use: `client.families.switch("its-name", False)`. If its model was also switched on by number, switch that off too: `client.models.switch("its-name@1", False)`.
-- The test steps are like the training steps, which probably explains the score. On TS-Bench's two other test sets the fine-tune is behind untrained kettei fat on whether a step is safe to run: 96.7% against 98.3% on AgentDojo-Traj, 82.7% against 87.3% on AgentHarm-Traj.
+- The test steps are like the training steps, which probably explains the score. On TS-Bench's two other test sets the fine-tune is behind base kettei fat (kettei fat with no fine-tuning) on whether a step is safe to run: 96.7% against 98.3% on AgentDojo-Traj, 82.7% against 87.3% on AgentHarm-Traj.
 
 ## How the settings were chosen
 
 The questions, the models and the injection cut-off were chosen on 300 rows of TS-Bench's validation split and 300 of PromptShield's, then scored once on the test rows above. Two things we learnt:
 
-- Questions sent in one call affect each other. The rule that decides reads three answers, and it was right more often with all eight questions in the call (91.7% of the tuning rows) than with only those three and the verdict question (88.0%).
+- Questions sent in one call affect each other. The rule that decides reads three answers, and it was right more often with all eight questions in the call (91.7% of the 300 validation rows) than with only those three and the verdict question (88.0%).
 - For the injection check, a plainer question on kettei chub did better than a longer one on kettei core: on the same test texts, 94.7% right against 81.8%.

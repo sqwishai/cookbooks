@@ -13,7 +13,7 @@ from data import TOPIC_ID
 # What we wrote first: the question and the topic names.
 FIRST = {"id": "topic", "kind": "single", "question": "What is this headline about?", "outcomes": list(TOPIC_ID.values())}
 
-# A line for each topic, after two rounds of reading untrained kettei chub's mistakes on the 381 validation headlines.
+# A description of each topic, after two rounds of reading base kettei chub's mistakes on the 381 validation headlines.
 # The first round took the topics' scope from MultiFin's finer labels; the second moved banking rules and the economy
 # to finance, assurance services to tax and accounting, privacy to government and controls, and a sector's own subject
 # (real estate tax, telecoms, customers, supply chain) to that sector.

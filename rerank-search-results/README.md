@@ -43,20 +43,20 @@ substitute, 0.01 for a complement):
 The four labels sort by the expected gain, P(exact) + 0.1 P(substitute) + 0.01 P(complement), and the yes-or-no
 question by P(yes). `rerank.py` uses `FIRST`. Costs are at list price, $0.04 per million tokens on chub.
 
-## Train it
+## Fine-tune it
 
 ```bash
 python finetune.py price              # uploads 7,000 pairs and prints the job's price, free
-python finetune.py start              # trains kettei chub: about an hour, $3.58 at list price
+python finetune.py start              # fine-tunes kettei chub: about an hour, $3.58 at list price
 python finetune.py score              # the 1,279 test products on the fine-tune, about 12 minutes
 python finetune.py start 2603         # the smaller set, for comparison: $2.50, the minimum for a job
 ```
 
-`finetune.py` trains kettei chub on the first 7,000 pairs of `rows/train-more.jsonl` with `DESCRIBED`, the four labels
-with a line each from the dataset's annotation guidelines, and the annotators' label as the answer. The job checks the
-new model on the validation pairs and keeps it only if it beats untrained chub there. The fine-tune is saved as a family,
-the SDK's word for a fine-tune and any models trained from it later, named `rerank-7000`. Set `ONEHOT_FAMILY` for
-another name.
+`finetune.py` fine-tunes kettei chub on the first 7,000 pairs of `rows/train-more.jsonl` with `DESCRIBED`, the four
+labels with a one-sentence description each from the dataset's annotation guidelines, and the annotators' label as the
+answer. OneHot's gate checks the new model on the validation pairs and keeps it only if it beats base chub (kettei chub
+before any fine-tuning) there. The fine-tune is saved as a family, the SDK's word for a fine-tune and the models that
+follow it, named `rerank-7000`. Set `ONEHOT_FAMILY` for another name.
 
 Expected from `score`:
 

@@ -7,7 +7,7 @@ test headlines.
     python finetune.py score calibrate  # also fits a weight per topic on the 381 validation headlines: about 8 minutes
 
 A training row is one headline, with TOPIC and its topic as the answer. The job checks the new model on the 381
-validation headlines and keeps it only if it beats untrained kettei chub there.
+validation headlines and keeps it only if it beats base kettei chub there.
 """
 import json
 import os

@@ -13,7 +13,7 @@ from data import STANCES
 # What we wrote first: the question and the three stances.
 FIRST = {"id": "stance", "kind": "single", "question": "Is this sentence hawkish, dovish or neutral?", "outcomes": STANCES}
 
-# A line for each stance, after two rounds of reading untrained kettei chub's mistakes on the 300 validation sentences.
+# A description of each stance, after two rounds of reading base kettei chub's mistakes on the 300 validation sentences.
 # The first round took the stances from the dataset paper's annotation guide; the second says that a calm mention of
 # slack or low inflation still counts as dovish, that stressing price stability counts as hawkish, and that a forecast of
 # things returning to normal is usually neutral.

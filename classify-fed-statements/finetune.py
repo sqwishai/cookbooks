@@ -6,7 +6,7 @@
     python finetune.py score calibrate   # also fits one weight per stance on the 300 validation sentences
 
 A training row is one sentence, with STANCE and its stance as the answer. The job checks the new model on the 300
-validation sentences and keeps it only if it beats untrained kettei chub there.
+validation sentences and keeps it only if it beats base kettei chub there.
 """
 import json
 import os
@@ -26,7 +26,7 @@ TARGET = 0.8                                             # the weight on each tr
 
 def row(r):
     # 0.8 on the sentence's stance and 0.1 on each of the others. The labels are often debatable, and with 0.97 the
-    # model learned to be too sure: more answers right, but a worse log loss, so the job's check refused to keep it.
+    # model learned to be too sure: more answers right, but a worse log loss, so OneHot's gate refused it.
     return {"context": r["context"], "decisions": [STANCE],
             "targets": {"stance": {s: TARGET if s == r["label"] else (1 - TARGET) / 2 for s in STANCE["outcomes"]}}}
 
