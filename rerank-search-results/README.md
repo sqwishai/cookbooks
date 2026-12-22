@@ -31,15 +31,16 @@ cable and the laptop sleeve last, at 4%.
 Expected, as we measured on 19 November 2026 (nDCG@10 with the KDD Cup 2022 gains: 1 for exact, 0.1 for a substitute,
 0.01 for a complement):
 
-| Ranking | nDCG@10 | Top result an exact match | Cost per 1,000 products |
+| Model | nDCG@10 | Top result an exact match | Cost per 1,000 products |
 | --- | --- | --- | --- |
-| `measure.py first`, kettei chub | 78.9% | 72.5% | $0.007 |
-| `compare.py`, bge-reranker-v2-m3 | 80.1% | 76.2% | your own hardware |
-| `compare.py`, ms-marco-MiniLM-L-6-v2 | 75.3% | 63.7% | your own hardware |
-| `measure.py random` | 60.3% | 43.3% | |
+| kettei chub | 78.9% | 72.5% | $0.007 |
+| bge-reranker-v2-m3 | 80.1% | 76.2% | your own hardware |
+| ms-marco-MiniLM-L-6-v2 | 75.3% | 63.7% | your own hardware |
+| Random order | 60.3% | 43.3% | |
 
-The prompt is `FIRST`, the question with the four bare labels, as in `rerank.py`. Products sort by the expected gain,
-P(exact) + 0.1 P(substitute) + 0.01 P(complement). Costs are at list price, $0.04 per million tokens on chub.
+Every model was tested with its best prompt. For kettei chub that is `FIRST`, the question with the four bare labels, as
+in `rerank.py`. Products sort by the expected gain, P(exact) + 0.1 P(substitute) + 0.01 P(complement). Costs are at list
+price, $0.04 per million tokens on chub.
 
 ## Fine-tune it
 

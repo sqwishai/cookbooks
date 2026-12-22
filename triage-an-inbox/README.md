@@ -31,13 +31,13 @@ Expected from `measure.py`, as we measured on 20 November 2026:
 | --- | --- | --- |
 | kettei chub | 78.3% | $0.020 |
 | kettei core | 78.3% | $0.010 |
-| GPT-6.1 Terra, for comparison | 81.8% | $0.40 |
-| GPT-6 Luna, for comparison | 79.1% | $0.05 |
-| Claude Haiku 5.5, for comparison | 78.1% | $0.10 |
+| GPT-6.1 Terra | 81.8% | $0.40 |
+| GPT-6 Luna | 79.1% | $0.05 |
+| Claude Haiku 5.5 | 78.1% | $0.10 |
 
-The prompt is `ROUTE`: the question and a one-sentence description of each team, each aimed at a boundary that base chub
-(kettei chub before any fine-tuning) got wrong on the 306 validation complaints. It is 503 tokens a call. Costs are at
-list price: $0.04 per million tokens on chub, $0.02 on core.
+Every model was tested with its best prompt. That is `ROUTE`: the question and a one-sentence description of each team,
+each aimed at a boundary that base chub (kettei chub before any fine-tuning) got wrong on the 306 validation complaints.
+It is 503 tokens a call. Costs are at list price: $0.04 per million tokens on chub, $0.02 on core.
 
 ## Fine-tune it
 

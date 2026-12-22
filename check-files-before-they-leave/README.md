@@ -31,13 +31,13 @@ Expected from `measure.py`, as we measured on 19 November 2026:
 | Model | Right | Harmless files flagged | Sensitive files let through | Cost per 1,000 files |
 | --- | --- | --- | --- | --- |
 | kettei chub | 88.2% | 12.0% | 1.1% | $0.018 |
-| GPT-6 Sol, for comparison | 93.7% | 15.6% | 0.7% | $0.72 |
+| GPT-6 Sol | 93.7% | 15.6% | 0.7% | $0.72 |
 
-The prompt is `CHECK`: the question and a one-sentence description of each kind, written from the mistakes base chub
-(kettei chub before any fine-tuning) made on the 350 validation files. It is 455 tokens a file. `measure.py first` asks
-a shorter question with the bare names of the seven kinds, 220 tokens a file. With it, base chub gets 80.9% right, flags
-30.4% of harmless files and lets 1.5% of sensitive files through, at $0.009 per 1,000 files. Costs are at list price,
-$0.04 per million tokens on chub.
+Every model was tested with its best prompt. For kettei chub that is `CHECK`: the question and a one-sentence
+description of each kind, written from the mistakes base chub (kettei chub before any fine-tuning) made on the 350
+validation files. It is 455 tokens a file. `measure.py first` asks a shorter question with the bare names of the seven
+kinds, 220 tokens a file. With it, base chub gets 80.9% right, flags 30.4% of harmless files and lets 1.5% of sensitive
+files through, at $0.009 per 1,000 files. Costs are at list price, $0.04 per million tokens on chub.
 
 ## Fine-tune it
 

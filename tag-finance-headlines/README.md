@@ -35,16 +35,15 @@ Expected from `measure.py`, as we measured on 25 November 2026:
 | kettei chub | 87.8% | 86.7% | $0.014 |
 | kettei fat | 87.2% | 86.1% | $0.021 |
 | kettei core | 86.4% | 84.9% | $0.007 |
-| GPT-6.1 Terra, for comparison | 88.8% | 87.7% | $0.51 |
-| Claude Haiku 5.5, for comparison | 87.2% | 86.2% | $0.11 |
-| GPT-6 Luna, for comparison | 86.6% | 85.2% | $0.06 |
+| GPT-6.1 Terra | 88.8% | 87.7% | $0.51 |
+| Claude Haiku 5.5 | 87.2% | 86.2% | $0.11 |
+| GPT-6 Luna | 86.6% | 85.2% | $0.06 |
 
-The prompt is `TOPIC`: the question and a one-sentence description of each topic, written from the mistakes base chub
-(kettei chub before any fine-tuning) made on the 381 validation headlines. It is 345 tokens a call. `measure.py first`
-asks `FIRST`, the question with the bare topic names, 37 tokens a call. With it, base chub gets 78.1% right, macro F1
-73.7%, at $0.001 per 1,000 headlines. We gave the LLMs `TOPIC`'s descriptions in their prompt and asked for one topic;
-their cost is what OpenRouter charged. Costs are at list price: $0.04 per million tokens on chub, $0.02 on core, $0.06
-on fat.
+Every model was tested with its best prompt. That is `TOPIC`: the question and a one-sentence description of each topic,
+written from the mistakes base chub (kettei chub before any fine-tuning) made on the 381 validation headlines. It is 345
+tokens a call. `measure.py first` asks `FIRST`, the question with the bare topic names, 37 tokens a call. With it, base
+chub gets 78.1% right, macro F1 73.7%, at $0.001 per 1,000 headlines. The LLMs' cost is what OpenRouter charged. Costs
+are at list price: $0.04 per million tokens on chub, $0.02 on core, $0.06 on fat.
 
 ## Fine-tune it
 

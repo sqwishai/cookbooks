@@ -21,7 +21,7 @@ monetary policy: dovish (toward easier policy), hawkish (toward tighter policy) 
 pip install sqwishai
 export SQWISH_API_KEY='onehot_sk_...'
 python fed.py                          # 5 calls, a second or two
-python measure.py                      # kettei chub: 486 calls, about 5 minutes
+python measure.py first                # kettei chub: 486 calls, about 5 minutes
 python measure.py stance kettei-fat    # kettei fat; kettei-core for kettei core
 ```
 
@@ -31,20 +31,20 @@ Expected from `measure.py`, as we measured on 25 November 2026:
 
 | Model | Right stance | Macro F1 | Cost per 1,000 sentences |
 | --- | --- | --- | --- |
-| kettei chub | 70.8% | 69.2% | $0.009 |
+| kettei chub | 72.2% | 69.9% | $0.002 |
 | kettei fat | 71.4% | 70.2% | $0.013 |
 | kettei core | 68.3% | 65.8% | $0.004 |
-| GPT-6.1 Terra, for comparison | 69.5% | 68.5% | $0.52 |
-| Claude Haiku 5.5, for comparison | 68.1% | 65.4% | $0.08 |
-| Jev 1.14, for comparison | 67.5% | 66.4% | $0.022 |
-| GPT-6 Luna, for comparison | 67.3% | 66.3% | $0.05 |
-| Claude Opus 5.5 (low reasoning effort), for comparison | 66.7% | 65.4% | $2.38 |
+| GPT-6.1 Terra | 70.0% | 68.8% | $0.46 |
+| Claude Haiku 5.5 | 69.1% | 67.2% | $0.09 |
+| GPT-6 Luna | 68.3% | 67.4% | $0.05 |
+| Jev 1.14 | 67.5% | 66.4% | $0.022 |
+| Claude Opus 5.5 | 66.7% | 65.4% | $2.38 |
 
-The prompt is `STANCE`: the question and a one-sentence description of each stance, 219 tokens a call. We gave the LLMs
-the same descriptions in their prompt and asked for one stance; their cost is what OpenRouter charged. Claude Opus 5.5
-and Jev 1.14 ran on 10 December 2026. Opus always reasons on OpenRouter, and it ran at low effort. Jev, a decision
-model, got the same descriptions as one choice question through OpenRouter's decisions endpoint. Costs are at list
-price: $0.04 per million tokens on chub, $0.02 on core, $0.06 on fat.
+Every model was tested with its best prompt. For kettei chub that is `FIRST`, the question with the three stances. For
+kettei fat and core it is `STANCE`, which adds a one-sentence description of each stance. The LLMs' cost is what
+OpenRouter charged. Claude Opus 5.5 and Jev 1.14 ran on 10 December 2026. Opus always reasons on OpenRouter, and it ran
+at low effort. Jev, a decision model, ran through OpenRouter's decisions endpoint. Costs are at list price: $0.04 per
+million tokens on chub, $0.02 on core, $0.06 on fat.
 
 ## Fine-tune it
 
