@@ -1,4 +1,4 @@
-"""Train kettei chub on labelled search-and-product pairs with the DESCRIBED wording, then score it on the 80 test
+"""Train kettei chub on labelled search-and-product pairs with the DESCRIBED prompt, then score it on the 80 test
 searches.
 
     python finetune.py price [pairs]    # writes the training rows, uploads them, prints the price. Free.

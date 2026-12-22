@@ -1,4 +1,4 @@
-"""Score a wording and a model on the 508 test headlines.
+"""Score a prompt and a model on the 508 test headlines.
 
     python measure.py                                  # TOPIC on kettei chub: 508 calls, about 5 minutes
     python measure.py first kettei-core 100            # FIRST on kettei core, the first 100 headlines
@@ -74,7 +74,7 @@ def run(name, decision, model, n=None, calibrate=False):
 
 
 if __name__ == "__main__":
-    wording = sys.argv[1] if len(sys.argv) > 1 else "topic"
+    prompt = sys.argv[1] if len(sys.argv) > 1 else "topic"
     model = sys.argv[2] if len(sys.argv) > 2 else "kettei-chub"
     n = int(sys.argv[3]) if len(sys.argv) > 3 else None
-    run(f"{wording}, {model}", TOPIC if wording == "topic" else FIRST, model, n, sys.argv[4:5] == ["calibrate"])
+    run(f"{prompt}, {model}", TOPIC if prompt == "topic" else FIRST, model, n, sys.argv[4:5] == ["calibrate"])

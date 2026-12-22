@@ -1,4 +1,4 @@
-"""Train kettei chub on 2,700 labelled complaints from 2022 with the ROUTE wording, then score it on the 1,000 from late
+"""Train kettei chub on 2,700 labelled complaints from 2022 with the ROUTE prompt, then score it on the 1,000 from late
 2023.
 
     python finetune.py price       # writes the training rows, uploads them and prints the job's price. Free.

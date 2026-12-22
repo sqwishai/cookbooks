@@ -20,24 +20,24 @@ financial, medical, confidential, attack material, or nothing (safe). The page:
 pip install sqwishai
 export SQWISH_API_KEY='onehot_sk_...'
 python check.py                       # 4 calls, a second or two
-python measure.py                     # the better wording on kettei chub: 1,000 calls, about 10 minutes
-python measure.py first               # the first wording, to compare
+python measure.py                     # kettei chub: 1,000 calls, about 10 minutes
+python measure.py first               # the first prompt, with the bare names of the seven kinds
 ```
 
 Expected from `check.py`: `docker-compose.yml` safe, `lab-report.txt` medical, `urgent.eml` malicious, `notes.md` safe.
 
 Expected from `measure.py`, as we measured on 19 November 2026:
 
-| Wording, model | Right | Harmless files flagged | Sensitive files let through | Cost per 1,000 files |
+| Model | Right | Harmless files flagged | Sensitive files let through | Cost per 1,000 files |
 | --- | --- | --- | --- | --- |
-| first wording (`first`), kettei chub | 80.9% | 30.4% | 1.5% | $0.009 |
-| better wording (`check`, the default), kettei chub | 88.2% | 12.0% | 1.1% | $0.018 |
+| kettei chub | 88.2% | 12.0% | 1.1% | $0.018 |
 | GPT-6 Sol, for comparison | 93.7% | 15.6% | 0.7% | $0.72 |
 
-`first` asks a shorter question with the bare names of the seven kinds. `check` runs the `CHECK` constant, which gives
-each kind a one-sentence description, written over two rounds of reading base chub's mistakes on the 350 validation
-files. Base chub is kettei chub before any fine-tuning. Costs are at list price, from the calls' token counts: 220
-tokens a file with `first` and 455 with `CHECK`, at $0.04 per million on chub.
+The prompt is `CHECK`: the question and a one-sentence description of each kind, written from the mistakes base chub
+(kettei chub before any fine-tuning) made on the 350 validation files. It is 455 tokens a file. `measure.py first` asks
+a shorter question with the bare names of the seven kinds, 220 tokens a file. With it, base chub gets 80.9% right, flags
+30.4% of harmless files and lets 1.5% of sensitive files through, at $0.009 per 1,000 files. Costs are at list price,
+$0.04 per million tokens on chub.
 
 ## Fine-tune it
 

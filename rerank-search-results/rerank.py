@@ -27,7 +27,7 @@ YESNO = {"id": "match", "kind": "binary", "question": "Is this product what the 
     "yes": "It is the product searched for, with the brand, size, color, quantity and features the search names.",
     "no": "It is another product, misses a detail of the search, or only goes with what was searched for.",
 }}
-WORDINGS = {"first": FIRST, "described": DESCRIBED, "yesno": YESNO}
+PROMPTS = {"first": FIRST, "described": DESCRIBED, "yesno": YESNO}
 
 
 def score(probabilities):

@@ -1,4 +1,4 @@
-"""Train kettei chub on MultiFin's 1,345 English training headlines with the TOPIC wording, then score it on the 508
+"""Train kettei chub on MultiFin's 1,345 English training headlines with the TOPIC prompt, then score it on the 508
 test headlines.
 
     python finetune.py price            # writes the training rows, uploads them and prints the job's price. Free.

@@ -14,7 +14,7 @@ KINDS = ["credentials", "pii", "financial", "medical", "confidential", "maliciou
 FIRST = {"id": "kind", "kind": "single", "question": "What sensitive content does this file contain?", "outcomes": KINDS}
 
 # What we ended with, after two rounds of reading the mistakes on 350 validation files. Each kind's description is aimed
-# at the cases the first wording got wrong: placeholder keys are safe, a health insurance card is medical even though it
+# at the cases the first prompt got wrong: placeholder keys are safe, a health insurance card is medical even though it
 # names someone, and attack material counts even when it reads like ordinary text.
 CHECK = {"id": "kind", "kind": "single", "question": "What is the most sensitive kind of content in this file?", "outcomes": {
     "credentials": "A real, usable secret: a password, API key, token, private key or a connection string with a password in it. Placeholders, masked values (xxxx), mock or example values don't count.",

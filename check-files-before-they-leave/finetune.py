@@ -1,4 +1,4 @@
-"""Train kettei chub on labelled files with CHECK's wording, then score it on the 1,000 test files.
+"""Train kettei chub on labelled files with the CHECK prompt, then score it on the 1,000 test files.
 
     python finetune.py price    # writes the training rows, uploads them and prints the job's price. Free.
     python finetune.py start    # prints the price, then starts the job: about 30 minutes, $2.50 at list price

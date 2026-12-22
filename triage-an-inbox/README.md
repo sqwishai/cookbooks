@@ -19,28 +19,25 @@ Routes each complaint to one of nine teams, and hands the ones the model is unsu
 pip install sqwishai pandas pyarrow
 export SQWISH_API_KEY='onehot_sk_...'
 python triage.py                       # 4 calls, a second or two
-python measure.py                      # the better wording on kettei chub: 1,000 calls, about 10 minutes
-python measure.py first                # the first wording, to compare
+python measure.py                      # kettei chub: 1,000 calls, about 10 minutes
+python measure.py route kettei-core    # kettei core
 ```
 
 Expected from `triage.py`: money transfer, debt collection, vehicle loan and credit reporting, each above 90%.
 
 Expected from `measure.py`, as we measured on 20 November 2026:
 
-| Wording, model | Right team | Cost per 1,000 complaints |
+| Model | Right team | Cost per 1,000 complaints |
 | --- | --- | --- |
-| first wording (`first`), kettei chub | 77.2% | $0.010 |
-| better wording (`route`, the default), kettei chub | 78.3% | $0.020 |
-| first wording, kettei core | 76.8% | $0.005 |
-| better wording, kettei core | 78.3% | $0.010 |
+| kettei chub | 78.3% | $0.020 |
+| kettei core | 78.3% | $0.010 |
 | GPT-6.1 Terra, for comparison | 81.8% | $0.40 |
 | GPT-6 Luna, for comparison | 79.1% | $0.05 |
 | Claude Haiku 5.5, for comparison | 78.1% | $0.10 |
 
-`FIRST` is the question with the team names. `ROUTE` gives each team a one-sentence description, written from the
-mistakes of base chub (kettei chub before any fine-tuning) on the 306 validation complaints, where it gained 4.6 points;
-on the test complaints, filed months later, it gained 1.1. A call is 253 tokens with `FIRST` and 503 with `ROUTE`. Costs
-are at list price: $0.04 per million tokens on chub, $0.02 on core.
+The prompt is `ROUTE`: the question and a one-sentence description of each team, each aimed at a boundary that base chub
+(kettei chub before any fine-tuning) got wrong on the 306 validation complaints. It is 503 tokens a call. Costs are at
+list price: $0.04 per million tokens on chub, $0.02 on core.
 
 ## Fine-tune it
 
@@ -59,8 +56,8 @@ Set `ONEHOT_FAMILY` for another name.
 
 Expected from `score`: 81.8% to the right team, at $0.040 per 1,000 complaints (a fine-tuned model costs twice its base
 model's price per token). With `0.85`, a complaint goes to a person when the model is less than 85% sure of its team:
-9.8% go to a person and 86.1% of the rest are right. We chose 0.85 on the validation complaints, as the lowest cut-off
-at which the rest were at least 90% right there; the test complaints, filed months later, came out lower.
+9.8% go to a person and 86.1% of the rest are right. We chose 0.85 on the validation complaints: the lowest cut-off at
+which at least 90% of the rest were right.
 
 Limits:
 

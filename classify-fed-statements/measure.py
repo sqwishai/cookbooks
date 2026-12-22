@@ -1,4 +1,4 @@
-"""Score a wording and a model on the 486 test sentences.
+"""Score a prompt and a model on the 486 test sentences.
 
     python measure.py                               # STANCE on kettei chub: 486 calls, about 5 minutes
     python measure.py first kettei-core 100         # FIRST on kettei core, the first 100 sentences
@@ -74,8 +74,8 @@ def measure(name, decision, model, rows, calibrate=False):
 
 
 if __name__ == "__main__":
-    wording = sys.argv[1] if len(sys.argv) > 1 else "stance"
+    prompt = sys.argv[1] if len(sys.argv) > 1 else "stance"
     model = sys.argv[2] if len(sys.argv) > 2 else "kettei-chub"
     n = int(sys.argv[3]) if len(sys.argv) > 3 else 486
     calibrate = len(sys.argv) > 4 and sys.argv[4] == "calibrate"
-    measure(f"{wording}, {model}", STANCE if wording == "stance" else FIRST, model, load("test")[:n], calibrate)
+    measure(f"{prompt}, {model}", STANCE if prompt == "stance" else FIRST, model, load("test")[:n], calibrate)

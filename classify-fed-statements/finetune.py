@@ -1,4 +1,4 @@
-"""Train kettei chub on 1,620 labelled Fed sentences with the STANCE wording, then score it on the 486 test sentences.
+"""Train kettei chub on 1,620 labelled Fed sentences with the STANCE prompt, then score it on the 486 test sentences.
 
     python finetune.py price             # writes the training rows, uploads them and prints the job's price. Free.
     python finetune.py start             # prints the price, then starts the job: about 15 minutes, $2.50 at list price
