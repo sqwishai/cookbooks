@@ -50,19 +50,19 @@ PACE = Pace(int(os.environ.get("ONEHOT_PER_MINUTE", 110)))
 
 
 def decide_all(jobs, model):
-    """jobs: (key, context, decisions). Returns {key: answer}; an answer that failed four times is {"error": ...}."""
-    client = OneHot(timeout=120)
+    """jobs: (key, context, decisions). Returns {key: answer}; a call that failed after its retries is {"error": ...}.
+    The client retries by itself, and only what can succeed later: a rate limit, a busy server, a lost connection. Every
+    attempt of a call carries the same idempotency key, so a decision whose answer was lost isn't charged again. (With
+    zero data retention no answer is kept, so there it runs and is charged again.)"""
+    client = OneHot(timeout=300, max_retries=10)  # the timeout covers the retries too, so leave room for a rate limit
 
     def one(job):
         key, context, decisions = job
-        for attempt in range(4):
-            PACE.wait()
-            try:
-                return key, client.decide(model=model, context=context, decisions=decisions)
-            except Exception as e:
-                if attempt == 3:
-                    return key, {"error": str(e)}
-                time.sleep(5 * (attempt + 1))
+        PACE.wait()
+        try:
+            return key, client.decide(model=model, context=context, decisions=decisions)
+        except Exception as e:
+            return key, {"error": str(e)}
 
     with ThreadPoolExecutor(4) as pool:
         out = dict(pool.map(one, jobs))
