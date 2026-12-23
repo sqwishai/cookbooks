@@ -39,7 +39,7 @@ def pairs(d, searches, per_search, rng, once=True):
         g = g.sample(n=min(per_search, len(g)), random_state=rng.randint(0, 10**6))
         out += [{"key": f"{r.query_id}:{r.product_id}", "query": int(r.query_id), "context": context(r),
                  "label": LABELS[r.esci_label]} for r in g.itertuples()]
-    if not once:   # the training rows we trained on kept the shard's one repeated row
+    if not once:   # the training rows we fine-tuned on kept the shard's one repeated row
         return out
     keys = set()   # the shard repeats some search-and-product rows: keep the first of each
     return [r for r in out if not (r["key"] in keys or keys.add(r["key"]))]

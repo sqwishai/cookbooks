@@ -1,4 +1,4 @@
-"""Train kettei chub on 2,700 labelled complaints from 2022 with the ROUTE wording, then score it on the 1,000 from late
+"""Train kettei chub on 2,700 labelled complaints from 2022 with the ROUTE prompt, then score it on the 1,000 from late
 2023.
 
     python finetune.py price       # writes the training rows, uploads them and prints the job's price. Free.
@@ -7,7 +7,7 @@
     python finetune.py score 0.85  # with a hand-off: below 85% sure, a person routes it
 
 A training row is one complaint, with ROUTE and its team as the answer. The job checks the new model on the 306
-validation complaints and keeps it only if it beats untrained kettei chub there.
+validation complaints and keeps it only if it beats base kettei chub there.
 """
 import json
 import os

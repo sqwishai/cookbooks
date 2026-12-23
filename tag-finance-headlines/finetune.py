@@ -1,4 +1,4 @@
-"""Train kettei chub on MultiFin's 1,345 English training headlines with the TOPIC wording, then score it on the 508
+"""Train kettei chub on MultiFin's 1,345 English training headlines with the TOPIC prompt, then score it on the 508
 test headlines.
 
     python finetune.py price            # writes the training rows, uploads them and prints the job's price. Free.
@@ -7,7 +7,7 @@ test headlines.
     python finetune.py score calibrate  # also fits a weight per topic on the 381 validation headlines: about 8 minutes
 
 A training row is one headline, with TOPIC and its topic as the answer. The job checks the new model on the 381
-validation headlines and keeps it only if it beats untrained kettei chub there.
+validation headlines and keeps it only if it beats base kettei chub there.
 """
 import json
 import os

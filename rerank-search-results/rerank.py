@@ -13,7 +13,7 @@ GAIN = {"exact": 1.0, "substitute": 0.1, "complement": 0.01, "irrelevant": 0.0} 
 # What we wrote first: the question and the dataset's four labels.
 FIRST = {"id": "match", "kind": "single", "question": "How well does this product match the search?", "outcomes": list(GAIN)}
 
-# The four labels with a line each, from the dataset's annotation guidelines.
+# The four labels with a one-sentence description each, from the dataset's annotation guidelines.
 DESCRIBED = {"id": "match", "kind": "single", "question": "How well does this product match what the shopper searched for?", "outcomes": {
     "exact": "It is the product searched for, and it has every detail the search asks for, such as brand, size, color, quantity or what it should be without.",
     "substitute": "It is a similar product that misses a detail of the search, such as another brand, size, color or model, but could still serve the same purpose.",
@@ -21,13 +21,13 @@ DESCRIBED = {"id": "match", "kind": "single", "question": "How well does this pr
     "irrelevant": "It is unrelated to the search, or it contradicts an important part of it, such as having what the search said to be without.",
 }}
 
-# One yes-or-no question: is this the product? With no training, sorting by P(yes) put an exact match first most often,
+# One yes-or-no question: is this the product? On base kettei chub, sorting by P(yes) put an exact match first most often,
 # for 76.2% of the test searches.
 YESNO = {"id": "match", "kind": "binary", "question": "Is this product what the shopper searched for, with every detail the search asks for?", "outcomes": {
     "yes": "It is the product searched for, with the brand, size, color, quantity and features the search names.",
     "no": "It is another product, misses a detail of the search, or only goes with what was searched for.",
 }}
-WORDINGS = {"first": FIRST, "described": DESCRIBED, "yesno": YESNO}
+PROMPTS = {"first": FIRST, "described": DESCRIBED, "yesno": YESNO}
 
 
 def score(probabilities):

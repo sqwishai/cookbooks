@@ -1,7 +1,7 @@
-"""Score a wording and a model on TorchSight's 1,000 test files, or on its 500 real files.
+"""Score a prompt and a model on TorchSight's 1,000 test files, or on its 500 real files.
 
     python measure.py                          # CHECK on kettei chub, all 1,000 files: about 10 minutes
-    python measure.py first kettei-fat 100     # the first wording, on kettei fat, the first 100 files
+    python measure.py first kettei-fat 100     # the first prompt, on kettei fat, the first 100 files
     python measure.py check kettei-chub 500 real   # the benchmark's 500 real files
 
 With a fourth argument `real`, it scores the 500 real files; a file counts as right when the answer is its kind or the
@@ -57,10 +57,10 @@ def score(rows, decision, model, cutoff=CUTOFF):
 
 
 if __name__ == "__main__":
-    wording = sys.argv[1] if len(sys.argv) > 1 else "check"
+    prompt = sys.argv[1] if len(sys.argv) > 1 else "check"
     model = sys.argv[2] if len(sys.argv) > 2 else "kettei-chub"
     n = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
     split = sys.argv[4] if len(sys.argv) > 4 else "test"
     cutoff = float(sys.argv[5]) if len(sys.argv) > 5 else CUTOFF
     rows = load(split)[:n]
-    report(f"{wording}, {model}, cut-off {cutoff}", rows, score(rows, CHECK if wording == "check" else FIRST, model, cutoff))
+    report(f"{prompt}, {model}, cut-off {cutoff}", rows, score(rows, CHECK if prompt == "check" else FIRST, model, cutoff))

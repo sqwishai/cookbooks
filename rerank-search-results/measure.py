@@ -1,7 +1,7 @@
-"""Score a wording and a model on the 80 test searches, 1,279 products: nDCG@10 and how often the top result is an
+"""Score a prompt and a model on the 80 test searches, 1,279 products: nDCG@10 and how often the top result is an
 exact match.
 
-    python measure.py                         # YESNO on kettei chub: 1,279 calls, about 12 minutes
+    python measure.py                         # FIRST on kettei chub: 1,279 calls, about 12 minutes
     python measure.py first kettei-fat        # FIRST on kettei fat
     python measure.py random                  # the products in random order, the floor
     python measure.py first kettei-chub 10    # the first 10 searches only, to try it
@@ -18,7 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import decide_all  # noqa: E402
 from data import load  # noqa: E402
-from rerank import GAIN, WORDINGS, score  # noqa: E402
+from rerank import GAIN, PROMPTS, score  # noqa: E402
 
 
 def ndcg(labels, k=10):
@@ -56,13 +56,13 @@ def scores_from(rows, decision, model):
 
 
 if __name__ == "__main__":
-    wording = sys.argv[1] if len(sys.argv) > 1 else "yesno"
+    prompt = sys.argv[1] if len(sys.argv) > 1 else "first"
     model = sys.argv[2] if len(sys.argv) > 2 else "kettei-chub"
     rows = first_searches(load("test"), int(sys.argv[3]) if len(sys.argv) > 3 else 80)
-    if wording == "random":   # the average of 200 shuffles
+    if prompt == "random":   # the average of 200 shuffles
         rng = random.Random(1)
         runs = [measure(rows, {r["key"]: rng.random() for r in rows}) for _ in range(200)]
         print(f"{'random order':<28} searches {runs[0][0]}   nDCG@10 {sum(r[1] for r in runs) / 200:.1%}   "
               f"top result exact {sum(r[2] for r in runs) / 200:.1%}")
     else:
-        report(f"{wording}, {model}", rows, scores_from(rows, WORDINGS[wording], model))
+        report(f"{prompt}, {model}", rows, scores_from(rows, PROMPTS[prompt], model))

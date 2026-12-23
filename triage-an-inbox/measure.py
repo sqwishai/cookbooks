@@ -1,4 +1,4 @@
-"""Score a wording and a model on the 1,000 test complaints, from October to December 2023.
+"""Score a prompt and a model on the 1,000 test complaints, from October to December 2023.
 
     python measure.py                              # ROUTE on kettei chub: 1,000 calls, about 10 minutes
     python measure.py first kettei-core 100        # FIRST on kettei core, the first 100 complaints
@@ -37,9 +37,9 @@ def probabilities(rows, decision, model):
 
 
 if __name__ == "__main__":
-    wording = sys.argv[1] if len(sys.argv) > 1 else "route"
+    prompt = sys.argv[1] if len(sys.argv) > 1 else "route"
     model = sys.argv[2] if len(sys.argv) > 2 else "kettei-chub"
     n = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
     hand_off = float(sys.argv[4]) if len(sys.argv) > 4 else None
     rows = load("test")[:n]
-    report(f"{wording}, {model}", rows, probabilities(rows, ROUTE if wording == "route" else FIRST, model), hand_off)
+    report(f"{prompt}, {model}", rows, probabilities(rows, ROUTE if prompt == "route" else FIRST, model), hand_off)
