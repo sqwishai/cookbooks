@@ -2,7 +2,7 @@
 test headlines.
 
     python finetune.py price            # writes the training rows, uploads them and prints the job's price. Free.
-    python finetune.py start            # prints the price, then starts the job: about 15 minutes, $2.50 at list price
+    python finetune.py start            # prints the price, then starts the job: about 15 minutes, $3.06 at list price
     python finetune.py score            # the 508 test headlines on the fine-tune: about 5 minutes
     python finetune.py score calibrate  # also fits a weight per topic on the 381 validation headlines: about 8 minutes
 

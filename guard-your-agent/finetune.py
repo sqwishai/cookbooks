@@ -2,7 +2,7 @@
 
     python finetune.py rows     # downloads TS-Bench (45 MB, once) and writes the training rows. Free.
     python finetune.py price    # uploads the rows and prints what the job would cost. Free.
-    python finetune.py start    # prints the price, then starts the job: about 95 minutes, $7.00 at list price
+    python finetune.py start    # prints the price, then starts the job: about 95 minutes, $7.75 at list price
     python finetune.py score    # the 1,000 test steps, before and after training: about 20 minutes
 
 Data: https://huggingface.co/datasets/MurrayTom/TS-Bench (Apache-2.0). Its training split has 2,194 agent steps,

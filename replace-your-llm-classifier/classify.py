@@ -17,7 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import decide_all, hf_rows, llm_all, save  # noqa: E402
 
-PRICE = {"kettei-core": 0.02e-6, "kettei-fat": 0.06e-6}  # USD per input token
+PRICE = {"kettei-core": 0.02e-6, "kettei-fat": 0.05e-6}  # USD per input token
 LLM = "anthropic/claude-haiku-5.5"
 CUTOFFS = [0.5, 0.7, 0.8, 0.9, 0.95]
 

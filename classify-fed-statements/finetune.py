@@ -1,7 +1,7 @@
 """Train kettei chub on 1,620 labelled Fed sentences with the STANCE prompt, then score it on the 486 test sentences.
 
     python finetune.py price             # writes the training rows, uploads them and prints the job's price. Free.
-    python finetune.py start             # prints the price, then starts the job: about 15 minutes, $2.50 at list price
+    python finetune.py start             # prints the price, then starts the job: about 15 minutes, $2.92 at list price
     python finetune.py score             # the 486 test sentences on the fine-tune: about 5 minutes
     python finetune.py score calibrate   # also fits one weight per stance on the 300 validation sentences
 
