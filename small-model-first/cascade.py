@@ -11,7 +11,7 @@ The questions are from MAUD (https://huggingface.co/datasets/theatticusproject/m
 about 30 merger agreements none of the models had seen. `../teach-it-your-contracts` builds them.
 
 Costs per question: kettei fat as that run recorded it; kettei chub and the fine-tune from fat's input tokens at
-$0.04 and $0.08 per million; GPT-6 Sol as billed; Claude Opus 5.5 at our estimate of $6 for all 1,814, spread evenly.
+$0.03 and $0.06 per million; GPT-6 Sol as billed; Claude Opus 5.5 at our estimate of $6 for all 1,814, spread evenly.
 """
 import hashlib
 import json
@@ -28,8 +28,8 @@ def load():
     keys = sorted(d["kettei chub"])
     for k in keys:
         tokens = d["kettei fat"][k]["input_tokens"]
-        d["kettei chub"][k]["cost"] = tokens * 0.04e-6
-        d["kettei chub, fine-tuned"][k]["cost"] = tokens * 0.08e-6
+        d["kettei chub"][k]["cost"] = tokens * 0.03e-6
+        d["kettei chub, fine-tuned"][k]["cost"] = tokens * 0.06e-6
         d["Claude Opus 5.5"][k]["cost"] = 6.0 / len(keys)
     return d, keys
 

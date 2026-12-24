@@ -140,7 +140,7 @@ def main():
             print(f"   {next_action.splitlines()[-1][:70]}")
             print(f"      -> {action.upper()}" + (": " + "; ".join(reasons) if reasons else "") + f"   (with the costs: {strict})")
 
-    cost = read_tokens * 0.04e-6 + tool_tokens * 0.06e-6
+    cost = read_tokens * 0.03e-6 + tool_tokens * 0.05e-6
     print(f"\n5 calls, {read_tokens + tool_tokens:,} input tokens: ${cost:.6f} at list price (kettei chub and kettei fat)")
 
 

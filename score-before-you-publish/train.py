@@ -3,8 +3,8 @@
     python build_pairs.py <folder with the Upworthy CSV files>
     python train.py
 
-Uploads the pairs (the gate's rows kept apart), prices the fine-tune and asks before starting it: $2.50, the
-minimum for a job, charged only if it succeeds. Then it asks the base models and the new one the 1,000 pairs
+Uploads the pairs (the gate's rows kept apart), prices the fine-tune and asks before starting it: $2.61,
+charged only if it succeeds. Then it asks the base models and the new one the 1,000 pairs
 from 2015 and prints how often each picked the winner.
 """
 import json

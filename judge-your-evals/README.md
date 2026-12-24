@@ -25,7 +25,7 @@ coin, so always picking A scores about 50%):
 
 | Judge | Chat | Chat, hard | Safety | Reasoning | All four sections, mean | All pairs | Cost per 1,000 pairs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| kettei fat | 94.4% | 88.2% | 93.2% | 99.0% | 93.7% | 95.3% | $0.032 |
+| kettei fat | 94.4% | 88.2% | 93.2% | 99.0% | 93.7% | 95.3% | $0.026 |
 | GPT-6 Luna | 85.8% | 87.7% | 91.4% | 99.4% | 91.1% | 94.0% | $0.11 |
 | GPT-6.1 Terra | 88.0% | 90.4% | 85.0% | 99.7% | 90.8% | 93.2% | $0.66 |
 | Claude Haiku 5.5 | 92.5% | 87.3% | 85.9% | 97.1% | 90.7% | 92.3% | $0.21 |

@@ -2,7 +2,7 @@
 2023.
 
     python finetune.py price       # writes the training rows, uploads them and prints the job's price. Free.
-    python finetune.py start       # prints the price, then starts the job: about 40 minutes, $2.50 at list price
+    python finetune.py start       # prints the price, then starts the job: about 40 minutes, $4.17 at list price
     python finetune.py score       # the 1,000 test complaints on the fine-tune: about 10 minutes
     python finetune.py score 0.85  # with a hand-off: below 85% sure, a person routes it
 

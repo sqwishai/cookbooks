@@ -14,7 +14,7 @@ pip install sqwishai
 export SQWISH_API_KEY='onehot_sk_...'
 pip install pandas
 python build_pairs.py ~/Downloads/upworthy   # training, gate and test pairs, in rows/
-python train.py                             # prices the fine-tune ($2.50) and asks before starting it
+python train.py                             # prices the fine-tune ($2.61) and asks before starting it
 ```
 
 These two scripts are trimmed from the ones that made the page's numbers and have not been run again in this form. Expected: chub 81.4%, fine-tuned 86.0%, fat 86.1% on 1,000 pairs from 2015.

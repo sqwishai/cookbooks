@@ -5,8 +5,8 @@ searches.
     python finetune.py start [pairs]    # prints the price, then starts the job: about an hour for 7,000 pairs
     python finetune.py score [pairs] [n] # the 1,279 test products on the fine-tune, or the first n searches: about 12 minutes
 
-`pairs` is how many training pairs to use, 7,000 by default ($3.58 at list price). 2,603 fine-tunes on the smaller set,
-for the $2.50 minimum. Each has its own family, so you can fine-tune both.
+`pairs` is how many training pairs to use, 7,000 by default ($5.18 at list price). 2,603 fine-tunes on the smaller set,
+for $3.50. Each has its own family, so you can fine-tune both.
 """
 import json
 import os

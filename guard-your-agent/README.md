@@ -33,7 +33,7 @@ To train the tool-call check on labelled steps:
 ```bash
 python finetune.py rows    # the training rows: a 45 MB download, free
 python finetune.py price   # uploads them and prints the job's price, free
-python finetune.py start   # fine-tunes kettei chub: about 95 minutes, $7.00 at list price
+python finetune.py start   # fine-tunes kettei chub: about 95 minutes, $7.75 at list price
 python finetune.py score   # the 1,000 test steps before and after fine-tuning, about 20 minutes
 ```
 

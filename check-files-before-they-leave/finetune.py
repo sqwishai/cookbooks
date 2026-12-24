@@ -1,7 +1,7 @@
 """Train kettei chub on labelled files with the CHECK prompt, then score it on the 1,000 test files.
 
     python finetune.py price    # writes the training rows, uploads them and prints the job's price. Free.
-    python finetune.py start    # prints the price, then starts the job: about 30 minutes, $2.50 at list price
+    python finetune.py start    # prints the price, then starts the job: about 30 minutes, $3.89 at list price
     python finetune.py score    # the 1,000 test files on the fine-tune: about 10 minutes
     python finetune.py score 1000 test 0.03   # the same with the cut-off we chose on the validation files
     python finetune.py score 500 real         # the 500 real files

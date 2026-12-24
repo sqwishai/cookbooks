@@ -33,20 +33,20 @@ Expected, as we measured on 19 November 2026 (nDCG@10 with the KDD Cup 2022 gain
 
 | Model | nDCG@10 | Top result an exact match | Cost per 1,000 products |
 | --- | --- | --- | --- |
-| kettei chub | 78.9% | 72.5% | $0.007 |
+| kettei chub | 78.9% | 72.5% | $0.005 |
 | bge-reranker-v2-m3 | 80.1% | 76.2% | your own hardware |
 | ms-marco-MiniLM-L-6-v2 | 75.3% | 63.7% | your own hardware |
 | Random order | 60.3% | 43.3% | |
 
 Every model was tested with its best prompt. For kettei chub that is `FIRST`, the question with the four bare labels, as
 in `rerank.py`. Products sort by the expected gain, P(exact) + 0.1 P(substitute) + 0.01 P(complement). Costs are at list
-price, $0.04 per million tokens on chub.
+price, $0.03 per million tokens on chub.
 
 ## Fine-tune it
 
 ```bash
 python finetune.py price              # uploads 7,000 pairs and prints the job's price, free
-python finetune.py start              # fine-tunes kettei chub: about an hour, $3.58 at list price
+python finetune.py start              # fine-tunes kettei chub: about an hour, $5.18 at list price
 python finetune.py score              # the 1,279 test products on the fine-tune, about 12 minutes
 ```
 
@@ -57,7 +57,7 @@ before any fine-tuning) there. The fine-tune is saved as a family, the SDK's wor
 follow it, named `rerank-7000`. Set `ONEHOT_FAMILY` for another name.
 
 Expected from `score`: nDCG@10 81.0%, an exact match first for 71.2% of searches and 65.1% of the labels right, at
-$0.024 per 1,000 products (a fine-tuned model costs twice its base model's price per token).
+$0.018 per 1,000 products (a fine-tuned model costs twice its base model's price per token).
 
 Limits:
 

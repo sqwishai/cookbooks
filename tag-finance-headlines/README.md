@@ -32,8 +32,8 @@ Expected from `measure.py`, as we measured on 25 November 2026:
 
 | Model | Right topic | Macro F1 | Cost per 1,000 headlines |
 | --- | --- | --- | --- |
-| kettei chub | 87.8% | 86.7% | $0.014 |
-| kettei fat | 87.2% | 86.1% | $0.021 |
+| kettei chub | 87.8% | 86.7% | $0.010 |
+| kettei fat | 87.2% | 86.1% | $0.017 |
 | kettei core | 86.4% | 84.9% | $0.007 |
 | GPT-6.1 Terra | 88.8% | 87.7% | $0.51 |
 | Claude Haiku 5.5 | 87.2% | 86.2% | $0.11 |
@@ -43,23 +43,23 @@ Every model was tested with its best prompt. That is `TOPIC`: the question and a
 written from the mistakes base chub (kettei chub before any fine-tuning) made on the 381 validation headlines. It is 345
 tokens a call. `measure.py first` asks `FIRST`, the question with the bare topic names, 37 tokens a call. With it, base
 chub gets 78.1% right, macro F1 73.7%, at $0.001 per 1,000 headlines. The LLMs' cost is what OpenRouter charged. Costs
-are at list price: $0.04 per million tokens on chub, $0.02 on core, $0.06 on fat.
+are at list price: $0.03 per million tokens on chub, $0.02 on core, $0.05 on fat.
 
 ## Fine-tune it
 
 ```bash
 python finetune.py price               # uploads the rows and prints the job's price, free
-python finetune.py start               # fine-tunes kettei chub: about 15 minutes, $2.50 at list price
+python finetune.py start               # fine-tunes kettei chub: about 15 minutes, $3.06 at list price
 python finetune.py score               # the 508 test headlines on the fine-tune, about 5 minutes
 ```
 
 `finetune.py` fine-tunes kettei chub on the 1,345 training headlines with `TOPIC` and each headline's topic as the
-answer. The fine-tune read 0.9 million training tokens, which costs less than the $2.50 minimum, so the job costs $2.50.
+answer. The fine-tune read 0.9 million training tokens, so the job costs $3.06.
 OneHot's gate checks the new model on the validation headlines and keeps it only if its log loss there is no worse than
 base chub's. The fine-tune is saved as a family, the SDK's word for a fine-tune and the models that follow it, named
 `headline-topics`. Set `ONEHOT_FAMILY` for another name.
 
-Expected from `score`: 93.3% right, macro F1 92.6%, at $0.028 per 1,000 headlines (a fine-tuned model costs twice its
+Expected from `score`: 93.3% right, macro F1 92.6%, at $0.021 per 1,000 headlines (a fine-tuned model costs twice its
 base model's price per token).
 
 Limits:

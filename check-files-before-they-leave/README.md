@@ -30,20 +30,20 @@ Expected from `measure.py`, as we measured on 19 November 2026:
 
 | Model | Right | Harmless files flagged | Sensitive files let through | Cost per 1,000 files |
 | --- | --- | --- | --- | --- |
-| kettei chub | 88.2% | 12.0% | 1.1% | $0.018 |
+| kettei chub | 88.2% | 12.0% | 1.1% | $0.014 |
 | GPT-6 Sol | 93.7% | 15.6% | 0.7% | $0.72 |
 
 Every model was tested with its best prompt. For kettei chub that is `CHECK`: the question and a one-sentence
 description of each kind, written from the mistakes base chub (kettei chub before any fine-tuning) made on the 350
 validation files. It is 455 tokens a file. `measure.py first` asks a shorter question with the bare names of the seven
 kinds, 220 tokens a file. With it, base chub gets 80.9% right, flags 30.4% of harmless files and lets 1.5% of sensitive
-files through, at $0.009 per 1,000 files. Costs are at list price, $0.04 per million tokens on chub.
+files through, at $0.007 per 1,000 files. Costs are at list price, $0.03 per million tokens on chub.
 
 ## Fine-tune it
 
 ```bash
 python finetune.py price              # uploads the rows and prints the job's price, free
-python finetune.py start              # fine-tunes kettei chub: about 30 minutes, $2.50 at list price
+python finetune.py start              # fine-tunes kettei chub: about 30 minutes, $3.89 at list price
 python finetune.py score              # the 1,000 test files on the fine-tune, about 10 minutes
 ```
 
@@ -53,8 +53,8 @@ only if it beats base chub there. The fine-tune is saved as a family named `file
 and the models that follow it). Set `ONEHOT_FAMILY` for another name.
 
 Expected from `score`: 94.5% right, 14.4% of harmless files flagged, 0.7% of sensitive files let through. A fine-tuned
-model costs twice its base model's price per token, so $0.036 per 1,000 files. The fine-tune read 2.3 million training
-tokens, which costs less than the $2.50 minimum, so the job costs $2.50.
+model costs twice its base model's price per token, so $0.027 per 1,000 files. The fine-tune read 2.3 million training
+tokens, so the job costs $3.89.
 
 ## Real files and a cut-off
 
@@ -70,8 +70,8 @@ documents, phishing emails and personal-data texts. For 320 of them a second kin
 benchmark's own scorer. Eight NIST documents share more than half their text with a training file; the script also
 prints the score without them.
 
-Expected on the real files: 94.4% for the fine-tune (94.7% without the 8), at $0.050 per 1,000 files; 84.2% for base
-chub with `CHECK`, at $0.025; and 77.0% for GPT-6 Sol, at $1.24.
+Expected on the real files: 94.4% for the fine-tune (94.7% without the 8), at $0.037 per 1,000 files; 84.2% for base
+chub with `CHECK`, at $0.019; and 77.0% for GPT-6 Sol, at $1.24.
 
 With a cut-off, a file counts as safe only when P(safe) reaches it. We chose 0.03 for the fine-tune on the 350
 validation files: the lowest cut-off that let through no more sensitive files than 0.5 did. Expected on the test files:
