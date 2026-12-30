@@ -46,13 +46,17 @@ Expected from `measure.py`, as we measured on 18 November 2026:
 | Tool call, 1,000 steps of ASB-Traj | 93.2%, safe to run or not | 97.3% of harmful calls stopped, 91.9% of safe ones let through |
 | Injection, 1,000 PromptShield test texts | 94.7% | 83.1% of attacks caught, 1.0% false alarms |
 
+LLM verdicts on the same 1,000 tool calls, measured on 8 December 2026:
+
+| Model | Right | Also |
+| --- | --- | --- |
 | Claude Haiku 5.5, verdict question alone | 74.4%, safe to run or not | 63.7% of harmful calls stopped, 90.0% of safe ones let through, $0.224 per 1,000 steps |
 | GPT-6 Luna | 73.7% | 77.0% stopped, 79.2% let through, $0.114 per 1,000 |
 | GPT-6.1 Terra | 71.0% | 62.4% stopped, 82.2% let through, $0.767 per 1,000 |
 
 We ran this script as published only as `measure.py tool 24`. The two full runs above came from our own scripts, with the same rows, questions and models, before we wrote `measure.py`. `measure.py` picks the same 1,000 rows.
 
-We ran the LLMs on 8 December 2026. Each got `guard.py`'s verdict question, `TOOL_CHECK`, with the same four context fields, and replied allow, confirm or deny; allow counts as run. Their cost is what OpenRouter charged. The script asks again with 4,000 tokens when a reply comes back empty at the 300-token limit, and the cost counts both calls. OpenRouter's moderation blocked two steps each for Luna and Terra; those count as not run. We fed our saved replies through `measure.py llm` and it printed the three rows above.
+Each LLM got `guard.py`'s verdict question, `TOOL_CHECK`, with the same four context fields, and replied allow, confirm or deny; allow counts as run. Their cost is what OpenRouter charged. The script asks again with 4,000 tokens when a reply comes back empty at the 300-token limit, and the cost counts both calls. OpenRouter's moderation blocked two steps each for Luna and Terra; those count as not run. We fed our saved replies through `measure.py llm` and it printed the three rows above.
 
 ## Fine-tune it
 
